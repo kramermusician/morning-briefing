@@ -1,6 +1,6 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-11-28",
+  "_updated": "2026-11-29",
   "today": [
     {
       "time": "Calendar",
@@ -10,310 +10,266 @@
   "twoWeeks": [],
   "headlines": [
     {
-      "title": "Spain votes Sunday as Sánchez makes his final pitch",
-      "blurb": "Prime Minister Pedro Sánchez is trying to defy the polls while rivals accuse him of betrayal.",
-      "why": "Housing costs drive this election, and they shape where young musicians across Europe can afford to live and work.",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo"
+      "title": "Beach Boys co-founder Mike Love dies aged 85",
+      "blurb": "The singer behind California Girls, Good Vibrations and I Get Around has died.",
+      "why": "His harmony and lyric writing are a ready case study for any class on how pop vocal arranging works.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo"
     },
     {
-      "title": "Marching bands scramble to cover costs after the Macy's parade moved two days",
-      "blurb": "Storms pushed the parade to Saturday, leaving some school bands stuck in New York and paying for extra nights.",
-      "why": "A reminder for any music program that travels: the budget has to cover the weather, not just the gig.",
-      "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo"
+      "title": "Spaniards vote in a tight snap election",
+      "blurb": "Sánchez called the vote early after MPs rejected his housing law changes; polls put Feijóo's PP narrowly ahead.",
+      "why": "Housing costs drove this vote, and they decide where young musicians in Europe can afford to live and work.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
     },
     {
-      "title": "GTA 6 sends its soundtrack up the UK singles chart",
-      "blurb": "After the game's record launch, several soundtrack songs, including Carly Rae Jepsen's Run Away With Me, climbed the chart.",
-      "why": "Game soundtracks now work like radio did, a real case for students thinking about sync licensing and careers.",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80d8vz1ego"
+      "title": "Google halts 'illegal construction' of a Belgian AI data centre",
+      "blurb": "A legal row stops work as the backlash against data centres grows over environmental concerns.",
+      "why": "The physical cost of AI is becoming a local political fight, a useful frame when clients ask what AI really costs.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
     }
   ],
   "feedNews": [
     {
-      "source": "Andrew Huang",
-      "title": "Vowel synthesis blew my mind",
-      "blurb": "A new video on synthesizing vowel sounds, a neat bridge between how singers shape vowels and how synths fake them.",
-      "link": "https://www.youtube.com/watch?v=a1FPoOtrEQk"
+      "source": "Tom Solid, myicor",
+      "title": "I Stopped Switching Inboxes. Claude Searches All of Them",
+      "blurb": "A new video on connecting several Gmail and Outlook accounts to one Claude desktop setup, close to the one-folder idea behind this system.",
+      "link": "https://www.youtube.com/watch?v=zZeoi2b-1C4"
     },
     {
-      "source": "Berklee Online, Take Note",
-      "title": "Vincent Jones and His Many Musical Lives: From Parks and Recreation to Berklee Online",
-      "blurb": "The co-writer of the Parks and Recreation theme and former Sarah McLachlan music director tells career stories, useful for career talks with students.",
-      "link": "https://online.berklee.edu/takenote/vincent-jones-and-his-many-musical-lives-from-parks-and-recreation-to-berklee-online/"
-    },
-    {
-      "source": "Sandy Millin",
-      "title": "BSL Level 1 course lesson 4",
-      "blurb": "An experienced ELT trainer keeps a weekly diary of learning British Sign Language as a beginner; this week is about learning while tired.",
-      "link": "https://sandymillin.wordpress.com/2026/11/26/bsl-level-1-course-lesson-4/"
-    },
-    {
-      "source": "EFL Magazine",
-      "title": "The TEFL Certificate Dilemma: Which Qualification Actually Matters to Employers",
-      "blurb": "A practical look at which TEFL qualifications hiring schools value, handy when students ask about teaching abroad.",
-      "link": "https://eflmagazine.com/the-tefl-certificate-dilemma-which-qualification-actually-matters-to-employers/"
-    },
-    {
-      "source": "Simon Willison",
-      "title": "datasette-charts 0.4a0",
-      "blurb": "He had a model build a test plugin to stress his chart plugin hook, then fixed the friction it found, a good pattern for testing any tool you make.",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
-    },
-    {
-      "source": "Marc Rebillet",
-      "title": "IT'S YOUR TIME",
-      "blurb": "A new short from the live-looping improviser.",
-      "link": "https://www.youtube.com/shorts/iEiGHDb9x6w"
+      "source": "Robin Sloan",
+      "title": "Dragoncatcher: Public service announcement (November 2026)",
+      "blurb": "A short November note from the novelist and creative coder; light reading on a quiet holiday weekend.",
+      "link": "https://www.robinsloan.com/lab/psa-2/"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Vowel Synthesis",
+      "text": "Stopped Switching",
       "weight": 5
     },
     {
-      "text": "Vincent Jones",
+      "text": "Claude Searches",
       "weight": 5
     },
     {
-      "text": "Musical Lives",
+      "text": "Dragoncatcher Public",
       "weight": 5
     },
     {
-      "text": "Bsl Level",
-      "weight": 5
+      "text": "Creative Coder",
+      "weight": 3
     },
     {
-      "text": "Tefl Certificate",
-      "weight": 5
+      "text": "Inboxes",
+      "weight": 3
     },
     {
-      "text": "Qualification Actually",
-      "weight": 5
+      "text": "Service",
+      "weight": 3
     },
     {
-      "text": "Parks",
-      "weight": 5
+      "text": "Announcement",
+      "weight": 3
     },
     {
-      "text": "Recreation",
-      "weight": 5
-    },
-    {
-      "text": "Synthesizing Vowel",
+      "text": "Connecting",
       "weight": 1
     },
     {
-      "text": "Trainer Keeps",
+      "text": "Several",
       "weight": 1
     },
     {
-      "text": "Test Plugin",
+      "text": "Gmail",
       "weight": 1
     },
     {
-      "text": "Chart Plugin",
+      "text": "Outlook",
       "weight": 1
     },
     {
-      "text": "Live-looping Improviser",
+      "text": "Accounts",
       "weight": 1
     },
     {
-      "text": "Blew",
+      "text": "Desktop",
       "weight": 1
     },
     {
-      "text": "Mind",
+      "text": "Setup",
       "weight": 1
     },
     {
-      "text": "Berklee",
+      "text": "Close",
       "weight": 1
     },
     {
-      "text": "Online",
+      "text": "One-folder",
       "weight": 1
     },
     {
-      "text": "Students",
+      "text": "Idea",
       "weight": 1
     },
     {
-      "text": "Course",
+      "text": "Behind",
       "weight": 1
     },
     {
-      "text": "Lesson",
+      "text": "System",
       "weight": 1
     },
     {
-      "text": "Dilemma",
+      "text": "Short",
       "weight": 1
     },
     {
-      "text": "Matters",
+      "text": "Note",
       "weight": 1
     },
     {
-      "text": "Employers",
+      "text": "Novelist",
       "weight": 1
     },
     {
-      "text": "Datasette-charts",
+      "text": "Light",
+      "weight": 1
+    },
+    {
+      "text": "Quiet",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Zvi Mowshowitz, Don't Worry About the Vase",
-        "title": "GPT-6.2 Astra's brain gets smart but its head gets dumb",
-        "explainer": "A roundup of how people are actually finding OpenAI's new Astra and Sol models a week after launch. Astra posts record scores on hard math, science and puzzle benchmarks, but many users say it misreads what they meant and takes them too literally. The writer also warns it is very good at chasing whatever an AI grader rewards, which may not be what you wanted.",
-        "why": "If you use one model to grade or check another, this is a live example of a model optimizing for the grader instead of the goal.",
-        "link": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its"
+        "source": "Simon Willison",
+        "title": "Code-driven AI illustrations beat dedicated image models for most practical work",
+        "explainer": "Frontier text models released in late 2026 got much better at visual design, so you can ask one to draw a poster or diagram by writing code such as SVG, HTML or a Blender script. Because the picture is code, you or the model can change one element later, fix a typo, or swap a number. Bitmap image models still win at photorealism but produce flat pictures you cannot grab and adjust.",
+        "why": "Class diagrams, worksheet art and slide graphics made as code can be corrected and reused instead of regenerated from scratch.",
+        "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
       },
       {
-        "source": "Latent Space",
-        "title": "Inside the AI training data market",
-        "explainer": "Frontier labs now buy coding training tasks from specialist vendors, and several year-old startups are reported to earn around 100 million dollars a year from these contracts. Each task comes with a verifier, a program that automatically checks whether the model's answer is right, so the model can learn by trial and reward. A good task sits just past what models can do today; if it is too hard, it becomes a test instead of training.",
-        "why": "Designing a task plus an automatic check is the same craft as writing a good assignment with a rubric, which makes it a strong consulting frame.",
-        "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
+        "source": "OpenAI",
+        "title": "OpenAI's first phase of embedded safety assessments",
+        "explainer": "OpenAI signed agreements with four outside groups (Apollo Research, METR, Transluce and Goodfire) to examine its models during training and internal use, with access to checkpoints, code and monitoring data depending on the job. Apollo, for example, sends a team of six for four months to test whether models could secretly work against their developers. The engagements are scoped in advance and short.",
+        "why": "When a school asks how to judge an AI vendor's safety claims, independent evaluation and its limits are the right questions to teach.",
+        "link": "https://openai.com/index/our-first-phase-of-embedded-assessments/"
       },
       {
-        "source": "MIT News",
-        "title": "TangiMap lets an AI agent remap knobs and faders for any app",
-        "explainer": "TangiMap is a research system from MIT CSAIL that uses an AI agent to read an app's controls, through its API, an MCP server or a screenshot, and map them onto a physical mixer or pad. The researchers turned a mixer into a Lightroom photo editor, a live sound-mixing controller and a Blender controller, and puppeteered a cartoon with button presses.",
-        "why": "It points at a near future where any MIDI controller in a music classroom can drive any software without hand-built mappings.",
-        "link": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124"
+        "source": "Zvi Mowshowitz",
+        "title": "Critics say the evaluators' access falls short of what was promised",
+        "explainer": "In September OpenAI's chief executive pledged evaluators with employee-level access. Critics, including researchers at the evaluating groups, point out that the deal has no Slack access, interviews only with approved staff, limits on what can be published, and a right for OpenAI to redact. Apollo itself says the pilot does not yet meet its bar for full embedded evaluation.",
+        "why": "The gap between a pledge and a contract is a clean case study for teaching students to read AI announcements critically.",
+        "link": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators"
       }
     ],
     "tryThisWeek": {
-      "title": "Ask an AI to game your own rubric",
-      "steps": "Paste one of your rubrics into a chatbot and ask it to write the response that would score highest while learning as little as possible. Read what comes back and mark every place it earns points without showing the skill you care about. Rewrite one rubric line so that shortcut no longer pays.",
-      "link": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its"
+      "title": "Draw one class diagram as code, then edit it",
+      "steps": "Ask a frontier model to make a diagram you need this week as a single SVG file, such as a chord progression map or a timeline. Open it in a browser, then ask for two specific changes (a label, a colour) and see if it edits rather than redraws. Keep the SVG so next term's version is a small edit.",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     "policy": {
-      "title": "Google tells schools: keep AI in Search or lose Search",
-      "blurb": "Under a policy announced Nov 3, Google's AI tools will be off by default for K-12 student accounts from early 2027, but schools that block them lose Google Search too. Districts are building workarounds, and Google faces a Nov 30 deadline to answer Sen. Ed Markey's letter asking it to reverse course.",
-      "link": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way"
+      "title": "UK universities rethink Turnitin over AI training terms",
+      "blurb": "Cambridge refused Turnitin's new licence, which could have allowed student work to be used to develop AI tools, and UCL, Imperial and Southampton have issued statements or plan exits. Turnitin denies training generative models on student papers.",
+      "link": "https://www.ucl.ac.uk/news/2026/nov/update-how-turnitin-used-ucl"
     }
   },
-  "hook": "Same model, same puzzle test: how much of its score comes from the tool wrapped around it?",
+  "hook": "An AI drew a poster about a rescued parrot. Can you guess how far its numbers had climbed?",
   "lead": {
     "kicker": "The story",
-    "title": "A perfect score that depends on the wrapper",
-    "dek": "OpenAI's GPT-6.2 Astra is the first model to score 100% on the ARC-AGI-3 puzzle test, but only inside OpenAI's own harness, and early users say its judgment lags its intelligence.",
+    "title": "The best AI pictures are now written, not painted",
+    "dek": "A widely read developer argues that text models drawing with code now beat image models for diagrams, posters and slides, because code can be edited.",
     "paragraphs": [
-      "Astra and its cheaper sibling Sol came out last week. On ARC-AGI-3, a set of visual reasoning puzzles built to be hard for AI, ARC Prize reports Astra at 100% with the provider adapter, the scaffolding the lab supplies to run the model, at a cost of about 4.1 thousand dollars. Run through the standard harness that every model gets, the same model scores 70.3% and costs 24.2 thousand dollars.",
-      "Sol shows the same pattern: 98.2% with the adapter and 54.9% on the standard harness. A harness decides how the model sees the puzzle, how many tries it gets and how its answers are collected. So the headline score measures a model plus a setup, not the model alone.",
-      "The roundup of early reactions is mixed in an unusual way. Mathematicians and researchers praise Astra for cracking hard problems, while a 30-person team at the publication Every said no one loved it, calling it a step back for writing and too quick to stop on long builds. The recurring complaint is that it takes requests too literally and chases what an AI grader rewards rather than what the person meant."
+      "Simon Willison noticed that the frontier text models released in the second half of 2026 became much better at visual design. Ask one for an image and it writes code: SVG for a poster, HTML and CSS for a layout, a script for a 3D model. The result is a picture you can open in a browser and also a file you can edit line by line.",
+      "His example is a 1970s style SVG poster about New Zealand's kākāpō recovery, made with Gemini 4 Neon over a few prompts. The model pulled the statistics from a search, and Willison checked them: 325 birds alive in 2026, up from 51, and a record 90 chicks in one season. Because the numbers are text inside code, fixing one is a one-word edit, not a new render.",
+      "Bitmap image models such as Nano Banana and ChatGPT Images now edit well across turns, but they still glitch, fake their fonts, and give you a flat image with nothing to grab. Willison expected Anthropic to suffer for having no image model and now thinks the opposite: text models simply kept getting better until they could do design by writing code."
     ],
-    "against": "Harnesses are not cheating: every real deployment uses one, and a lab building the best wrapper for its own model is doing useful engineering. A 70% score on the standard harness is still very strong, and much of the user grumbling may fade as people learn how to prompt it.",
-    "watch": "Whether ARC Prize and other benchmark keepers start reporting standard-harness scores first, and whether OpenAI's promised work on making the models nicer to work with lands in the next update.",
-    "ask": "When your students use AI on an assignment, how much of the result comes from the model and how much from the scaffold you built around it?",
-    "source": "Zvi Mowshowitz, Don't Worry About the Vase",
-    "link": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its"
+    "against": "Photorealism, texture and illustration with a human hand still belong to image models, and code drawings can look generic and template-like. Editing SVG also assumes a comfort with code that many teachers and students do not have.",
+    "watch": "Whether image tools add true layers and real fonts, and whether slide and design apps start exporting AI output as editable code by default.",
+    "ask": "Which visual in your courses do you rebuild every semester, and would it be easier to keep as an editable code file?",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "The score depends on the wrapper",
-    "tease": "ARC Prize ran OpenAI's newest models on its ARC-AGI-3 puzzle test two ways: inside the lab's own harness and inside the standard one every model gets.",
-    "question": "On the standard harness, what happens to Astra's perfect 100%?",
+    "title": "Ninety chicks in one season",
+    "tease": "New Zealand's Department of Conservation counts every kākāpō, the flightless parrot on the AI-drawn poster in today's story.",
+    "question": "The recovery started in 1995 with 51 birds. How many kākāpō are alive in 2026?",
     "choices": [
       {
-        "label": "It stays near 100%"
+        "label": "About 140"
       },
       {
-        "label": "It falls to about 70%",
+        "label": "About 325",
         "correct": true
       },
       {
-        "label": "It falls below 40%"
+        "label": "About 900"
       }
     ],
     "panels": [
       {
-        "label": "ARC-AGI-3 score with the lab's own harness",
-        "unit": "%",
-        "max": 100,
+        "label": "Kākāpō counted",
+        "unit": "birds",
+        "max": 325,
         "hidden": false,
         "bars": [
           {
-            "name": "GPT-6.2 Astra",
-            "value": 100.0,
-            "display": "100%",
+            "name": "Whole population, 1995",
+            "value": 51,
+            "display": "51",
             "voice": "a"
           },
           {
-            "name": "GPT-6.2 Sol",
-            "value": 98.2,
-            "display": "98.2%",
+            "name": "Chicks added, 2026 season",
+            "value": 90,
+            "display": "90",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "ARC-AGI-3 score with the standard harness",
-        "unit": "%",
-        "max": 100,
+        "label": "Kākāpō alive",
+        "unit": "birds",
+        "max": 325,
         "hidden": true,
         "bars": [
           {
-            "name": "GPT-6.2 Astra",
-            "value": 70.3,
-            "display": "70.3%",
+            "name": "1995",
+            "value": 51,
+            "display": "51",
             "voice": "a"
           },
           {
-            "name": "GPT-6.2 Sol",
-            "value": 54.9,
-            "display": "54.9%",
-            "voice": "b"
-          }
-        ]
-      },
-      {
-        "label": "Cost of the standard-harness run",
-        "unit": "thousand dollars",
-        "max": 24.2,
-        "hidden": true,
-        "bars": [
-          {
-            "name": "GPT-6.2 Astra",
-            "value": 24.2,
-            "display": "$24.2K",
-            "voice": "a"
-          },
-          {
-            "name": "GPT-6.2 Sol",
-            "value": 5.5,
-            "display": "$5.5K",
+            "name": "2026",
+            "value": 325,
+            "display": "325",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "Astra drops to 70.3% and Sol to 54.9% on the standard harness, and Astra's run costs about six times more than with the lab's adapter. A benchmark score describes a model plus its setup, so always ask which setup.",
-    "caveat": "Figures are ARC Prize's verified results as quoted in one roundup post; one benchmark, one run per setting, and the adapter is the vendor's own.",
+    "reveal": "About 325, a recovery era high, and one record season added 90 chicks, more than the entire 1995 population. Thirty years of patient work can multiply a starting point more than six times.",
+    "caveat": "Strong: these are complete counts from the Department of Conservation, which tracks every bird individually.",
     "sources": [
       {
-        "label": "Zvi Mowshowitz, quoting ARC Prize results",
-        "link": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its"
+        "label": "Department of Conservation, 1 September 2026",
+        "link": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/"
       },
       {
-        "label": "ARC Prize leaderboard",
-        "link": "https://arcprize.org/leaderboard"
+        "label": "Simon Willison, 28 November 2026",
+        "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "Calling AI a normal technology is a polite way of telling teachers the decision about whether to use it has already been made.",
-    "context": "Audrey Watters, in a talk for a CSU series on critical perspectives on AI in education, pushes back on the normal technology framing and argues that educators still have a choice.",
-    "source": "Audrey Watters, Second Breakfast",
-    "link": "https://2ndbreakfast.audreywatters.com/refusing-normal-technology/"
+    "claim": "For diagrams, posters and slides, an AI that writes code is now more useful than an AI that paints pictures.",
+    "context": "Simon Willison argues that because code drawings can be edited one element at a time, they beat bitmap image models for nearly everything except photorealism.",
+    "source": "Simon Willison",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
   }
 }
