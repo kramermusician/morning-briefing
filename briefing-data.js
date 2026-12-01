@@ -1,13 +1,42 @@
 window.BRIEFING = {
-  "date": "2026-11-30",
-  "builtAt": "2026-11-30",
-  "dayName": "Monday",
-  "dateLong": "November 30, 2026",
-  "coverLine": "1 thing shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Sunday",
-  "yesterday": [],
-  "weekWinCount": 1,
+  "date": "2026-12-01",
+  "builtAt": "2026-12-01",
+  "dayName": "Tuesday",
+  "dateLong": "December 1, 2026",
+  "coverLine": "5 things shipped this week. 6 projects in motion.",
+  "yesterdayLabel": "Monday",
+  "yesterday": [
+    {
+      "text": "Ran a trends round on the tournament: 12 judges named the top three traits of 12 entries (Kramer's Ai Ai Ai chart and Circle of Fifths included) from…",
+      "team": ""
+    },
+    {
+      "text": "Reworked the LHUM400 week 1 deck to 48 slides: clickable semester map and lead-sheet agenda, map check quiz, calculator hour blocks and rent mode, sp…",
+      "team": ""
+    },
+    {
+      "text": "Colour-group Jam Box on phones: each phone turns its group's colour and lists the group, the group taps one shared bar; new join page screen deployed…",
+      "team": ""
+    },
+    {
+      "text": "Added LHUM400 to spring-2027.json (Thursday 11:00, 1140 Boylston 2E, draft 16 weeks, week 1 deck and half sheet as class tools) and rebuilt the Teach…",
+      "team": ""
+    }
+  ],
+  "weekWinCount": 5,
   "weekHighlights": [
+    {
+      "text": "Ran a trends round on the tournament: 12 judges named the top three traits of 12 entries (Kramer's Ai Ai Ai chart and C…"
+    },
+    {
+      "text": "Reworked the LHUM400 week 1 deck to 48 slides: clickable semester map and lead-sheet agenda, map check quiz, calculator…"
+    },
+    {
+      "text": "Colour-group Jam Box on phones: each phone turns its group's colour and lists the group, the group taps one shared bar;…"
+    },
+    {
+      "text": "Added LHUM400 to spring-2027.json (Thursday 11:00, 1140 Boylston 2E, draft 16 weeks, week 1 deck and half sheet as clas…"
+    },
     {
       "text": "Installed iTerm2 on the laptop (Homebrew, from the mini over SSH); confirmed km works unchanged and km stays the way to…"
     }
@@ -65,290 +94,285 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Spain's conservatives win the snap election, ending Sánchez's eight years",
-      "blurb": "The Popular Party and far-right Vox together passed the 176-seat majority, and Alberto Núñez Feijóo is set to become prime minister if they agree a coalition.",
-      "why": "A rightward turn in Spain will shape EU culture, migration and education policy, and it gives Spanish-language classes a live news story to read.",
-      "link": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+      "title": "Kim Jong Un arrives in Beijing for his first state visit to China",
+      "blurb": "His armoured train reached Beijing on Tuesday, and China's Foreign Ministry said he is expected to meet Xi Jinping on bilateral relations.",
+      "why": "A closer China and North Korea changes the mood across East Asia, home to many of your students and to the languages you study.",
+      "link": "https://sg.news.yahoo.com/video-shows-kim-jong-uns-082528823.html"
     },
     {
-      "title": "Israel approves a pilot deployment of the Gaza stabilization force",
-      "blurb": "The security cabinet let an initial International Stabilization Force enter Gaza with one mission, disarming Hamas, but set no start date or troop numbers.",
-      "why": "It is the first concrete step on the international force, and a clear example for students of how a policy announcement differs from an action on the ground.",
-      "link": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+      "title": "An AI-voiced song beats TXT and ILLIT to win a Korean TV music show",
+      "blurb": "\"The Adult I Dreamed Of\" by the project MEOMURU, with melody, arrangement and vocals made in Suno, took first place on SBS's Inkigayo with 4,997 points, nearly all from streaming.",
+      "why": "It is the first AI-made track to top a Korean TV music show, a ready case for any class on what counts as a performance and who gets credit.",
+      "link": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate"
     },
     {
-      "title": "Pakistan will send troops to Saudi Arabia after Houthi attacks",
-      "blurb": "It is Pakistan's first known deployment under the defense pact Saudi Arabia signed with Pakistan and Turkey in August; numbers and timing were not disclosed.",
-      "why": "The Gulf conflict keeps widening, which matters for oil prices, travel and the many Berklee students from the region.",
-      "link": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks"
+      "title": "Oxford's word of the year is \"slopaganda\"",
+      "blurb": "Oxford University Press picked the blend of AI slop and propaganda after its use rose 1,300 percent in a year; doomerism, microdrama and post-literate were the other finalists.",
+      "why": "A new word with a clear origin story is a gift for an ESL lesson on blends, and it names the media problem your students scroll through daily.",
+      "link": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432"
     }
   ],
   "feedNews": [
     {
       "source": "EFL Magazine",
-      "title": "The Forgetting Curve in the Classroom: A Five-Minute Vocabulary Review Routine",
-      "blurb": "A spaced-review routine for vocabulary that takes five minutes a lesson and needs no software, easy to try in ESL1 or ESL3 this week.",
-      "link": "https://eflmagazine.com/forgetting-curve-vocabulary-review-schedule/"
+      "title": "What Makes a Good English Teacher in Japan",
+      "blurb": "Teacher trainers answer a question that sounds simple and is not; worth a read against your own ESL practice.",
+      "link": "https://eflmagazine.com/what-makes-a-good-english-teacher-in-japan/"
     },
     {
-      "source": "Nick Potkalitsky, Educating AI",
-      "title": "No Time Like the Present",
-      "blurb": "An educator and technologist on keeping joy and optimistic pragmatism in teaching while AI reshapes the work.",
-      "link": "https://nickpotkalitsky.substack.com/p/no-time-like-the-present"
+      "source": "Inside Higher Ed",
+      "title": "Report Urges Colleges to 'Face the Facts' About Excess Capacity",
+      "blurb": "TIAA's research arm says mergers and closures are the most likely path forward for higher ed and should not be read as failures.",
+      "link": "https://www.insidehighered.com/news/business/financial-health/2026/12/01/report-urges-colleges-face-facts-about-excess-capacity"
     },
     {
-      "source": "Zvi Mowshowitz",
-      "title": "Monthly Roundup #48: November 2026",
-      "blurb": "The monthly catch-all of non-AI news and links, useful as a quick scan of what else happened in November.",
-      "link": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026"
+      "source": "Inside Higher Ed",
+      "title": "Supreme Court Weighs Title IX Protections for College Employees",
+      "blurb": "After Monday's oral arguments, the case appears to rest on two justices and how they read precedent; the outcome reaches every college employee.",
+      "link": "https://www.insidehighered.com/news/government/courts/2026/12/01/scotus-weighs-title-ix-protections-college-employees"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Your Brain Is Not RAM: Viren Jain, Google Research",
+      "blurb": "A fly brain map went viral as a brain upload; this interview covers what was actually built and what a wiring diagram would need to predict behavior.",
+      "link": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
     },
     {
       "source": "Simon Willison",
-      "title": "sqlite-utils 4.2.2",
-      "blurb": "A sizable bugfix release of the Python tool for building and querying SQLite databases from the command line, with fixes from several new contributors.",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+      "title": "Week Progress",
+      "blurb": "A tiny tool that shows how far through the week you are as a percentage, built to compare against a weekly AI usage allowance.",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/"
+    },
+    {
+      "source": "Andrew Huang",
+      "title": "Did not expect it to go that hard",
+      "blurb": "A new short video from the producer and looper.",
+      "link": "https://www.youtube.com/shorts/CMEfaYeudfU"
     }
   ],
   "wordCloud": [
     {
-      "text": "Forgetting Curve",
+      "text": "Good English",
       "weight": 5
     },
     {
-      "text": "Five-minute Vocabulary",
+      "text": "Report Urges",
       "weight": 5
     },
     {
-      "text": "Monthly Roundup",
+      "text": "Excess Capacity",
       "weight": 5
     },
     {
-      "text": "Routine",
+      "text": "Supreme Court",
       "weight": 5
     },
     {
-      "text": "Keeping Joy",
-      "weight": 3
+      "text": "College Employees",
+      "weight": 5
     },
     {
-      "text": "Optimistic Pragmatism",
-      "weight": 3
+      "text": "Ram Viren",
+      "weight": 5
     },
     {
-      "text": "Non-ai News",
-      "weight": 3
+      "text": "Google Research",
+      "weight": 5
     },
     {
-      "text": "Sizable Bugfix",
-      "weight": 3
+      "text": "Teacher",
+      "weight": 5
     },
     {
-      "text": "Python Tool",
-      "weight": 3
+      "text": "Brain",
+      "weight": 5
     },
     {
-      "text": "Classroom",
-      "weight": 3
-    },
-    {
-      "text": "Review",
-      "weight": 3
-    },
-    {
-      "text": "Time",
-      "weight": 3
-    },
-    {
-      "text": "Present",
-      "weight": 3
-    },
-    {
-      "text": "Sqlite-utils",
-      "weight": 3
-    },
-    {
-      "text": "Spaced-review",
+      "text": "Sounds Simple",
       "weight": 1
     },
     {
-      "text": "Takes",
+      "text": "Tiny Tool",
       "weight": 1
     },
     {
-      "text": "Five",
+      "text": "Percentage Built",
       "weight": 1
     },
     {
-      "text": "Lesson",
+      "text": "Makes",
       "weight": 1
     },
     {
-      "text": "Needs",
+      "text": "Japan",
       "weight": 1
     },
     {
-      "text": "Software",
+      "text": "Colleges",
       "weight": 1
     },
     {
-      "text": "Easy",
+      "text": "Face",
       "weight": 1
     },
     {
-      "text": "Try",
+      "text": "Facts",
       "weight": 1
     },
     {
-      "text": "Esl",
+      "text": "Weighs",
       "weight": 1
     },
     {
-      "text": "Educator",
+      "text": "Title",
+      "weight": 1
+    },
+    {
+      "text": "Protections",
+      "weight": 1
+    },
+    {
+      "text": "Jain",
+      "weight": 1
+    },
+    {
+      "text": "Progress",
+      "weight": 1
+    },
+    {
+      "text": "Expect",
+      "weight": 1
+    },
+    {
+      "text": "Hard",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "MIT News / arXiv",
-        "title": "When an AI helper makes people worse: correlation neglect and trust",
-        "explainer": "MIT researchers built a model of a person deciding with an AI's advice, governed by two things: how much the person trusts the AI, and whether they notice that the AI's evidence overlaps with what they already know. Counting that shared evidence twice, called correlation neglect, can make a person less accurate as the AI gets stronger. On 643 crowd workers answering math, physics and moral questions, AI help raised accuracy by 21 points, yet people gave the AI only about a quarter of the weight a fully rational decision-maker would.",
-        "why": "It gives teachers and AI consultants a testable reason why 'just add AI' sometimes helps, sometimes hurts, and how to design the hand-off.",
-        "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+        "source": "Hugging Face",
+        "title": "State of open source AI, Fall 2026: a few months behind, about a tenth of the price",
+        "explainer": "Hugging Face's twice-yearly report says leading open-weight models now reach scores comparable to closed models roughly two to five months later, depending on the benchmark, and are near parity on coding tasks. The gap is still wide in science: on Terminal-Bench-Science, the best open-weight model scored 13 percent against 63 for the top closed model. Clients tagged as AI agents now create about one in seven new repositories on the site. Hugging Face hosts open models, so read it as a well-sourced report from an interested party.",
+        "why": "For a school or a client on a budget, the question is shifting from whether open models are good enough to which tasks they are good enough for.",
+        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
       },
       {
-        "source": "Simon Willison",
-        "title": "\"Coding is solved, now what do we do?\"",
-        "explainer": "On Lenny's Podcast, Simon Willison reviewed a year of widespread coding agents. His view: knowing what is possible, what is worth building, and how to make it fast and secure are still engineering skills; the only skill fading is typing the code. He also checked an earlier prediction that half of engineers would write 95 percent of their code with AI and said, among the engineers he can observe, we are there.",
-        "why": "If typing code is the part going away, coding and music-tech courses need to teach judgment, review and specification instead.",
-        "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        "source": "Zvi Mowshowitz, Don't Worry About the Vase",
+        "title": "OpenAI proposes pretraining loss as a shared yardstick for model intelligence",
+        "explainer": "OpenAI's chief scientist proposed that labs publish base model log-perplexity: how badly a model, before any fine-tuning, predicts text it has never seen. Lower is better, and OpenAI published its own numbers and suggested labs agree on limits they will not cross until safety monitoring improves. The critique here: it measures pretraining only, so it misses reasoning and post-training, it is hard to compare across labs with different tokenizers, and it can be gamed.",
+        "why": "It is a clear classroom case of a single number standing in for intelligence, with the measurement problems out in the open.",
+        "link": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure"
+      },
+      {
+        "source": "Allen Institute for AI, on Hugging Face",
+        "title": "Olmicro: five small open base models that mix recurrent and attention layers",
+        "explainer": "Olmicro is a family of five base language models from 275 million to 2.7 billion parameters. Four of every five layers are recurrent layers that keep a fixed-size memory, and only the fifth is an attention layer whose memory grows with the text, so the lab estimates the largest model needs 1.55 GiB to hold a 65,536-token context where an all-attention version would need 7.50. The benchmarks are the lab's own, and it says some rivals do better on long documents; these are research models, not chat assistants.",
+        "why": "Small models that read long documents on a laptop are what make private, offline AI practical for schools.",
+        "link": "https://huggingface.co/blog/allenai/olmicro"
       }
     ],
     "tryThisWeek": {
-      "title": "Answer first, then ask the AI",
-      "steps": "Give a class ten multiple choice questions. Students answer alone with a 1 to 5 confidence rating, then see an AI's answer and give a final answer. Tally how often they switched, and whether switching helped; it shows them, with their own data, when to trust the tool.",
-      "link": "https://arxiv.org/abs/2611.05870"
+      "title": "Turn one scanned handout into clean text with a small open model",
+      "steps": "IBM's new Granite Docling V2 models read a page image and return the whole page as structured text, with tables and reading order kept. Open the free playground linked from the post, upload one scanned handout or photographed worksheet, and export it as Markdown. Check a table and a heading against the original, and you will know in ten minutes whether it can rescue your old paper materials.",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
     },
     "policy": {
-      "title": "University of Colorado sets a system-wide AI use policy",
-      "blurb": "CU's new policy, APS 6012, Responsible Use of Artificial Intelligence, applies university-wide and sets practical expectations for employees who use AI tools in their work.",
-      "link": "https://www.cu.edu/print/blog/uis-news/new-cu-policy-establishes-framework-responsible-ai-use"
+      "title": "University of Alaska regents delay a vote on a system AI statement partly drafted by AI",
+      "blurb": "Regents postponed \"AI Engaged,\" a four-page set of principles for AI use across the system, until their February meeting. Hundreds of faculty objected, mainly because an AI chatbot's role in the first draft was disclosed late.",
+      "link": "https://www.adn.com/alaska-news/education/2026/11/11/ua-faculty-clash-over-postponed-artificial-intelligence-guidelines/"
     }
   },
-  "hook": "People alone got 60 percent right; the AI got 88. Can you guess where the human plus AI team landed?",
+  "hook": "An open model solved 69 percent of real coding tasks and a closed one solved 70. Can you guess the gap in the bill?",
   "lead": {
     "kicker": "The story",
-    "title": "The AI was right. The team was still worse.",
-    "dek": "An MIT model explains why pairing people with a strong AI can leave the team below the AI alone, and what kind of trust fixes it.",
+    "title": "Ten thousand AI accounts, no smarter company",
+    "dek": "Ethan Mollick argues that AI makes individuals and tiny teams far more productive but leaves organizations where they were, and that the fix is a design problem nobody has solved.",
     "paragraphs": [
-      "A team at MIT, with a co-author now at Northwestern, wrote down a simple model of a person making a yes-or-no call with an AI's advice. The outcome depends on three things: how accurate the AI is, how much its evidence overlaps with what the person already knows, and how the person combines the two. The paper, to be presented at NeurIPS, maps when that pairing helps, when it hurts, and when you should simply let the AI decide.",
-      "They tested it on ChatBench, a study where 643 online workers answered multiple choice questions in math, physics and moral reasoning, first alone and then after seeing an AI's answer. Across 2,199 paired answers, AI help lifted accuracy from 61.2 to 82.4 percent. But workers paired with GPT-4o reached 85.1 percent while GPT-4o alone scored 88.4. People gave the AI only about a quarter of the weight it deserved, following it on 70 percent of disagreements where a calibrated rule would follow it on about 92.",
-      "The second idea is overlap. When a person and an AI know the same things, agreeing with the AI feels like two confirmations but is really one, which the authors call correlation neglect. Overlap was highest in math, near zero in moral questions, and lower for the stronger model. The practical upshot: show the AI's uncertainty, warn people when it is likely to echo them, and train assistants to cover what humans do not know."
+      "Mollick starts with what executives tell him. Inside AI-heavy companies, a few teams of two or three people have become, by their account, ten to a hundred times more productive than a year ago. The result is strain and infighting, not a boom. His diagnosis is that today's AI is a single-player tool, and an organization exists to be more than the sum of its players. A company where 10,000 people each have a powerful AI, he writes, simply has 10,000 private AI accounts.",
+      "The evidence on AI as a teammate is early and awkward. Google researchers placed an AI teammate on more than 20 real teams for five months. It did useful work, and it also shared a link to a draft its owner wanted kept private and escalated small problems to senior people. Shared skill libraries, the written instructions companies give their AI, have their own trouble: one study found models struggled to find the right skill when a few good ones were buried among useless ones, and Mollick describes one firm with thousands of untested skills and another where a council approves each one a few times a quarter.",
+      "The larger bets hand whole projects to swarms of agents, or wire the company into a few models so that the old limit on how many people one manager can supervise stops applying. Mollick prefers what he calls a twilight factory, where agents do the work and bring in a person at the right moments. His warning is about what is easy. Cutting costs is a single-player problem and expanding what a company can do is a multiplayer one, so firms that skip the hard part will collect only the cuts."
     ],
-    "against": "The 2.6 point gain from calibrated trust is a simulation on past answers, not a new experiment, and the same rule made the weaker model's team worse by 1.4 points. Crowd workers answering trivia-style questions are not radiologists or students, and the paper's own leaders call it a very first step.",
-    "watch": "Whether the team tests the framework in real domains such as AI-assisted radiology, and whether AI tools start showing overlap warnings or uncertainty by default.",
-    "ask": "In your own classes, do students under-trust AI the way these workers did, or over-trust it, and does it depend on the subject?",
-    "source": "MIT News",
-    "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    "against": "Most of the evidence is anecdote: the ten to a hundred times figure comes from executive conversations, not measurement, and the essay cites two early studies and no sign yet that any company has made multiplayer AI work. It is also possible the gap closes without redesign, as a new teammate learns the office over time.",
+    "watch": "Whether anyone publishes a measured case of a whole organization, not a small team, getting more done with AI, and whether team-owned AI with an agreed role replaces the personal assistant as the default product.",
+    "ask": "When you consult, are you teaching single players or redesigning the team, and which one is the client actually paying for?",
+    "source": "Ethan Mollick, One Useful Thing",
+    "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Help that falls short",
-    "tease": "MIT researchers reanalyzed ChatBench, where online workers answered math, physics and moral questions alone, then again after seeing an AI's answer.",
-    "question": "Workers alone scored about 60 percent. GPT-4o alone scored 88.4. Where did workers end up after seeing GPT-4o's answers?",
+    "title": "One point behind",
+    "tease": "Hugging Face's Fall 2026 report cites DeepSWE's September leaderboard, which runs every model through the same software agent on real coding tasks.",
+    "question": "GLM-5.3, an open-weight model, resolved 69 percent of tasks. Claude Fable 5, a closed model, resolved 70 percent at an average of $13.41 per task. What did GLM-5.3 cost per task?",
     "choices": [
       {
-        "label": "Above 88.4: the team beat the AI"
+        "label": "About the same, near $13"
       },
       {
-        "label": "Between 60 and 88.4: better than alone, worse than the AI",
+        "label": "About $4",
         "correct": true
       },
       {
-        "label": "About the same as alone"
+        "label": "About 40 cents"
       }
     ],
     "panels": [
       {
-        "label": "Accuracy answering alone",
-        "unit": "% correct",
+        "label": "Coding tasks resolved, DeepSWE September leaderboard",
+        "unit": "% of tasks",
         "max": 100,
         "hidden": false,
         "bars": [
           {
-            "name": "Workers given GPT-4o",
-            "value": 60.0,
-            "display": "60.0%",
+            "name": "GLM-5.3 (open weights)",
+            "value": 69,
+            "display": "69%",
             "voice": "a"
           },
           {
-            "name": "Workers given Llama-3.1-8b",
-            "value": 62.5,
-            "display": "62.5%",
+            "name": "Claude Fable 5 (closed)",
+            "value": 70,
+            "display": "70%",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Accuracy of the AI alone",
-        "unit": "% correct",
-        "max": 100,
-        "hidden": false,
-        "bars": [
-          {
-            "name": "GPT-4o",
-            "value": 88.4,
-            "display": "88.4%",
-            "voice": "a"
-          },
-          {
-            "name": "Llama-3.1-8b",
-            "value": 78.7,
-            "display": "78.7%",
-            "voice": "b"
-          }
-        ]
-      },
-      {
-        "label": "Accuracy after seeing the AI's answer",
-        "unit": "% correct",
-        "max": 100,
+        "label": "Average cost per task",
+        "unit": "US dollars",
+        "max": 13.41,
         "hidden": true,
         "bars": [
           {
-            "name": "Workers with GPT-4o",
-            "value": 85.1,
-            "display": "85.1%",
+            "name": "GLM-5.3 (open weights)",
+            "value": 3.99,
+            "display": "$3.99",
             "voice": "a"
           },
           {
-            "name": "Workers with Llama-3.1-8b",
-            "value": 79.5,
-            "display": "79.5%",
+            "name": "Claude Fable 5 (closed)",
+            "value": 13.41,
+            "display": "$13.41",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "With GPT-4o, workers jumped 25 points but still finished 3.3 points below the AI on its own; with the weaker Llama model they edged just past it. A stronger assistant raises the ceiling, but people leave points on the table by under-trusting it.",
-    "caveat": "One study of crowd workers on multiple choice questions, 1,160 and 1,039 paired answers per model; strong for this task, untested for real classroom or professional decisions.",
+    "reveal": "GLM-5.3 averaged $3.99 per task against $13.41, roughly 70 percent less for a one point difference in tasks resolved. On this kind of work, the price gap is now far larger than the quality gap.",
+    "caveat": "One benchmark, reported second-hand by Hugging Face, which hosts open models; the leaderboard's top models resolved 74 percent. The same report shows open models far behind on science tasks, 13 percent against 63 on Terminal-Bench-Science.",
     "sources": [
       {
-        "label": "Kong et al., AI-Assisted Classification under Correlation Neglect and Trust, Table 1 (arXiv)",
-        "link": "https://arxiv.org/abs/2611.05870"
-      },
-      {
-        "label": "MIT News",
-        "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+        "label": "State of Open Source on Hugging Face: Fall 2026",
+        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "If the only coding skill fading away is typing the code, then a coding class that grades students on writing code by hand is grading the wrong thing.",
-    "context": "Simon Willison, back on Lenny's Podcast, says judgment about what to build and how to make it safe still belongs to engineers, while typing it out is fading.",
-    "source": "Simon Willison",
-    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    "claim": "A syllabus AI policy does almost nothing; the rule only works when it sits on each assignment, with the reason for it.",
+    "context": "Ali Söken of the University of Oregon surveyed 334 undergraduates and found 54 percent decide about AI case by case, while only one of 10 students interviewed felt comfortable asking an instructor what was allowed.",
+    "source": "Inside Higher Ed",
+    "link": "https://www.insidehighered.com/opinion/views/2026/12/01/what-your-students-arent-telling-you-about-ai-opinion"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
