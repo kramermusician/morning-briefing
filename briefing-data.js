@@ -1,28 +1,11 @@
 window.BRIEFING = {
-  "date": "2026-12-01",
-  "builtAt": "2026-12-01",
-  "dayName": "Tuesday",
-  "dateLong": "December 1, 2026",
+  "date": "2026-12-02",
+  "builtAt": "2026-12-02",
+  "dayName": "Wednesday",
+  "dateLong": "December 2, 2026",
   "coverLine": "5 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Monday",
-  "yesterday": [
-    {
-      "text": "Ran a trends round on the tournament: 12 judges named the top three traits of 12 entries (Kramer's Ai Ai Ai chart and Circle of Fifths included) from…",
-      "team": ""
-    },
-    {
-      "text": "Reworked the LHUM400 week 1 deck to 48 slides: clickable semester map and lead-sheet agenda, map check quiz, calculator hour blocks and rent mode, sp…",
-      "team": ""
-    },
-    {
-      "text": "Colour-group Jam Box on phones: each phone turns its group's colour and lists the group, the group taps one shared bar; new join page screen deployed…",
-      "team": ""
-    },
-    {
-      "text": "Added LHUM400 to spring-2027.json (Thursday 11:00, 1140 Boylston 2E, draft 16 weeks, week 1 deck and half sheet as class tools) and rebuilt the Teach…",
-      "team": ""
-    }
-  ],
+  "yesterdayLabel": "Tuesday",
+  "yesterday": [],
   "weekWinCount": 5,
   "weekHighlights": [
     {
@@ -94,285 +77,285 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Kim Jong Un arrives in Beijing for his first state visit to China",
-      "blurb": "His armoured train reached Beijing on Tuesday, and China's Foreign Ministry said he is expected to meet Xi Jinping on bilateral relations.",
-      "why": "A closer China and North Korea changes the mood across East Asia, home to many of your students and to the languages you study.",
-      "link": "https://sg.news.yahoo.com/video-shows-kim-jong-uns-082528823.html"
+      "title": "Netanyahu sought US backing to strike Iran and was turned down",
+      "blurb": "Citing AP and CNN, the report says the Trump administration rebuffed the request, while unity-government talks in Israel broke down.",
+      "why": "A wider Iran war would shake the region many students and touring musicians move through, and the oil markets behind every flight.",
+      "link": "https://www.democracynow.org/2026/12/1/headlines"
     },
     {
-      "title": "An AI-voiced song beats TXT and ILLIT to win a Korean TV music show",
-      "blurb": "\"The Adult I Dreamed Of\" by the project MEOMURU, with melody, arrangement and vocals made in Suno, took first place on SBS's Inkigayo with 4,997 points, nearly all from streaming.",
-      "why": "It is the first AI-made track to top a Korean TV music show, a ready case for any class on what counts as a performance and who gets credit.",
-      "link": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate"
+      "title": "Rare daytime Russian attacks kill four in Ukraine",
+      "blurb": "Russia's nuclear energy chief also proposed a local ceasefire near the Zaporizhzhia plant so its power lines can be repaired.",
+      "why": "A ceasefire offer tied to a nuclear plant is the kind of small opening that can signal where talks go next.",
+      "link": "https://www.democracynow.org/2026/12/1/headlines"
     },
     {
-      "title": "Oxford's word of the year is \"slopaganda\"",
-      "blurb": "Oxford University Press picked the blend of AI slop and propaganda after its use rose 1,300 percent in a year; doomerism, microdrama and post-literate were the other finalists.",
-      "why": "A new word with a clear origin story is a gift for an ESL lesson on blends, and it names the media problem your students scroll through daily.",
-      "link": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432"
+      "title": "Jensen Huang questioned by House lawmakers behind closed doors",
+      "blurb": "The Nvidia chief faced questions on whether chips reached China against export controls, and testifies to the Senate Banking Committee on Thursday.",
+      "why": "Chip export rules decide which AI tools get built where, and how much they cost the schools and studios that use them.",
+      "link": "https://www.democracynow.org/2026/12/1/headlines"
     }
   ],
   "feedNews": [
     {
-      "source": "EFL Magazine",
-      "title": "What Makes a Good English Teacher in Japan",
-      "blurb": "Teacher trainers answer a question that sounds simple and is not; worth a read against your own ESL practice.",
-      "link": "https://eflmagazine.com/what-makes-a-good-english-teacher-in-japan/"
+      "source": "Audrey Watters, Second Breakfast",
+      "title": "Maintenance",
+      "blurb": "Watters argues tech culture worships the new and has abandoned care and continuity, and that schools, whose job includes preserving knowledge, should be wary of the rush to embrace AI.",
+      "link": "https://2ndbreakfast.audreywatters.com/maintenance/"
     },
     {
-      "source": "Inside Higher Ed",
-      "title": "Report Urges Colleges to 'Face the Facts' About Excess Capacity",
-      "blurb": "TIAA's research arm says mergers and closures are the most likely path forward for higher ed and should not be read as failures.",
-      "link": "https://www.insidehighered.com/news/business/financial-health/2026/12/01/report-urges-colleges-face-facts-about-excess-capacity"
+      "source": "MIT News",
+      "title": "Children, AI, and chatbots",
+      "blurb": "Sherry Turkle, Mimi Ito and an AI toy maker debate AI companions for kids; Turkle wants chatbots to stop speaking in the first person, Ito opposes age bans.",
+      "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
     },
     {
-      "source": "Inside Higher Ed",
-      "title": "Supreme Court Weighs Title IX Protections for College Employees",
-      "blurb": "After Monday's oral arguments, the case appears to rest on two justices and how they read precedent; the outcome reaches every college employee.",
-      "link": "https://www.insidehighered.com/news/government/courts/2026/12/01/scotus-weighs-title-ix-protections-college-employees"
+      "source": "MIT News",
+      "title": "A new form of memory helps robots learn complex skills",
+      "blurb": "MIT and CMU move the big vision-language model reasoning offline and distill it into a small memory module; the robot arm succeeded about 92 percent of the time.",
+      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
     },
     {
-      "source": "Latent Space",
-      "title": "Your Brain Is Not RAM: Viren Jain, Google Research",
-      "blurb": "A fly brain map went viral as a brain upload; this interview covers what was actually built and what a wiring diagram would need to predict behavior.",
-      "link": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
+      "source": "Two Minute Papers",
+      "title": "DeepMind's New AI Just Changed Weather Forecasting Forever",
+      "blurb": "A short video walk-through of WeatherNext 3, which forecasts hourly at fine resolution from live satellite data; a good model for explaining AI forecasting to a class.",
+      "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4"
     },
     {
       "source": "Simon Willison",
-      "title": "Week Progress",
-      "blurb": "A tiny tool that shows how far through the week you are as a percentage, built to compare against a weekly AI usage allowance.",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/"
+      "title": "ty 1.0",
+      "blurb": "Astral's Python type checker hits 1.0; OpenAI reports a median 24x speedup after switching, useful if you keep Python scripts tidy.",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/"
     },
     {
-      "source": "Andrew Huang",
-      "title": "Did not expect it to go that hard",
-      "blurb": "A new short video from the producer and looper.",
-      "link": "https://www.youtube.com/shorts/CMEfaYeudfU"
+      "source": "Simon Willison",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "blurb": "First video in a daily advent series on Datasette, a free tool for turning spreadsheets into searchable, shareable databases.",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
     }
   ],
   "wordCloud": [
     {
-      "text": "Good English",
+      "text": "Children AI",
       "weight": 5
     },
     {
-      "text": "Report Urges",
+      "text": "Memory Helps",
       "weight": 5
     },
     {
-      "text": "Excess Capacity",
+      "text": "Learn Complex",
       "weight": 5
     },
     {
-      "text": "Supreme Court",
+      "text": "Changed Weather",
       "weight": 5
     },
     {
-      "text": "College Employees",
+      "text": "Large Csv",
       "weight": 5
     },
     {
-      "text": "Ram Viren",
+      "text": "Datasette Datasette",
       "weight": 5
     },
     {
-      "text": "Google Research",
+      "text": "Chatbots",
       "weight": 5
     },
     {
-      "text": "Teacher",
+      "text": "Forecasting",
       "weight": 5
     },
     {
-      "text": "Brain",
+      "text": "Advent",
       "weight": 5
     },
     {
-      "text": "Sounds Simple",
-      "weight": 1
+      "text": "Watters Argues",
+      "weight": 3
     },
     {
-      "text": "Tiny Tool",
-      "weight": 1
+      "text": "Culture Worships",
+      "weight": 3
     },
     {
-      "text": "Percentage Built",
-      "weight": 1
+      "text": "AI Toy",
+      "weight": 3
     },
     {
-      "text": "Makes",
-      "weight": 1
+      "text": "Forecasts Hourly",
+      "weight": 3
     },
     {
-      "text": "Japan",
-      "weight": 1
+      "text": "Astral Python",
+      "weight": 3
     },
     {
-      "text": "Colleges",
-      "weight": 1
+      "text": "Checker Hits",
+      "weight": 3
     },
     {
-      "text": "Face",
-      "weight": 1
+      "text": "Maintenance",
+      "weight": 3
     },
     {
-      "text": "Facts",
-      "weight": 1
+      "text": "Form",
+      "weight": 3
     },
     {
-      "text": "Weighs",
-      "weight": 1
+      "text": "Robots",
+      "weight": 3
     },
     {
-      "text": "Title",
-      "weight": 1
+      "text": "Skills",
+      "weight": 3
     },
     {
-      "text": "Protections",
-      "weight": 1
+      "text": "Model",
+      "weight": 3
     },
     {
-      "text": "Jain",
-      "weight": 1
+      "text": "Deepmind",
+      "weight": 3
     },
     {
-      "text": "Progress",
-      "weight": 1
+      "text": "Forever",
+      "weight": 3
     },
     {
-      "text": "Expect",
-      "weight": 1
+      "text": "Imports",
+      "weight": 3
     },
     {
-      "text": "Hard",
+      "text": "Tech",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Hugging Face",
-        "title": "State of open source AI, Fall 2026: a few months behind, about a tenth of the price",
-        "explainer": "Hugging Face's twice-yearly report says leading open-weight models now reach scores comparable to closed models roughly two to five months later, depending on the benchmark, and are near parity on coding tasks. The gap is still wide in science: on Terminal-Bench-Science, the best open-weight model scored 13 percent against 63 for the top closed model. Clients tagged as AI agents now create about one in seven new repositories on the site. Hugging Face hosts open models, so read it as a well-sourced report from an interested party.",
-        "why": "For a school or a client on a budget, the question is shifting from whether open models are good enough to which tasks they are good enough for.",
-        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        "source": "Ai2 on Hugging Face",
+        "title": "DR Tulu 2: a 4B research agent trained on a simulated web",
+        "explainer": "DR Tulu 2 is a small open model, 4 billion parameters, trained with reinforcement learning to search, read pages and write research answers. Instead of paying for live web searches during training, Ai2 downloaded the relevant pages ahead of time, added distracting pages on purpose, and ran search locally with a deliberately weak engine. The agent trained this way scored slightly higher on the real web than one trained on the real web.",
+        "why": "A capable research agent small enough to run on modest hardware changes what a school or small studio can build without a big cloud bill.",
+        "link": "https://huggingface.co/blog/allenai/dr-tulu2"
       },
       {
-        "source": "Zvi Mowshowitz, Don't Worry About the Vase",
-        "title": "OpenAI proposes pretraining loss as a shared yardstick for model intelligence",
-        "explainer": "OpenAI's chief scientist proposed that labs publish base model log-perplexity: how badly a model, before any fine-tuning, predicts text it has never seen. Lower is better, and OpenAI published its own numbers and suggested labs agree on limits they will not cross until safety monitoring improves. The critique here: it measures pretraining only, so it misses reasoning and post-training, it is hard to compare across labs with different tokenizers, and it can be gamed.",
-        "why": "It is a clear classroom case of a single number standing in for intelligence, with the measurement problems out in the open.",
-        "link": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure"
+        "source": "Latent Space (AI News)",
+        "title": "Amazon Ergo, Amazon's first open-weights model",
+        "explainer": "Ergo is a mixture-of-experts model with 1.1 trillion parameters, of which 55 billion are active for each token, aimed at coding and agent work with a 1 million token context window. A mixture of experts routes each word through a few specialist sub-networks, so it runs cheaper than its size suggests. It is priced on Bedrock at $1 per million input tokens and $3 per million output tokens, and its weights are free to download under a license with a revenue cap for resellers.",
+        "why": "When the biggest cloud company gives away a frontier-class model, the price floor for institutional AI contracts drops, which matters in any consulting conversation.",
+        "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
       },
       {
-        "source": "Allen Institute for AI, on Hugging Face",
-        "title": "Olmicro: five small open base models that mix recurrent and attention layers",
-        "explainer": "Olmicro is a family of five base language models from 275 million to 2.7 billion parameters. Four of every five layers are recurrent layers that keep a fixed-size memory, and only the fifth is an attention layer whose memory grows with the text, so the lab estimates the largest model needs 1.55 GiB to hold a 65,536-token context where an all-attention version would need 7.50. The benchmarks are the lab's own, and it says some rivals do better on long documents; these are research models, not chat assistants.",
-        "why": "Small models that read long documents on a laptop are what make private, offline AI practical for schools.",
-        "link": "https://huggingface.co/blog/allenai/olmicro"
+        "source": "Google DeepMind",
+        "title": "A citation checker that tests whether sources say what you claim",
+        "explainer": "A new plugin for Google's Antigravity workbench checks a manuscript in two steps: it matches every reference against CrossRef, OpenAlex and web search to see if it exists, then reads open-access sources to test whether each one supports the claim attached to it. Anything it cannot confirm is marked inconclusive for a person to review. Google reports 90.2 percent precision and 70.1 percent recall on spotting bad references in its own test set of 17 papers.",
+        "why": "Invented and misattributed citations are the most common AI writing failure students hand in, and this shows what a serious check looks like.",
+        "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
       }
     ],
     "tryThisWeek": {
-      "title": "Turn one scanned handout into clean text with a small open model",
-      "steps": "IBM's new Granite Docling V2 models read a page image and return the whole page as structured text, with tables and reading order kept. Open the free playground linked from the post, upload one scanned handout or photographed worksheet, and export it as Markdown. Check a table and a heading against the original, and you will know in ten minutes whether it can rescue your old paper materials.",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      "title": "Run one reading list through a citation check",
+      "steps": "Take a reading list or a reference page you give students and check every entry: does it exist, and does the source actually say what your handout claims? Use the free Citation Checker in Google Antigravity, or do five entries by hand against CrossRef, then note which errors a tool would have caught and which needed you.",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     "policy": {
-      "title": "University of Alaska regents delay a vote on a system AI statement partly drafted by AI",
-      "blurb": "Regents postponed \"AI Engaged,\" a four-page set of principles for AI use across the system, until their February meeting. Hundreds of faculty objected, mainly because an AI chatbot's role in the first draft was disclosed late.",
-      "link": "https://www.adn.com/alaska-news/education/2026/11/11/ua-faculty-clash-over-postponed-artificial-intelligence-guidelines/"
+      "title": "A Massachusetts sample policy: no student AI tools without independent evidence",
+      "blurb": "The Parabola Center, with input from the Massachusetts Teachers Association, drafted a K-12 model policy that bars student use of an AI product unless independent research shows it improves learning and meets safety and privacy standards. It arrives as Google says schools that reject its AI tools will lose access to its search.",
+      "link": "https://www.wgbh.org/news/local/2026-11-30/new-sample-policy-aims-to-shape-rules-for-ai-use-in-schools"
     }
   },
-  "hook": "An open model solved 69 percent of real coding tasks and a closed one solved 70. Can you guess the gap in the bill?",
+  "hook": "Training an AI researcher on a fake internet made it slightly better. Can you guess how much cheaper the fake internet was?",
   "lead": {
     "kicker": "The story",
-    "title": "Ten thousand AI accounts, no smarter company",
-    "dek": "Ethan Mollick argues that AI makes individuals and tiny teams far more productive but leaves organizations where they were, and that the fix is a design problem nobody has solved.",
+    "title": "The research agent that learned on a fake internet",
+    "dek": "Ai2 trained a small open research agent on downloaded, deliberately messy copies of the web instead of live search, and it came out slightly better and vastly cheaper to train.",
     "paragraphs": [
-      "Mollick starts with what executives tell him. Inside AI-heavy companies, a few teams of two or three people have become, by their account, ten to a hundred times more productive than a year ago. The result is strain and infighting, not a boom. His diagnosis is that today's AI is a single-player tool, and an organization exists to be more than the sum of its players. A company where 10,000 people each have a powerful AI, he writes, simply has 10,000 private AI accounts.",
-      "The evidence on AI as a teammate is early and awkward. Google researchers placed an AI teammate on more than 20 real teams for five months. It did useful work, and it also shared a link to a draft its owner wanted kept private and escalated small problems to senior people. Shared skill libraries, the written instructions companies give their AI, have their own trouble: one study found models struggled to find the right skill when a few good ones were buried among useless ones, and Mollick describes one firm with thousands of untested skills and another where a council approves each one a few times a quarter.",
-      "The larger bets hand whole projects to swarms of agents, or wire the company into a few models so that the old limit on how many people one manager can supervise stops applying. Mollick prefers what he calls a twilight factory, where agents do the work and bring in a person at the right moments. His warning is about what is easy. Cutting costs is a single-player problem and expanding what a company can do is a multiplayer one, so firms that skip the hard part will collect only the cuts."
+      "Deep research agents are models that search, open pages, take notes and write a sourced answer, often making dozens of searches per question. Training them with reinforcement learning means letting them try millions of times, and every try calls a paid search service. Ai2's DR Tulu 2 is a 4 billion parameter model trained that way, and Ai2 reports it leads open agents on 9 of 10 hard benchmarks, within 0.9 points of a model with nearly 100 times as many parameters.",
+      "The trick is a framework called DR-Anything. It gathers the pages a question needs ahead of time, then adds the top results for likely search queries, distractors included, so the practice web is as messy as the real one. Search runs locally on BM25, an old keyword method, chosen because a weak search engine forces the agent to dig. Ai2 says as few as 100 practice questions were enough to improve the agent on a new kind of research task.",
+      "The numbers are the story. Search fees in Ai2's comparison were $17.52 in simulation against $4,548 on the live web, and each attempt waited 0.8 seconds for search instead of 186. Agents trained in simulation averaged 38.2 on three live-web benchmarks against 35.4 for agents trained live. If that holds, building a specialist research agent stops being a big-lab project."
     ],
-    "against": "Most of the evidence is anecdote: the ten to a hundred times figure comes from executive conversations, not measurement, and the essay cites two early studies and no sign yet that any company has made multiplayer AI work. It is also possible the gap closes without redesign, as a new teammate learns the office over time.",
-    "watch": "Whether anyone publishes a measured case of a whole organization, not a small team, getting more done with AI, and whether team-owned AI with an agreed role replaces the personal assistant as the default product.",
-    "ask": "When you consult, are you teaching single players or redesigning the team, and which one is the client actually paying for?",
-    "source": "Ethan Mollick, One Useful Thing",
-    "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+    "against": "These are Ai2's own benchmarks and its own comparison, at one scale, on three test sets; a simulated web can also bake in the blind spots of whoever chose the pages, which matters more for teaching than a benchmark gain.",
+    "watch": "Whether others reproduce the no-gap result with the released environments, and whether anyone builds a simulated web for a field like music history or language teaching.",
+    "ask": "If you could train a small research agent on a curated web of 100 questions from your own course, which course would you pick and which pages would you leave out on purpose?",
+    "source": "Ai2 on Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "One point behind",
-    "tease": "Hugging Face's Fall 2026 report cites DeepSWE's September leaderboard, which runs every model through the same software agent on real coding tasks.",
-    "question": "GLM-5.3, an open-weight model, resolved 69 percent of tasks. Claude Fable 5, a closed model, resolved 70 percent at an average of $13.41 per task. What did GLM-5.3 cost per task?",
+    "title": "The cheap internet won",
+    "tease": "Ai2 trained the same research agent two ways, once against the live web and once against a downloaded simulation of it, then tested both on the real web.",
+    "question": "The simulation-trained agent scored a little higher. How much more did the live-web training spend on search fees?",
     "choices": [
       {
-        "label": "About the same, near $13"
+        "label": "About twice as much"
       },
       {
-        "label": "About $4",
+        "label": "About 25 times as much"
+      },
+      {
+        "label": "About 260 times as much",
         "correct": true
-      },
-      {
-        "label": "About 40 cents"
       }
     ],
     "panels": [
       {
-        "label": "Coding tasks resolved, DeepSWE September leaderboard",
-        "unit": "% of tasks",
-        "max": 100,
+        "label": "Average score on three live-web benchmarks",
+        "unit": "points",
+        "max": 40,
         "hidden": false,
         "bars": [
           {
-            "name": "GLM-5.3 (open weights)",
-            "value": 69,
-            "display": "69%",
+            "name": "Trained in simulation",
+            "value": 38.2,
+            "display": "38.2",
             "voice": "a"
           },
           {
-            "name": "Claude Fable 5 (closed)",
-            "value": 70,
-            "display": "70%",
+            "name": "Trained on the live web",
+            "value": 35.4,
+            "display": "35.4",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Average cost per task",
+        "label": "Search API fees during training",
         "unit": "US dollars",
-        "max": 13.41,
+        "max": 4548,
         "hidden": true,
         "bars": [
           {
-            "name": "GLM-5.3 (open weights)",
-            "value": 3.99,
-            "display": "$3.99",
+            "name": "Trained in simulation",
+            "value": 17.52,
+            "display": "$17.52",
             "voice": "a"
           },
           {
-            "name": "Claude Fable 5 (closed)",
-            "value": 13.41,
-            "display": "$13.41",
+            "name": "Trained on the live web",
+            "value": 4548,
+            "display": "$4,548",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "GLM-5.3 averaged $3.99 per task against $13.41, roughly 70 percent less for a one point difference in tasks resolved. On this kind of work, the price gap is now far larger than the quality gap.",
-    "caveat": "One benchmark, reported second-hand by Hugging Face, which hosts open models; the leaderboard's top models resolved 74 percent. The same report shows open models far behind on science tasks, 13 percent against 63 on Terminal-Bench-Science.",
+    "reveal": "The live-web run spent $4,548 on search against $17.52, about 260 times as much, and scored lower. Realistic practice, distractors included, can beat the real thing when the real thing is slow and expensive.",
+    "caveat": "One lab's own experiment after 200 training updates on three benchmarks; the fees cover search only, not computing time.",
     "sources": [
       {
-        "label": "State of Open Source on Hugging Face: Fall 2026",
-        "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        "label": "Ai2, DR Tulu 2 (Hugging Face blog, Dec 1, 2026)",
+        "link": "https://huggingface.co/blog/allenai/dr-tulu2"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "A syllabus AI policy does almost nothing; the rule only works when it sits on each assignment, with the reason for it.",
-    "context": "Ali Söken of the University of Oregon surveyed 334 undergraduates and found 54 percent decide about AI case by case, while only one of 10 students interviewed felt comfortable asking an instructor what was allowed.",
-    "source": "Inside Higher Ed",
-    "link": "https://www.insidehighered.com/opinion/views/2026/12/01/what-your-students-arent-telling-you-about-ai-opinion"
+    "claim": "A school's first job is maintenance, keeping knowledge intact, and that makes it right to be slow about adopting AI.",
+    "context": "Audrey Watters argues the tech industry's worship of the new has abandoned care and continuity, and reads that as a reason to doubt anyone who says schools must embrace AI now.",
+    "source": "Audrey Watters, Second Breakfast",
+    "link": "https://2ndbreakfast.audreywatters.com/maintenance/"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
