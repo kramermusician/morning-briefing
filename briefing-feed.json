@@ -1,6 +1,6 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-02",
+  "_updated": "2026-12-03",
   "today": [
     {
       "time": "Calendar",
@@ -10,286 +10,280 @@
   "twoWeeks": [],
   "headlines": [
     {
-      "title": "Netanyahu sought US backing to strike Iran and was turned down",
-      "blurb": "Citing AP and CNN, the report says the Trump administration rebuffed the request, while unity-government talks in Israel broke down.",
-      "why": "A wider Iran war would shake the region many students and touring musicians move through, and the oil markets behind every flight.",
-      "link": "https://www.democracynow.org/2026/12/1/headlines"
+      "title": "Jensen Huang testifies for 11 hours behind closed doors",
+      "blurb": "The Nvidia chief denied his company broke any laws or knowingly sold advanced chips to firms that would smuggle them into China.",
+      "why": "Chip export fights decide which AI tools get built where and what schools and studios end up paying for them.",
+      "link": "https://www.democracynow.org/2026/12/2/headlines"
     },
     {
-      "title": "Rare daytime Russian attacks kill four in Ukraine",
-      "blurb": "Russia's nuclear energy chief also proposed a local ceasefire near the Zaporizhzhia plant so its power lines can be repaired.",
-      "why": "A ceasefire offer tied to a nuclear plant is the kind of small opening that can signal where talks go next.",
-      "link": "https://www.democracynow.org/2026/12/1/headlines"
+      "title": "UN investigators find grounds to believe Israel committed war crimes in Lebanon",
+      "blurb": "The report covers the March to June invasion, which displaced at least a million people; investigators also faulted Hezbollah for indiscriminate attacks.",
+      "why": "Students and touring musicians from the region carry this news into class and onto the road.",
+      "link": "https://www.democracynow.org/2026/12/2/headlines"
     },
     {
-      "title": "Jensen Huang questioned by House lawmakers behind closed doors",
-      "blurb": "The Nvidia chief faced questions on whether chips reached China against export controls, and testifies to the Senate Banking Committee on Thursday.",
-      "why": "Chip export rules decide which AI tools get built where, and how much they cost the schools and studios that use them.",
-      "link": "https://www.democracynow.org/2026/12/1/headlines"
+      "title": "Trump approves F-35 sale to Turkey",
+      "blurb": "The deal follows Turkey agreeing to remove Russian-made missile defense systems, as rights groups warn of a crackdown on free expression there.",
+      "why": "Turkey sits at the crossroads of many students' travel and family routes, and its press freedom shapes what artists there can say.",
+      "link": "https://www.democracynow.org/2026/12/2/headlines"
     }
   ],
   "feedNews": [
     {
-      "source": "Audrey Watters, Second Breakfast",
-      "title": "Maintenance",
-      "blurb": "Watters argues tech culture worships the new and has abandoned care and continuity, and that schools, whose job includes preserving knowledge, should be wary of the rush to embrace AI.",
-      "link": "https://2ndbreakfast.audreywatters.com/maintenance/"
-    },
-    {
-      "source": "MIT News",
-      "title": "Children, AI, and chatbots",
-      "blurb": "Sherry Turkle, Mimi Ito and an AI toy maker debate AI companions for kids; Turkle wants chatbots to stop speaking in the first person, Ito opposes age bans.",
-      "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
-    },
-    {
-      "source": "MIT News",
-      "title": "A new form of memory helps robots learn complex skills",
-      "blurb": "MIT and CMU move the big vision-language model reasoning offline and distill it into a small memory module; the robot arm succeeded about 92 percent of the time.",
-      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
-    },
-    {
-      "source": "Two Minute Papers",
-      "title": "DeepMind's New AI Just Changed Weather Forecasting Forever",
-      "blurb": "A short video walk-through of WeatherNext 3, which forecasts hourly at fine resolution from live satellite data; a good model for explaining AI forecasting to a class.",
-      "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4"
+      "source": "Latent Space",
+      "title": "Frontier labs and hyperscalers raise the alarm on post-quantum cryptography",
+      "blurb": "Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a move to post-quantum encryption now, alongside the NSA.",
+      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
     },
     {
       "source": "Simon Willison",
-      "title": "ty 1.0",
-      "blurb": "Astral's Python type checker hits 1.0; OpenAI reports a median 24x speedup after switching, useful if you keep Python scripts tidy.",
-      "link": "https://simonwillison.net/2026/Dec/1/ty/"
+      "title": "Quoting Matthew Prince",
+      "blurb": "Cloudflare's CEO says the companies were briefed on something big behind the encryption warning and cannot share details yet.",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
     },
     {
       "source": "Simon Willison",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "blurb": "First video in a daily advent series on Datasette, a free tool for turning spreadsheets into searchable, shareable databases.",
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+      "title": "Datasette Charts (Datasette Advent Day 2)",
+      "blurb": "A new plugin suggests charts automatically from the shape of a table, a quick way to turn a spreadsheet of class data into pictures.",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+    },
+    {
+      "source": "Robin Sloan",
+      "title": "Dragoncatcher: Ed25519, we hardly knew ye",
+      "blurb": "A short, characteristically stylish lab note from the novelist and tinkerer, arguing that aesthetics matter even in cryptography choices.",
+      "link": "https://www.robinsloan.com/lab/goodbye-ed25519/"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Why LLMs may get the scientific method before they get biology",
+      "blurb": "Octant's Sri Kosuri on whether AI can learn to choose the next experiment well before it understands what happens inside a cell.",
+      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Children AI",
+      "text": "Frontier Labs",
       "weight": 5
     },
     {
-      "text": "Memory Helps",
+      "text": "Hyperscalers Raise",
       "weight": 5
     },
     {
-      "text": "Learn Complex",
+      "text": "Quoting Matthew",
       "weight": 5
     },
     {
-      "text": "Changed Weather",
+      "text": "Datasette Charts",
       "weight": 5
     },
     {
-      "text": "Large Csv",
+      "text": "Hardly Knew",
       "weight": 5
     },
     {
-      "text": "Datasette Datasette",
+      "text": "Scientific Method",
       "weight": 5
     },
     {
-      "text": "Chatbots",
+      "text": "Post-quantum",
       "weight": 5
     },
     {
-      "text": "Forecasting",
+      "text": "Cryptography",
       "weight": 5
+    },
+    {
+      "text": "Encryption Warning",
+      "weight": 3
+    },
+    {
+      "text": "Suggests Charts",
+      "weight": 3
+    },
+    {
+      "text": "Tinkerer Arguing",
+      "weight": 3
+    },
+    {
+      "text": "Next Experiment",
+      "weight": 3
+    },
+    {
+      "text": "Alarm",
+      "weight": 3
+    },
+    {
+      "text": "Cloudflare",
+      "weight": 3
+    },
+    {
+      "text": "Prince",
+      "weight": 3
     },
     {
       "text": "Advent",
-      "weight": 5
-    },
-    {
-      "text": "Watters Argues",
       "weight": 3
     },
     {
-      "text": "Culture Worships",
+      "text": "Dragoncatcher",
       "weight": 3
     },
     {
-      "text": "AI Toy",
+      "text": "Llms",
       "weight": 3
     },
     {
-      "text": "Forecasts Hourly",
+      "text": "Biology",
       "weight": 3
     },
     {
-      "text": "Astral Python",
-      "weight": 3
+      "text": "Anthropic",
+      "weight": 1
     },
     {
-      "text": "Checker Hits",
-      "weight": 3
+      "text": "Apple",
+      "weight": 1
     },
     {
-      "text": "Maintenance",
-      "weight": 3
+      "text": "Google",
+      "weight": 1
     },
     {
-      "text": "Form",
-      "weight": 3
+      "text": "Microsoft",
+      "weight": 1
     },
     {
-      "text": "Robots",
-      "weight": 3
-    },
-    {
-      "text": "Skills",
-      "weight": 3
-    },
-    {
-      "text": "Model",
-      "weight": 3
-    },
-    {
-      "text": "Deepmind",
-      "weight": 3
-    },
-    {
-      "text": "Forever",
-      "weight": 3
-    },
-    {
-      "text": "Imports",
-      "weight": 3
-    },
-    {
-      "text": "Tech",
+      "text": "Openai",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
+        "source": "ServiceNow AI on Hugging Face",
+        "title": "EVA-Bench goes multilingual: voice agents that ace English stumble in Japanese and Korean",
+        "explainer": "EVA-Bench tests voice agents, AI systems you talk to on the phone, on 213 realistic customer-service calls; the new release runs every call in nine languages. It catches errors English tests never see, such as hearing the letter Q as the digit 9 (both are kyu in Japanese) or using verb forms of the wrong gender. Accuracy fell 35 points below English on average in Japanese and 26 in Korean, while German stayed within 6.",
+        "why": "It is hard evidence that English benchmark scores say little about how an AI tool will treat a multilingual class.",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      },
+      {
         "source": "Ai2 on Hugging Face",
-        "title": "DR Tulu 2: a 4B research agent trained on a simulated web",
-        "explainer": "DR Tulu 2 is a small open model, 4 billion parameters, trained with reinforcement learning to search, read pages and write research answers. Instead of paying for live web searches during training, Ai2 downloaded the relevant pages ahead of time, added distracting pages on purpose, and ran search locally with a deliberately weak engine. The agent trained this way scored slightly higher on the real web than one trained on the real web.",
-        "why": "A capable research agent small enough to run on modest hardware changes what a school or small studio can build without a big cloud bill.",
-        "link": "https://huggingface.co/blog/allenai/dr-tulu2"
+        "title": "MolmoWeb 2: open web agents that learn by practicing on live sites",
+        "explainer": "MolmoWeb 2 is a family of open models (4B to 27B parameters) that browse the web by looking at screenshots and clicking, typing and scrolling like a person. After imitation training, Ai2 used reinforcement learning: the agent tried tasks on real websites and a judge model told it whether it succeeded. The 27B model fully completed 46.0 percent of complex browsing tasks on the Odysseys benchmark, and Ai2 released weights, data and training code.",
+        "why": "Open, inspectable browsing agents are what a school or consulting client can actually audit before letting one loose on their systems.",
+        "link": "https://huggingface.co/blog/allenai/molmoweb2"
       },
       {
-        "source": "Latent Space (AI News)",
-        "title": "Amazon Ergo, Amazon's first open-weights model",
-        "explainer": "Ergo is a mixture-of-experts model with 1.1 trillion parameters, of which 55 billion are active for each token, aimed at coding and agent work with a 1 million token context window. A mixture of experts routes each word through a few specialist sub-networks, so it runs cheaper than its size suggests. It is priced on Bedrock at $1 per million input tokens and $3 per million output tokens, and its weights are free to download under a license with a revenue cap for resellers.",
-        "why": "When the biggest cloud company gives away a frontier-class model, the price floor for institutional AI contracts drops, which matters in any consulting conversation.",
-        "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
-      },
-      {
-        "source": "Google DeepMind",
-        "title": "A citation checker that tests whether sources say what you claim",
-        "explainer": "A new plugin for Google's Antigravity workbench checks a manuscript in two steps: it matches every reference against CrossRef, OpenAlex and web search to see if it exists, then reads open-access sources to test whether each one supports the claim attached to it. Anything it cannot confirm is marked inconclusive for a person to review. Google reports 90.2 percent precision and 70.1 percent recall on spotting bad references in its own test set of 17 papers.",
-        "why": "Invented and misattributed citations are the most common AI writing failure students hand in, and this shows what a serious check looks like.",
-        "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        "source": "OpenAI News",
+        "title": "Business users are leaning on the biggest reasoning models",
+        "explainer": "OpenAI's economists tracked business accounts from April 20 to November 22. Weekly requests to its large reasoning models per active user grew 3.5 times, while all requests grew 1.4 times, and engineering and IT used the big models most. This is the vendor's own data about its own product, so read it as a signal, not a census.",
+        "why": "Clients will ask whether they need the expensive model; this is the first usage data, with a conflict of interest attached, that speaks to it.",
+        "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
       }
     ],
     "tryThisWeek": {
-      "title": "Run one reading list through a citation check",
-      "steps": "Take a reading list or a reference page you give students and check every entry: does it exist, and does the source actually say what your handout claims? Use the free Citation Checker in Google Antigravity, or do five entries by hand against CrossRef, then note which errors a tool would have caught and which needed you.",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "title": "Run the copy-paste test on your own practice items",
+      "steps": "Take ten practice questions you assign online, select all the text on each page, and paste it into a Google search bar without reading it. Count how many the AI Overview answers correctly, then note which formats survived. Twenty minutes tells you which homework is practice and which is now a formality.",
+      "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
     },
     "policy": {
-      "title": "A Massachusetts sample policy: no student AI tools without independent evidence",
-      "blurb": "The Parabola Center, with input from the Massachusetts Teachers Association, drafted a K-12 model policy that bars student use of an AI product unless independent research shows it improves learning and meets safety and privacy standards. It arrives as Google says schools that reject its AI tools will lose access to its search.",
-      "link": "https://www.wgbh.org/news/local/2026-11-30/new-sample-policy-aims-to-shape-rules-for-ai-use-in-schools"
+      "title": "SUNY campuses must publish AI policies by December 31",
+      "blurb": "A State University of New York system policy requires every campus to publish or update its AI policies by the end of this month, with at most a two-month extension for good cause.",
+      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
     }
   },
-  "hook": "Training an AI researcher on a fake internet made it slightly better. Can you guess how much cheaper the fake internet was?",
+  "hook": "If a student pasted a math problem into Google without reading it, how often would the answer come back right?",
   "lead": {
     "kicker": "The story",
-    "title": "The research agent that learned on a fake internet",
-    "dek": "Ai2 trained a small open research agent on downloaded, deliberately messy copies of the web instead of live search, and it came out slightly better and vastly cheaper to train.",
+    "title": "The homework that answers itself",
+    "dek": "A math educator pasted Khan Academy problems into Google without reading them, and the AI Overview got most of them right, even in schools that block chatbots.",
     "paragraphs": [
-      "Deep research agents are models that search, open pages, take notes and write a sourced answer, often making dozens of searches per question. Training them with reinforcement learning means letting them try millions of times, and every try calls a paid search service. Ai2's DR Tulu 2 is a 4 billion parameter model trained that way, and Ai2 reports it leads open agents on 9 of 10 hard benchmarks, within 0.9 points of a model with nearly 100 times as many parameters.",
-      "The trick is a framework called DR-Anything. It gathers the pages a question needs ahead of time, then adds the top results for likely search queries, distractors included, so the practice web is as messy as the real one. Search runs locally on BM25, an old keyword method, chosen because a weak search engine forces the agent to dig. Ai2 says as few as 100 practice questions were enough to improve the agent on a new kind of research task.",
-      "The numbers are the story. Search fees in Ai2's comparison were $17.52 in simulation against $4,548 on the live web, and each attempt waited 0.8 seconds for search instead of 186. Agents trained in simulation averaged 38.2 on three live-web benchmarks against 35.4 for agents trained live. If that holds, building a specialist research agent stops being a big-lab project."
+      "Dan Meyer, who writes the Mathworlds newsletter, tested a trick teachers had been reporting to him. Select everything on a practice page, menus and ads included, paste it into the browser's address bar, and Google's AI Overview returns the answer. No chatbot needs to be open; the search page itself does the work.",
+      "He drew ten random Khan Academy problems from each of 12 grade levels and called an item AI susceptible if the answer came back with zero engagement with the problem. 88 percent did. Images were no protection, because careful alt text written for blind students is copied along with everything else; what resisted were graphing inputs, missing alt text and dropped negative signs.",
+      "The test lands in a fight already underway. New York City and Los Angeles banned AI in September, Google made its school AI opt-in in November but kept the Overview tied to Search, Los Angeles switched the Overview off on November 27, and parents in eight states sued Google on December 1. Meyer's point is that the item type matters: 84 percent of his sample asked for a number or a multiple-choice pick, the formats AI clears most easily."
     ],
-    "against": "These are Ai2's own benchmarks and its own comparison, at one scale, on three test sets; a simulated web can also bake in the blind spots of whoever chose the pages, which matters more for teaching than a benchmark gain.",
-    "watch": "Whether others reproduce the no-gap result with the released environments, and whether anyone builds a simulated web for a field like music history or language teaching.",
-    "ask": "If you could train a small research agent on a curated web of 100 questions from your own course, which course would you pick and which pages would you leave out on purpose?",
-    "source": "Ai2 on Hugging Face",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2"
+    "against": "One person ran this on a small sample of one platform, and AI susceptible measures what a student could do, not what students actually do; Meyer also helps build a competing curriculum at Amplify, which he discloses.",
+    "watch": "Whether Khan Academy or its donors publish time-to-mastery data comparing 2026 with 2022, which Meyer says would show the real effect.",
+    "ask": "Which of your online practice tasks would survive the copy-paste test, and which ones would you move to paper or to talk?",
+    "source": "Dan Meyer, Mathworlds",
+    "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "The cheap internet won",
-    "tease": "Ai2 trained the same research agent two ways, once against the live web and once against a downloaded simulation of it, then tested both on the real web.",
-    "question": "The simulation-trained agent scored a little higher. How much more did the live-web training spend on search fees?",
+    "title": "The test that takes itself",
+    "tease": "Dan Meyer sampled Khan Academy practice problems across 12 grade levels and pasted each, unread, into Google search.",
+    "question": "What share did Google's AI Overview answer correctly with no thinking from the student?",
     "choices": [
       {
-        "label": "About twice as much"
+        "label": "About a third"
       },
       {
-        "label": "About 25 times as much"
+        "label": "About half"
       },
       {
-        "label": "About 260 times as much",
+        "label": "Nearly nine in ten",
         "correct": true
       }
     ],
     "panels": [
       {
-        "label": "Average score on three live-web benchmarks",
-        "unit": "points",
-        "max": 40,
+        "label": "Share of sampled problems by answer format",
+        "unit": "percent",
+        "max": 100,
         "hidden": false,
         "bars": [
           {
-            "name": "Trained in simulation",
-            "value": 38.2,
-            "display": "38.2",
+            "name": "Type a number or pick a choice",
+            "value": 84,
+            "display": "84%",
             "voice": "a"
           },
           {
-            "name": "Trained on the live web",
-            "value": 35.4,
-            "display": "35.4",
+            "name": "Other formats, like graphing",
+            "value": 16,
+            "display": "16%",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Search API fees during training",
-        "unit": "US dollars",
-        "max": 4548,
+        "label": "Share the AI Overview answered with zero engagement",
+        "unit": "percent",
+        "max": 100,
         "hidden": true,
         "bars": [
           {
-            "name": "Trained in simulation",
-            "value": 17.52,
-            "display": "$17.52",
+            "name": "AI susceptible",
+            "value": 88,
+            "display": "88%",
             "voice": "a"
           },
           {
-            "name": "Trained on the live web",
-            "value": 4548,
-            "display": "$4,548",
+            "name": "Not susceptible",
+            "value": 12,
+            "display": "12%",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "The live-web run spent $4,548 on search against $17.52, about 260 times as much, and scored lower. Realistic practice, distractors included, can beat the real thing when the real thing is slow and expensive.",
-    "caveat": "One lab's own experiment after 200 training updates on three benchmarks; the fees cover search only, not computing time.",
+    "reveal": "88 percent came back right without the student reading a word. Formats that ask for a number or a letter are the easiest for AI to clear, and most online practice is built from them.",
+    "caveat": "One educator's informal test on one platform; 16 and 12 percent are the remainders of his 84 and 88 percent figures.",
     "sources": [
       {
-        "label": "Ai2, DR Tulu 2 (Hugging Face blog, Dec 1, 2026)",
-        "link": "https://huggingface.co/blog/allenai/dr-tulu2"
+        "label": "Dan Meyer, Google's AI Overview Is Killing Math Practice Software (Mathworlds, Dec 2, 2026)",
+        "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "A school's first job is maintenance, keeping knowledge intact, and that makes it right to be slow about adopting AI.",
-    "context": "Audrey Watters argues the tech industry's worship of the new has abandoned care and continuity, and reads that as a reason to doubt anyone who says schools must embrace AI now.",
-    "source": "Audrey Watters, Second Breakfast",
-    "link": "https://2ndbreakfast.audreywatters.com/maintenance/"
+    "claim": "Practice that AI can answer is still worth assigning, for the same reason gym class survived the forklift.",
+    "context": "Dan Meyer calls 'if AI can solve it, why practice it?' shortsighted, and proposes locked-down browsers, explaining your work to peers, and paper instead of dropping the practice.",
+    "source": "Dan Meyer, Mathworlds",
+    "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
   }
 }
