@@ -70,11 +70,56 @@ window.BRIEFING = {
   ],
   "today": [
     {
-      "time": "Calendar",
-      "title": "Calendar did not load this morning"
+      "time": "All day",
+      "title": "Ben's birthday"
+    },
+    {
+      "time": "9:00 AM",
+      "title": "ESL1 &middot; 130 rm 205"
+    },
+    {
+      "time": "11:00 AM",
+      "title": "ESL3 &middot; 130 rm 205"
+    },
+    {
+      "time": "2:00 PM",
+      "title": "LENS 9A &middot; 7 rm 103"
     }
   ],
-  "twoWeeks": [],
+  "twoWeeks": [
+    {
+      "date": "Fri Dec 4",
+      "title": "Last day to drop books for the LA&S Children's Book Drive"
+    },
+    {
+      "date": "Sun Dec 6",
+      "title": "Athletic vs Real Madrid &middot; KKAS Monthly Assessment &middot; Seven-Language Quarterly Review"
+    },
+    {
+      "date": "Mon Dec 7",
+      "title": "Jose Soto coffee &middot; LENS 9C &middot; LENS 9B &middot; Cantab open mic"
+    },
+    {
+      "date": "Tue Dec 8",
+      "title": "ESL1 &middot; ESL3"
+    },
+    {
+      "date": "Wed Dec 9",
+      "title": "Tutoring &middot; Brighton Bangers"
+    },
+    {
+      "date": "Thu Dec 10",
+      "title": "ESL1 &middot; ESL3 &middot; LENS 9A"
+    },
+    {
+      "date": "Fri Dec 11",
+      "title": "TEDxBerklee speaker application due 11:59 pm &middot; Salsa at La Fabrica"
+    },
+    {
+      "date": "Mon Dec 14",
+      "title": "Cantab open mic"
+    }
+  ],
   "workOn": [
     {
       "verb": "Reuse",
