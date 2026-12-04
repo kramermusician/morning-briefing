@@ -1,20 +1,11 @@
 window.BRIEFING = {
-  "date": "2026-12-03",
-  "builtAt": "2026-12-03",
-  "dayName": "Thursday",
-  "dateLong": "December 3, 2026",
+  "date": "2026-12-04",
+  "builtAt": "2026-12-04",
+  "dayName": "Friday",
+  "dateLong": "December 4, 2026",
   "coverLine": "6 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Wednesday",
-  "yesterday": [
-    {
-      "text": "Built Tres misterios para un detective for Mark: three Spanish logic-grid mysteries (chess, soccer, piano) with who/with what/where grids, 26-word vo…",
-      "team": ""
-    },
-    {
-      "text": "New reusable builder scripts/pdf-builders/build_mark_spanish_mysteries.py (swap the MYSTERIES list for new themes)",
-      "team": ""
-    }
-  ],
+  "yesterdayLabel": "Thursday",
+  "yesterday": [],
   "weekWinCount": 6,
   "weekHighlights": [
     {
@@ -71,26 +62,14 @@ window.BRIEFING = {
   "today": [
     {
       "time": "All day",
-      "title": "Ben's birthday"
+      "title": "Last day to drop books for the LA&S Children's Book Drive"
     },
     {
-      "time": "9:00 AM",
-      "title": "ESL1 &middot; 130 rm 205"
-    },
-    {
-      "time": "11:00 AM",
-      "title": "ESL3 &middot; 130 rm 205"
-    },
-    {
-      "time": "2:00 PM",
-      "title": "LENS 9A &middot; 7 rm 103"
+      "time": "5:00 PM",
+      "title": "Lift, 20 min"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Fri Dec 4",
-      "title": "Last day to drop books for the LA&S Children's Book Drive"
-    },
     {
       "date": "Sun Dec 6",
       "title": "Athletic vs Real Madrid &middot; KKAS Monthly Assessment &middot; Seven-Language Quarterly Review"
@@ -118,295 +97,305 @@ window.BRIEFING = {
     {
       "date": "Mon Dec 14",
       "title": "Cantab open mic"
+    },
+    {
+      "date": "Thu Dec 17",
+      "title": "Zemany 4pm (330)"
     }
   ],
   "workOn": [
     {
       "verb": "Reuse",
-      "title": "Chappell Roan perseverance reading",
-      "action": "Pull a quote from it for your TEDx proposal."
+      "title": "Art Essay Student Rubric",
+      "action": "Adapt the tick-box rubric format for LENS final projects."
     },
     {
-      "verb": "Revisit",
-      "title": "Fall 2024 teaching evaluation",
-      "action": "Skim it before the semester audit and note what changed."
+      "verb": "Reflect",
+      "title": "Your 2024 Fall Report",
+      "action": "Reread the evaluation before writing end-of-semester reflections."
     }
   ],
   "headlines": [
     {
-      "title": "Jensen Huang testifies for 11 hours behind closed doors",
-      "blurb": "The Nvidia chief denied his company broke any laws or knowingly sold advanced chips to firms that would smuggle them into China.",
-      "why": "Chip export fights decide which AI tools get built where and what schools and studios end up paying for them.",
-      "link": "https://www.democracynow.org/2026/12/2/headlines"
+      "title": "Iran threatens to strike AI data centers as fighting spreads around the Strait of Hormuz",
+      "blurb": "A senior Iranian security official named US AI data centers as targets, as drones and mines hit ships leaving the strait.",
+      "why": "AI infrastructure is now named as a military target, which puts the tools schools rent on a geopolitical map.",
+      "link": "https://www.democracynow.org/2026/12/3/headlines"
     },
     {
-      "title": "UN investigators find grounds to believe Israel committed war crimes in Lebanon",
-      "blurb": "The report covers the March to June invasion, which displaced at least a million people; investigators also faulted Hezbollah for indiscriminate attacks.",
-      "why": "Students and touring musicians from the region carry this news into class and onto the road.",
-      "link": "https://www.democracynow.org/2026/12/2/headlines"
+      "title": "Russian strikes on Ukraine kill more than two dozen, including a National Opera bassist",
+      "blurb": "Oleksandr Melnyk was killed by a strike outside the opera house in central Kyiv that also injured several artists.",
+      "why": "Musicians are on the casualty lists, and Ukrainian students and colleagues carry this into rehearsal rooms.",
+      "link": "https://www.democracynow.org/2026/12/3/headlines"
     },
     {
-      "title": "Trump approves F-35 sale to Turkey",
-      "blurb": "The deal follows Turkey agreeing to remove Russian-made missile defense systems, as rights groups warn of a crackdown on free expression there.",
-      "why": "Turkey sits at the crossroads of many students' travel and family routes, and its press freedom shapes what artists there can say.",
-      "link": "https://www.democracynow.org/2026/12/2/headlines"
+      "title": "November was the first month on record above 2 degrees Celsius of warming",
+      "blurb": "The global average surface temperature topped the Paris accord's upper limit for a full month for the first time.",
+      "why": "Climate is the backdrop to every touring, travel and teaching plan students make for the next decade.",
+      "link": "https://www.democracynow.org/2026/12/3/headlines"
     }
   ],
   "feedNews": [
     {
-      "source": "Latent Space",
-      "title": "Frontier labs and hyperscalers raise the alarm on post-quantum cryptography",
-      "blurb": "Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urge a move to post-quantum encryption now, alongside the NSA.",
-      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+      "source": "Sandy Millin",
+      "title": "Reflections on being a beginner: BSL Level 1, lesson 5",
+      "blurb": "An experienced ELT trainer learning British Sign Language notes which colour and animal signs are logical and which are not, a useful reminder of what beginners feel.",
+      "link": "https://sandymillin.wordpress.com/2026/12/03/bsl-level-1-course-lesson-5/"
+    },
+    {
+      "source": "EFL Magazine",
+      "title": "The forgetting curve in the classroom: a five-minute vocabulary review routine",
+      "blurb": "A no-software spaced review routine for the start of each lesson, easy to drop into an ESL warm-up.",
+      "link": "https://eflmagazine.com/forgetting-curve-vocabulary-review-schedule/"
+    },
+    {
+      "source": "Berklee Online, Take Note",
+      "title": "Songwriter vs. artist: identity, branding and authenticity",
+      "blurb": "How writers who also perform decide which songs to keep and which to give away, with Sia and Bruno Mars as examples.",
+      "link": "https://online.berklee.edu/takenote/songwriter-vs-artist-understanding-artist-identity-branding-and-authenticity/"
     },
     {
       "source": "Simon Willison",
-      "title": "Quoting Matthew Prince",
-      "blurb": "Cloudflare's CEO says the companies were briefed on something big behind the encryption warning and cannot share details yet.",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
-    },
-    {
-      "source": "Simon Willison",
-      "title": "Datasette Charts (Datasette Advent Day 2)",
-      "blurb": "A new plugin suggests charts automatically from the shape of a table, a quick way to turn a spreadsheet of class data into pictures.",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
-    },
-    {
-      "source": "Robin Sloan",
-      "title": "Dragoncatcher: Ed25519, we hardly knew ye",
-      "blurb": "A short, characteristically stylish lab note from the novelist and tinkerer, arguing that aesthetics matter even in cryptography choices.",
-      "link": "https://www.robinsloan.com/lab/goodbye-ed25519/"
+      "title": "Creating tables and data entry in Datasette (Advent Day 3)",
+      "blurb": "A short video on building and editing tables in the browser, a plain way to keep class data in one queryable place.",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
     },
     {
       "source": "Latent Space",
-      "title": "Why LLMs may get the scientific method before they get biology",
-      "blurb": "Octant's Sri Kosuri on whether AI can learn to choose the next experiment well before it understands what happens inside a cell.",
-      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+      "title": "Cognition raises at a $78B valuation, Baseten at $30B",
+      "blurb": "More than $6B in one day for the company behind the Devin coding agent and one of its inference providers, a sign of where AI money is flowing.",
+      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+    },
+    {
+      "source": "Marc Rebillet",
+      "title": "JUST FUCKING AROUND",
+      "blurb": "A new long-form loop session where he builds a song slowly from scratch, live.",
+      "link": "https://www.youtube.com/watch?v=bRNjHHUyn9Q"
     }
   ],
   "wordCloud": [
     {
-      "text": "Frontier Labs",
+      "text": "Beginner Bsl",
       "weight": 5
     },
     {
-      "text": "Hyperscalers Raise",
+      "text": "Forgetting Curve",
       "weight": 5
     },
     {
-      "text": "Quoting Matthew",
+      "text": "Five-minute Vocabulary",
       "weight": 5
     },
     {
-      "text": "Datasette Charts",
+      "text": "Artist Identity",
       "weight": 5
     },
     {
-      "text": "Hardly Knew",
+      "text": "Creating Tables",
       "weight": 5
     },
     {
-      "text": "Scientific Method",
+      "text": "Data Entry",
       "weight": 5
     },
     {
-      "text": "Post-quantum",
+      "text": "Cognition Raises",
       "weight": 5
     },
     {
-      "text": "Cryptography",
+      "text": "Valuation Baseten",
       "weight": 5
     },
     {
-      "text": "Encryption Warning",
-      "weight": 3
+      "text": "Lesson",
+      "weight": 5
     },
     {
-      "text": "Suggests Charts",
-      "weight": 3
+      "text": "Review",
+      "weight": 5
     },
     {
-      "text": "Tinkerer Arguing",
-      "weight": 3
+      "text": "Routine",
+      "weight": 5
     },
     {
-      "text": "Next Experiment",
-      "weight": 3
-    },
-    {
-      "text": "Alarm",
-      "weight": 3
-    },
-    {
-      "text": "Cloudflare",
-      "weight": 3
-    },
-    {
-      "text": "Prince",
-      "weight": 3
-    },
-    {
-      "text": "Advent",
-      "weight": 3
-    },
-    {
-      "text": "Dragoncatcher",
-      "weight": 3
-    },
-    {
-      "text": "Llms",
-      "weight": 3
-    },
-    {
-      "text": "Biology",
-      "weight": 3
-    },
-    {
-      "text": "Anthropic",
+      "text": "Language Notes",
       "weight": 1
     },
     {
-      "text": "Apple",
+      "text": "Give Away",
       "weight": 1
     },
     {
-      "text": "Google",
+      "text": "Long-form Loop",
       "weight": 1
     },
     {
-      "text": "Microsoft",
+      "text": "Scratch Live",
       "weight": 1
     },
     {
-      "text": "Openai",
+      "text": "Reflections",
+      "weight": 1
+    },
+    {
+      "text": "Level",
+      "weight": 1
+    },
+    {
+      "text": "Sign",
+      "weight": 1
+    },
+    {
+      "text": "Classroom",
+      "weight": 1
+    },
+    {
+      "text": "Songwriter",
+      "weight": 1
+    },
+    {
+      "text": "Branding",
+      "weight": 1
+    },
+    {
+      "text": "Authenticity",
+      "weight": 1
+    },
+    {
+      "text": "Keep",
+      "weight": 1
+    },
+    {
+      "text": "Datasette",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "ServiceNow AI on Hugging Face",
-        "title": "EVA-Bench goes multilingual: voice agents that ace English stumble in Japanese and Korean",
-        "explainer": "EVA-Bench tests voice agents, AI systems you talk to on the phone, on 213 realistic customer-service calls; the new release runs every call in nine languages. It catches errors English tests never see, such as hearing the letter Q as the digit 9 (both are kyu in Japanese) or using verb forms of the wrong gender. Accuracy fell 35 points below English on average in Japanese and 26 in Korean, while German stayed within 6.",
-        "why": "It is hard evidence that English benchmark scores say little about how an AI tool will treat a multilingual class.",
-        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+        "source": "Hugging Face",
+        "title": "Qwen 4: a 56-billion-parameter open model that uses under 4 billion per word",
+        "explainer": "Qwen4-35B-A3B is an open-weight model from Alibaba's Qwen team that reads text, images and video and holds up to a million tokens of context. It is a mixture of experts: of about 56 billion stored parameters, roughly 3.8 billion do the work for any one token, which is why it can run on a well-equipped desktop. It ships under the Apache-2.0 license with ready-made versions for llama.cpp, MLX and vLLM.",
+        "why": "A strong vision-and-text model that runs offline is the backbone of any AI classroom tool that must keep student work on the school's own machine.",
+        "link": "https://huggingface.co/blog/qwen4"
       },
       {
         "source": "Ai2 on Hugging Face",
-        "title": "MolmoWeb 2: open web agents that learn by practicing on live sites",
-        "explainer": "MolmoWeb 2 is a family of open models (4B to 27B parameters) that browse the web by looking at screenshots and clicking, typing and scrolling like a person. After imitation training, Ai2 used reinforcement learning: the agent tried tasks on real websites and a judge model told it whether it succeeded. The 27B model fully completed 46.0 percent of complex browsing tasks on the Odysseys benchmark, and Ai2 released weights, data and training code.",
-        "why": "Open, inspectable browsing agents are what a school or consulting client can actually audit before letting one loose on their systems.",
-        "link": "https://huggingface.co/blog/allenai/molmoweb2"
+        "title": "Molmo 3: an open vision model that points, measures depth and works in 3D",
+        "explainer": "Molmo 3 is a family of open vision-language models (4B and 8B) that answers by pointing at places in a photo, outlining objects, or estimating how far away and which way a surface faces. Instead of writing coordinates as text, it uses special tokens tied to image locations, which Ai2 found more accurate. Weights, training data and code are all released.",
+        "why": "Pointing at the exact key, fret or word in a photo is a more checkable answer than a paragraph, which matters when students learn from it.",
+        "link": "https://huggingface.co/blog/allenai/molmo3"
       },
       {
-        "source": "OpenAI News",
-        "title": "Business users are leaning on the biggest reasoning models",
-        "explainer": "OpenAI's economists tracked business accounts from April 20 to November 22. Weekly requests to its large reasoning models per active user grew 3.5 times, while all requests grew 1.4 times, and engineering and IT used the big models most. This is the vendor's own data about its own product, so read it as a signal, not a census.",
-        "why": "Clients will ask whether they need the expensive model; this is the first usage data, with a conflict of interest attached, that speaks to it.",
-        "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        "source": "EdSurge",
+        "title": "Teachers still spend as long fixing AI lesson output as they did three years ago",
+        "explainer": "A study led by Candace Walkington at Southern Methodist University followed seven middle school math teachers, teaching 521 students, who used ChatGPT to personalize word problems. A problem about video games in general missed; one built around a single game title landed, and teachers kept stepping in to fix what came back. Walkington says the effort to adapt the output has not shrunk over three years, even with training.",
+        "why": "It is a clear, citable case that personalization by AI costs teacher time rather than saving it, a point clients rarely budget for.",
+        "link": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom"
       }
     ],
     "tryThisWeek": {
-      "title": "Run the copy-paste test on your own practice items",
-      "steps": "Take ten practice questions you assign online, select all the text on each page, and paste it into a Google search bar without reading it. Count how many the AI Overview answers correctly, then note which formats survived. Twenty minutes tells you which homework is practice and which is now a formality.",
-      "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
+      "title": "Make a vision model point instead of describe",
+      "steps": "Open the free Molmo 3 playground and upload one photo from your teaching, such as a keyboard, a guitar neck or a page of a chart. Ask it to point to one specific thing (middle C, the third fret on the G string, the bridge) and check whether the dot lands in the right place. Ten photos in twenty minutes tells you whether pointing is reliable enough to build a practice check around.",
+      "link": "https://playground.allenai.org/?model=molmo3-8b"
     },
     "policy": {
-      "title": "SUNY campuses must publish AI policies by December 31",
-      "blurb": "A State University of New York system policy requires every campus to publish or update its AI policies by the end of this month, with at most a two-month extension for good cause.",
-      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
+      "title": "AAUP report: faculty use AI to cover for vanished support staff",
+      "blurb": "A new American Association of University Professors report, based on a survey of more than 200 faculty, finds many use AI reluctantly to replace lost TAs and graders, and urges faculty to question campus AI contracts.",
+      "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
     }
   },
-  "hook": "If a student pasted a math problem into Google without reading it, how often would the answer come back right?",
+  "hook": "Of the 56 billion numbers inside today's new open model, how many does it actually use to write each word?",
   "lead": {
     "kicker": "The story",
-    "title": "The homework that answers itself",
-    "dek": "A math educator pasted Khan Academy problems into Google without reading them, and the AI Overview got most of them right, even in schools that block chatbots.",
+    "title": "The big model that mostly sleeps",
+    "dek": "Alibaba's Qwen 4 arrived as open weights that read text, images and video, and it is built so that almost all of it sits idle on any given word, which is how a frontier-class model fits on a desk.",
     "paragraphs": [
-      "Dan Meyer, who writes the Mathworlds newsletter, tested a trick teachers had been reporting to him. Select everything on a practice page, menus and ads included, paste it into the browser's address bar, and Google's AI Overview returns the answer. No chatbot needs to be open; the search page itself does the work.",
-      "He drew ten random Khan Academy problems from each of 12 grade levels and called an item AI susceptible if the answer came back with zero engagement with the problem. 88 percent did. Images were no protection, because careful alt text written for blind students is copied along with everything else; what resisted were graphing inputs, missing alt text and dropped negative signs.",
-      "The test lands in a fight already underway. New York City and Los Angeles banned AI in September, Google made its school AI opt-in in November but kept the Overview tied to Search, Los Angeles switched the Overview off on November 27, and parents in eight states sued Google on December 1. Meyer's point is that the item type matters: 84 percent of his sample asked for a number or a multiple-choice pick, the formats AI clears most easily."
+      "Qwen4-35B-A3B went up on Hugging Face this morning under the Apache-2.0 license, with day-one support in the tools people use to run models at home: llama.cpp, MLX for Apple Silicon, vLLM and SGLang. It takes text, images and video, holds a context of a million tokens, and lets you dial its reasoning effort from off to extra high.",
+      "The trick is in the name. The model stores about 56 billion parameters, but a router sends each token to 8 of 256 small expert networks plus one shared expert, so only about 3.8 billion are active at a time. Another 20.5 billion sit in a lookup table that each token reads just 16 rows of. Three of every four layers use a fixed-size running memory instead of full attention, and the fourth looks back at up to 2,048 selected tokens, which keeps long documents cheap.",
+      "What changes is where capable AI can live. Hugging Face reports a 22 percent generation speedup on an Apple M5 laptop with the 4-bit file and a built-in drafting trick. For a school or a studio, a model like this means image reading, transcription cleanup and feedback drafting can happen on a machine in the room, with nothing sent to a vendor."
     ],
-    "against": "One person ran this on a small sample of one platform, and AI susceptible measures what a student could do, not what students actually do; Meyer also helps build a competing curriculum at Amplify, which he discloses.",
-    "watch": "Whether Khan Academy or its donors publish time-to-mastery data comparing 2026 with 2022, which Meyer says would show the real effect.",
-    "ask": "Which of your online practice tasks would survive the copy-paste test, and which ones would you move to paper or to talk?",
-    "source": "Dan Meyer, Mathworlds",
-    "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
+    "against": "The launch post offers no independent numbers: its benchmark claims are the Qwen team's own, picked by the release partner, and phrases like punches above its size are marketing. A 56-billion-parameter file still needs a lot of memory even when few parameters are active, so on-device here means a well-equipped desktop, not a student's phone.",
+    "watch": "Independent evaluations over the next two weeks, especially on non-English text and handwriting, and real speeds people report on ordinary Macs.",
+    "ask": "Which one class tool would you move fully offline tomorrow if a model this strong ran on the machine in your room?",
+    "source": "Hugging Face",
+    "link": "https://huggingface.co/blog/qwen4"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "The test that takes itself",
-    "tease": "Dan Meyer sampled Khan Academy practice problems across 12 grade levels and pasted each, unread, into Google search.",
-    "question": "What share did Google's AI Overview answer correctly with no thinking from the student?",
+    "title": "Most of the model is asleep",
+    "tease": "Hugging Face's launch post for Qwen 4 breaks down where its parameters sit and how many work on each token.",
+    "question": "Of roughly 56 billion stored parameters, how many does Qwen 4 use for each token it reads or writes?",
     "choices": [
       {
-        "label": "About a third"
+        "label": "About 28 billion, half of them"
       },
       {
-        "label": "About half"
+        "label": "About 12 billion, a fifth"
       },
       {
-        "label": "Nearly nine in ten",
+        "label": "About 4 billion, under a tenth",
         "correct": true
       }
     ],
     "panels": [
       {
-        "label": "Share of sampled problems by answer format",
-        "unit": "percent",
-        "max": 100,
+        "label": "Where Qwen 4's parameters are stored",
+        "unit": "billions of parameters",
+        "max": 56,
         "hidden": false,
         "bars": [
           {
-            "name": "Type a number or pick a choice",
-            "value": 84,
-            "display": "84%",
+            "name": "Main network (experts and attention)",
+            "value": 35,
+            "display": "~35B",
             "voice": "a"
           },
           {
-            "name": "Other formats, like graphing",
-            "value": 16,
-            "display": "16%",
+            "name": "Word-pattern lookup table",
+            "value": 20.5,
+            "display": "~20.5B",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Share the AI Overview answered with zero engagement",
-        "unit": "percent",
-        "max": 100,
+        "label": "Parameters stored vs used for one token",
+        "unit": "billions of parameters",
+        "max": 56,
         "hidden": true,
         "bars": [
           {
-            "name": "AI susceptible",
-            "value": 88,
-            "display": "88%",
+            "name": "Used per token",
+            "value": 3.8,
+            "display": "~3.8B",
             "voice": "a"
           },
           {
-            "name": "Not susceptible",
-            "value": 12,
-            "display": "12%",
+            "name": "Stored in total",
+            "value": 56,
+            "display": "~56B",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "88 percent came back right without the student reading a word. Formats that ask for a number or a letter are the easiest for AI to clear, and most online practice is built from them.",
-    "caveat": "One educator's informal test on one platform; 16 and 12 percent are the remainders of his 84 and 88 percent figures.",
+    "reveal": "About 3.8 billion, under 7 percent of the whole. Size on disk and work per word are now different numbers, so a model can be big and still fast on a desktop.",
+    "caveat": "All figures are approximate values from the release post. The 3.8 billion active count does not include the 16 lookup-table rows each token reads, which are a tiny share.",
     "sources": [
       {
-        "label": "Dan Meyer, Google's AI Overview Is Killing Math Practice Software (Mathworlds, Dec 2, 2026)",
-        "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
+        "label": "Hugging Face, Welcome Qwen 4: Cutting-edge intelligence on-device (Dec 4, 2026)",
+        "link": "https://huggingface.co/blog/qwen4"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "Practice that AI can answer is still worth assigning, for the same reason gym class survived the forklift.",
-    "context": "Dan Meyer calls 'if AI can solve it, why practice it?' shortsighted, and proposes locked-down browsers, explaining your work to peers, and paper instead of dropping the practice.",
-    "source": "Dan Meyer, Mathworlds",
-    "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math"
+    "claim": "When a campus cuts its teaching assistants and faculty turn to AI to fill the gap, that is austerity, not adoption.",
+    "context": "A new AAUP report finds many professors use AI reluctantly to replace graders and support staff, and its committee chair calls AI a tool of austerity.",
+    "source": "Inside Higher Ed",
+    "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
