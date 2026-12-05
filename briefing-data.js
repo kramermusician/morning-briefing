@@ -1,10 +1,10 @@
 window.BRIEFING = {
-  "date": "2026-12-04",
-  "builtAt": "2026-12-04",
-  "dayName": "Friday",
-  "dateLong": "December 4, 2026",
+  "date": "2026-12-05",
+  "builtAt": "2026-12-05",
+  "dayName": "Saturday",
+  "dateLong": "December 5, 2026",
   "coverLine": "6 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Thursday",
+  "yesterdayLabel": "Friday",
   "yesterday": [],
   "weekWinCount": 6,
   "weekHighlights": [
@@ -61,12 +61,12 @@ window.BRIEFING = {
   ],
   "today": [
     {
-      "time": "All day",
-      "title": "Last day to drop books for the LA&S Children's Book Drive"
+      "time": "9:00 AM",
+      "title": "Deep-clean kitchen countertops"
     },
     {
-      "time": "5:00 PM",
-      "title": "Lift, 20 min"
+      "time": "9:30 AM",
+      "title": "Clean the stovetop"
     }
   ],
   "twoWeeks": [
@@ -84,7 +84,7 @@ window.BRIEFING = {
     },
     {
       "date": "Wed Dec 9",
-      "title": "Tutoring &middot; Brighton Bangers"
+      "title": "Tutoring: Mark &amp; Thomas Laukien &middot; Brighton Bangers"
     },
     {
       "date": "Thu Dec 10",
@@ -92,310 +92,334 @@ window.BRIEFING = {
     },
     {
       "date": "Fri Dec 11",
-      "title": "TEDxBerklee speaker application due 11:59 pm &middot; Salsa at La Fabrica"
+      "title": "TEDxBerklee speaker application due 11:59 pm &middot; Leo salsa at La Fabrica"
+    },
+    {
+      "date": "Sun Dec 13",
+      "title": "Deportivo vs Athletic (away)"
     },
     {
       "date": "Mon Dec 14",
       "title": "Cantab open mic"
-    },
-    {
-      "date": "Thu Dec 17",
-      "title": "Zemany 4pm (330)"
     }
   ],
   "workOn": [
     {
-      "verb": "Reuse",
-      "title": "Art Essay Student Rubric",
-      "action": "Adapt the tick-box rubric format for LENS final projects."
+      "verb": "Revise",
+      "title": "Orphaned LENS Syllabus v2",
+      "action": "Archive or rebuild this stale syllabus before it confuses anyone."
     },
     {
-      "verb": "Reflect",
-      "title": "Your 2024 Fall Report",
-      "action": "Reread the evaluation before writing end-of-semester reflections."
+      "verb": "Reuse",
+      "title": "Grammar Spin GIF",
+      "action": "Drop this looping GIF into the next ESL deck."
     }
   ],
   "headlines": [
     {
-      "title": "Iran threatens to strike AI data centers as fighting spreads around the Strait of Hormuz",
-      "blurb": "A senior Iranian security official named US AI data centers as targets, as drones and mines hit ships leaving the strait.",
-      "why": "AI infrastructure is now named as a military target, which puts the tools schools rent on a geopolitical map.",
-      "link": "https://www.democracynow.org/2026/12/3/headlines"
+      "title": "Iran calls its seven conditions for reopening Hormuz non-negotiable",
+      "blurb": "Tehran's security chief held firm as the US blockade passed 163 redirected vessels, and Trump said new Israeli strikes would make sense.",
+      "why": "Energy and shipping shocks from the strait drive prices and the AI data center buildout that rides on cheap power.",
+      "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
     },
     {
-      "title": "Russian strikes on Ukraine kill more than two dozen, including a National Opera bassist",
-      "blurb": "Oleksandr Melnyk was killed by a strike outside the opera house in central Kyiv that also injured several artists.",
-      "why": "Musicians are on the casualty lists, and Ukrainian students and colleagues carry this into rehearsal rooms.",
-      "link": "https://www.democracynow.org/2026/12/3/headlines"
+      "title": "Los Angeles schools switch off Google's AI search features",
+      "blurb": "LAUSD disabled AI Overviews on school devices, the largest district yet to sideline them, and is weighing a move off Google products.",
+      "why": "A district this size saying no to built-in AI shows schools can push back on vendors, a live question in any AI consulting job.",
+      "link": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features"
     },
     {
-      "title": "November was the first month on record above 2 degrees Celsius of warming",
-      "blurb": "The global average surface temperature topped the Paris accord's upper limit for a full month for the first time.",
-      "why": "Climate is the backdrop to every touring, travel and teaching plan students make for the next decade.",
-      "link": "https://www.democracynow.org/2026/12/3/headlines"
+      "title": "NIH plans to require grantees to post preprints before journal submission",
+      "blurb": "A draft policy headed for public comment would make federally funded findings public before peer review.",
+      "why": "It shifts how research reaches the public and how students will learn to weigh unreviewed findings.",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings"
     }
   ],
   "feedNews": [
     {
-      "source": "Sandy Millin",
-      "title": "Reflections on being a beginner: BSL Level 1, lesson 5",
-      "blurb": "An experienced ELT trainer learning British Sign Language notes which colour and animal signs are logical and which are not, a useful reminder of what beginners feel.",
-      "link": "https://sandymillin.wordpress.com/2026/12/03/bsl-level-1-course-lesson-5/"
-    },
-    {
-      "source": "EFL Magazine",
-      "title": "The forgetting curve in the classroom: a five-minute vocabulary review routine",
-      "blurb": "A no-software spaced review routine for the start of each lesson, easy to drop into an ESL warm-up.",
-      "link": "https://eflmagazine.com/forgetting-curve-vocabulary-review-schedule/"
-    },
-    {
-      "source": "Berklee Online, Take Note",
-      "title": "Songwriter vs. artist: identity, branding and authenticity",
-      "blurb": "How writers who also perform decide which songs to keep and which to give away, with Sia and Bruno Mars as examples.",
-      "link": "https://online.berklee.edu/takenote/songwriter-vs-artist-understanding-artist-identity-branding-and-authenticity/"
+      "source": "Robin Sloan",
+      "title": "Gemini PSA",
+      "blurb": "The novelist and tinkerer says Google's new Gemini 4 models code very well and finds its simple command-line tool refreshing next to Claude Code.",
+      "link": "https://www.robinsloan.com/lab/gemini-agi-2/"
     },
     {
       "source": "Simon Willison",
-      "title": "Creating tables and data entry in Datasette (Advent Day 3)",
-      "blurb": "A short video on building and editing tables in the browser, a plain way to keep class data in one queryable place.",
-      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+      "title": "Datasette in WebAssembly using Datasette Lite",
+      "blurb": "A whole Python data app running in the browser with no server, a useful pattern for class tools that need to work from a link.",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
+    {
+      "source": "Online Learning Consortium",
+      "title": "Learning without Social Pressure",
+      "blurb": "Argues online spaces can give anxious students a lower-risk place to practise speaking up, relevant to ESL rooms where fear of mistakes is the main barrier.",
+      "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/learning-without-social-pressure/"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Ash: a compact robot model built for the edge",
+      "blurb": "A compressed vision-language-action model about 60% smaller than the original, now running on an 8 GB Jetson board; benchmarks are the company's own.",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     {
       "source": "Latent Space",
-      "title": "Cognition raises at a $78B valuation, Baseten at $30B",
-      "blurb": "More than $6B in one day for the company behind the Devin coding agent and one of its inference providers, a sign of where AI money is flowing.",
-      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+      "title": "Inside Ode with Anthropic's $1.5B AI services bet",
+      "blurb": "A services firm on what happens when code gets cheap: small teams, picking projects, and pricing the work, close to the questions an AI consultant faces.",
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
     },
     {
-      "source": "Marc Rebillet",
-      "title": "JUST FUCKING AROUND",
-      "blurb": "A new long-form loop session where he builds a song slowly from scratch, live.",
-      "link": "https://www.youtube.com/watch?v=bRNjHHUyn9Q"
+      "source": "Zvi Mowshowitz",
+      "title": "Being Against Handoverism",
+      "blurb": "A long critique of lab plans that amount to handing the world over to AI for the right reasons; dense, but the sharpest safety read of the week.",
+      "link": "https://thezvi.substack.com/p/being-against-handoverism"
     }
   ],
   "wordCloud": [
     {
-      "text": "Beginner Bsl",
+      "text": "Gemini Psa",
       "weight": 5
     },
     {
-      "text": "Forgetting Curve",
+      "text": "Datasette Lite",
       "weight": 5
     },
     {
-      "text": "Five-minute Vocabulary",
+      "text": "Learning Without",
       "weight": 5
     },
     {
-      "text": "Artist Identity",
+      "text": "Compact Robot",
       "weight": 5
     },
     {
-      "text": "Creating Tables",
+      "text": "Inside Ode",
       "weight": 5
     },
     {
-      "text": "Data Entry",
+      "text": "AI Services",
       "weight": 5
     },
     {
-      "text": "Cognition Raises",
+      "text": "Model",
       "weight": 5
     },
     {
-      "text": "Valuation Baseten",
-      "weight": 5
-    },
-    {
-      "text": "Lesson",
-      "weight": 5
-    },
-    {
-      "text": "Review",
-      "weight": 5
-    },
-    {
-      "text": "Routine",
-      "weight": 5
-    },
-    {
-      "text": "Language Notes",
+      "text": "Gemini Models",
       "weight": 1
     },
     {
-      "text": "Give Away",
+      "text": "Useful Pattern",
       "weight": 1
     },
     {
-      "text": "Long-form Loop",
+      "text": "Give Anxious",
       "weight": 1
     },
     {
-      "text": "Scratch Live",
+      "text": "Jetson Board",
       "weight": 1
     },
     {
-      "text": "Reflections",
+      "text": "Long Critique",
       "weight": 1
     },
     {
-      "text": "Level",
+      "text": "Lab Plans",
       "weight": 1
     },
     {
-      "text": "Sign",
+      "text": "Code",
       "weight": 1
     },
     {
-      "text": "Classroom",
+      "text": "Webassembly",
       "weight": 1
     },
     {
-      "text": "Songwriter",
+      "text": "Running",
       "weight": 1
     },
     {
-      "text": "Branding",
+      "text": "Social",
       "weight": 1
     },
     {
-      "text": "Authenticity",
+      "text": "Pressure",
       "weight": 1
     },
     {
-      "text": "Keep",
+      "text": "Ash",
       "weight": 1
     },
     {
-      "text": "Datasette",
+      "text": "Built",
+      "weight": 1
+    },
+    {
+      "text": "Edge",
+      "weight": 1
+    },
+    {
+      "text": "Anthropic",
+      "weight": 1
+    },
+    {
+      "text": "Bet",
+      "weight": 1
+    },
+    {
+      "text": "Handoverism",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Hugging Face",
-        "title": "Qwen 4: a 56-billion-parameter open model that uses under 4 billion per word",
-        "explainer": "Qwen4-35B-A3B is an open-weight model from Alibaba's Qwen team that reads text, images and video and holds up to a million tokens of context. It is a mixture of experts: of about 56 billion stored parameters, roughly 3.8 billion do the work for any one token, which is why it can run on a well-equipped desktop. It ships under the Apache-2.0 license with ready-made versions for llama.cpp, MLX and vLLM.",
-        "why": "A strong vision-and-text model that runs offline is the backbone of any AI classroom tool that must keep student work on the school's own machine.",
-        "link": "https://huggingface.co/blog/qwen4"
+        "source": "Anthropic",
+        "title": "Anthropic publishes its pretraining loss curve, Claude 1 to unreleased models",
+        "explainer": "Pretraining loss measures how well a model predicts the next token of held-out text; lower means a stronger base model. Anthropic's chart shows three Sonnet versions with near-identical loss but capability scores of 130, 133 and 140, and OpenAI's o3 scoring well above GPT-4.5 despite worse loss. The gains came from post-training: reinforcement learning and tuning after the base model was built.",
+        "why": "When a client asks which model is smarter, the honest answer is that training size and loss explain less than ever, so test on their own tasks.",
+        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
       },
       {
-        "source": "Ai2 on Hugging Face",
-        "title": "Molmo 3: an open vision model that points, measures depth and works in 3D",
-        "explainer": "Molmo 3 is a family of open vision-language models (4B and 8B) that answers by pointing at places in a photo, outlining objects, or estimating how far away and which way a surface faces. Instead of writing coordinates as text, it uses special tokens tied to image locations, which Ai2 found more accurate. Weights, training data and code are all released.",
-        "why": "Pointing at the exact key, fret or word in a photo is a more checkable answer than a paragraph, which matters when students learn from it.",
-        "link": "https://huggingface.co/blog/allenai/molmo3"
+        "source": "Education Week",
+        "title": "Two-thirds of educators have now had AI training, but it still skips the hard parts",
+        "explainer": "A nationally representative survey of 852 educators found about two-thirds had at least one AI professional development session, up from 56% last year. Teachers say sessions rarely include hands-on practice and leave their most-asked question, students using AI to cheat, unanswered.",
+        "why": "That gap, hands-on practice plus a real answer on cheating, is exactly what a paid AI workshop for teachers should sell.",
+        "link": "https://www.edweek.org/leadership/teachers-pinpoint-whats-missing-in-professional-development-about-ai/2026/11"
       },
       {
-        "source": "EdSurge",
-        "title": "Teachers still spend as long fixing AI lesson output as they did three years ago",
-        "explainer": "A study led by Candace Walkington at Southern Methodist University followed seven middle school math teachers, teaching 521 students, who used ChatGPT to personalize word problems. A problem about video games in general missed; one built around a single game title landed, and teachers kept stepping in to fix what came back. Walkington says the effort to adapt the output has not shrunk over three years, even with training.",
-        "why": "It is a clear, citable case that personalization by AI costs teacher time rather than saving it, a point clients rarely budget for.",
-        "link": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom"
+        "source": "Simon Willison",
+        "title": "Lawrence Lessig: against AI-shaming",
+        "explainer": "The legal scholar points out that powerful people routinely have staff write and prepare their speeches, and nobody shames them. If ordinary people are shamed for using AI, he argues, the standard is inconsistent.",
+        "why": "It is a ready-made discussion prompt for any class or faculty workshop arguing about what counts as your own work.",
+        "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
       }
     ],
     "tryThisWeek": {
-      "title": "Make a vision model point instead of describe",
-      "steps": "Open the free Molmo 3 playground and upload one photo from your teaching, such as a keyboard, a guitar neck or a page of a chart. Ask it to point to one specific thing (middle C, the third fret on the G string, the bridge) and check whether the dot lands in the right place. Ten photos in twenty minutes tells you whether pointing is reliable enough to build a practice check around.",
-      "link": "https://playground.allenai.org/?model=molmo3-8b"
+      "title": "Build a ten-question private test",
+      "steps": "Write ten questions from your own course that are not online anywhere, with your answer key. Run them through two AI models and score them yourself. Models that ace public tests often slip on questions they have never seen, so your own ten tell you more than any leaderboard.",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     "policy": {
-      "title": "AAUP report: faculty use AI to cover for vanished support staff",
-      "blurb": "A new American Association of University Professors report, based on a survey of more than 200 faculty, finds many use AI reluctantly to replace lost TAs and graders, and urges faculty to question campus AI contracts.",
-      "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
+      "title": "Faculty follow their own views on AI more than campus policy",
+      "blurb": "A study of 90 early-career science faculty found 64% reported institution-wide AI initiatives but only 8% saw them in their own department, and personal beliefs drove classroom choices more than policy did.",
+      "link": "https://now.tufts.edu/2026/12/01/how-higher-ed-faculty-view-ai"
     }
   },
-  "hook": "Of the 56 billion numbers inside today's new open model, how many does it actually use to write each word?",
+  "hook": "A model that predicts text better should score higher on capability tests, right? Guess before you look.",
   "lead": {
     "kicker": "The story",
-    "title": "The big model that mostly sleeps",
-    "dek": "Alibaba's Qwen 4 arrived as open weights that read text, images and video, and it is built so that almost all of it sits idle on any given word, which is how a frontier-class model fits on a desk.",
+    "title": "Same engine, faster car",
+    "dek": "Anthropic published its pretraining loss curve from Claude 1 to three unreleased models, and the chart shows that much of the recent progress came after pretraining, which matters for anyone regulating or buying AI by size.",
     "paragraphs": [
-      "Qwen4-35B-A3B went up on Hugging Face this morning under the Apache-2.0 license, with day-one support in the tools people use to run models at home: llama.cpp, MLX for Apple Silicon, vLLM and SGLang. It takes text, images and video, holds a context of a million tokens, and lets you dial its reasoning effort from off to extra high.",
-      "The trick is in the name. The model stores about 56 billion parameters, but a router sends each token to 8 of 256 small expert networks plus one shared expert, so only about 3.8 billion are active at a time. Another 20.5 billion sit in a lookup table that each token reads just 16 rows of. Three of every four layers use a fixed-size running memory instead of full attention, and the fourth looks back at up to 2,048 selected tokens, which keeps long documents cheap.",
-      "What changes is where capable AI can live. Hugging Face reports a 22 percent generation speedup on an Apple M5 laptop with the 4-bit file and a built-in drafting trick. For a school or a studio, a model like this means image reading, transcription cleanup and feedback drafting can happen on a machine in the room, with nothing sent to a vendor."
+      "Pretraining loss is the score a model earns at predicting the next piece of held-out text before any tuning. It is the cleanest single measure of how strong a base model is. In a post dated December 4, Jared Kaplan argues it is a far better gauge of capability than total training compute, and he showed the curve to prove it.",
+      "The surprise is in the details. Claude 3.5, 3.6 and 3.7 Sonnet have near-identical pretraining loss, yet their scores on Anthropic's internal version of the Epoch Capabilities Index rose from 130 to 133 to 140. On OpenAI's side, GPT-4o, o1 and o3 sit at about the same loss, 0.904 to 0.902, while their index scores climb from 127 to 142.5 to 149. GPT-4.5, with a clearly better loss of about 0.876, scores only 137.",
+      "The gap is post-training: reinforcement learning and tuning on top of a fixed base. Anthropic also says most Claude models it released this year used less than 1e26 training FLOPs, the kind of compute threshold some laws use to decide which models count as frontier. If the biggest jumps come from what happens after pretraining, rules and purchases keyed to model size are measuring the wrong thing."
     ],
-    "against": "The launch post offers no independent numbers: its benchmark claims are the Qwen team's own, picked by the release partner, and phrases like punches above its size are marketing. A 56-billion-parameter file still needs a lot of memory even when few parameters are active, so on-device here means a well-equipped desktop, not a student's phone.",
-    "watch": "Independent evaluations over the next two weeks, especially on non-English text and handwriting, and real speeds people report on ordinary Macs.",
-    "ask": "Which one class tool would you move fully offline tomorrow if a model this strong ran on the machine in your room?",
-    "source": "Hugging Face",
-    "link": "https://huggingface.co/blog/qwen4"
+    "against": "This is a lab arguing about how it should be regulated, using an internal capability index and loss figures measured on its own code, which other labs cannot check; Kaplan himself concedes loss is easy to game and that capping it would push labs to do more reinforcement learning.",
+    "watch": "Whether regulators move from compute thresholds toward capability tests, and whether other labs publish comparable curves on a shared test set.",
+    "ask": "If the same base model can gain ten points from tuning, what is the tuning in your own teaching: the same course content, made stronger by how you run the room?",
+    "source": "Anthropic",
+    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Most of the model is asleep",
-    "tease": "Hugging Face's launch post for Qwen 4 breaks down where its parameters sit and how many work on each token.",
-    "question": "Of roughly 56 billion stored parameters, how many does Qwen 4 use for each token it reads or writes?",
+    "title": "Better base, weaker model",
+    "tease": "Anthropic's December 4 post plots OpenAI's models by pretraining loss and by Anthropic's internal capability index.",
+    "question": "GPT-4.5 has the best pretraining loss here. Which model scores highest on the capability index?",
     "choices": [
       {
-        "label": "About 28 billion, half of them"
+        "label": "GPT-4.5, the best base model"
       },
       {
-        "label": "About 12 billion, a fifth"
-      },
-      {
-        "label": "About 4 billion, under a tenth",
+        "label": "o3, built on the same base as GPT-4o",
         "correct": true
+      },
+      {
+        "label": "They all land within a point or two"
       }
     ],
     "panels": [
       {
-        "label": "Where Qwen 4's parameters are stored",
-        "unit": "billions of parameters",
-        "max": 56,
+        "label": "Pretraining loss (lower is better)",
+        "unit": "loss",
+        "max": 1,
         "hidden": false,
         "bars": [
           {
-            "name": "Main network (experts and attention)",
-            "value": 35,
-            "display": "~35B",
+            "name": "GPT-4o",
+            "value": 0.904,
+            "display": "0.904",
             "voice": "a"
           },
           {
-            "name": "Word-pattern lookup table",
-            "value": 20.5,
-            "display": "~20.5B",
+            "name": "o1",
+            "value": 0.904,
+            "display": "0.904",
+            "voice": "a"
+          },
+          {
+            "name": "o3",
+            "value": 0.902,
+            "display": "0.902",
+            "voice": "a"
+          },
+          {
+            "name": "GPT-4.5",
+            "value": 0.876,
+            "display": "0.876",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Parameters stored vs used for one token",
-        "unit": "billions of parameters",
-        "max": 56,
+        "label": "Capability index score (higher is better)",
+        "unit": "index points",
+        "max": 149,
         "hidden": true,
         "bars": [
           {
-            "name": "Used per token",
-            "value": 3.8,
-            "display": "~3.8B",
+            "name": "GPT-4o",
+            "value": 127,
+            "display": "127",
             "voice": "a"
           },
           {
-            "name": "Stored in total",
-            "value": 56,
-            "display": "~56B",
+            "name": "o1",
+            "value": 142.5,
+            "display": "142.5",
+            "voice": "a"
+          },
+          {
+            "name": "o3",
+            "value": 149,
+            "display": "149",
+            "voice": "a"
+          },
+          {
+            "name": "GPT-4.5",
+            "value": 137,
+            "display": "137",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "About 3.8 billion, under 7 percent of the whole. Size on disk and work per word are now different numbers, so a model can be big and still fast on a desktop.",
-    "caveat": "All figures are approximate values from the release post. The 3.8 billion active count does not include the 16 lookup-table rows each token reads, which are a tiny share.",
+    "reveal": "o3 scores 149 on essentially the same base as GPT-4o, while GPT-4.5, with the best loss, scores 137. What happens after pretraining now moves capability more than a better base model does.",
+    "caveat": "Loss values are approximate readings reported by Anthropic, and the capability index is Anthropic's internal version of the Epoch index, so these are one lab's measurements of another lab's models.",
     "sources": [
       {
-        "label": "Hugging Face, Welcome Qwen 4: Cutting-edge intelligence on-device (Dec 4, 2026)",
-        "link": "https://huggingface.co/blog/qwen4"
+        "label": "Anthropic, Measuring model capabilities for pacing the frontier (Dec 4, 2026)",
+        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "When a campus cuts its teaching assistants and faculty turn to AI to fill the gap, that is austerity, not adoption.",
-    "context": "A new AAUP report finds many professors use AI reluctantly to replace graders and support staff, and its committee chair calls AI a tool of austerity.",
-    "source": "Inside Higher Ed",
-    "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
+    "claim": "If a senator can have staff write a speech without shame, a student who drafts with AI deserves the same allowance.",
+    "context": "Lawrence Lessig argues that shaming ordinary people for AI help while ignoring the speechwriters of the powerful is a double standard.",
+    "source": "Simon Willison, quoting Lawrence Lessig",
+    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
