@@ -1,10 +1,10 @@
 window.BRIEFING = {
-  "date": "2026-12-05",
-  "builtAt": "2026-12-05",
-  "dayName": "Saturday",
-  "dateLong": "December 5, 2026",
+  "date": "2026-12-06",
+  "builtAt": "2026-12-06",
+  "dayName": "Sunday",
+  "dateLong": "December 6, 2026",
   "coverLine": "6 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Friday",
+  "yesterdayLabel": "Saturday",
   "yesterday": [],
   "weekWinCount": 6,
   "weekHighlights": [
@@ -61,19 +61,19 @@ window.BRIEFING = {
   ],
   "today": [
     {
-      "time": "9:00 AM",
-      "title": "Deep-clean kitchen countertops"
+      "time": "All day",
+      "title": "Athletic Bilbao vs Real Madrid (La Liga, home)"
     },
     {
-      "time": "9:30 AM",
-      "title": "Clean the stovetop"
+      "time": "10:00 AM",
+      "title": "KKAS Monthly Assessment"
+    },
+    {
+      "time": "10:00 AM",
+      "title": "Seven-Language Quarterly Review"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Sun Dec 6",
-      "title": "Athletic vs Real Madrid &middot; KKAS Monthly Assessment &middot; Seven-Language Quarterly Review"
-    },
     {
       "date": "Mon Dec 7",
       "title": "Jose Soto coffee &middot; LENS 9C &middot; LENS 9B &middot; Cantab open mic"
@@ -84,7 +84,7 @@ window.BRIEFING = {
     },
     {
       "date": "Wed Dec 9",
-      "title": "Tutoring: Mark &amp; Thomas Laukien &middot; Brighton Bangers"
+      "title": "Tutoring &middot; Brighton Bangers"
     },
     {
       "date": "Thu Dec 10",
@@ -101,6 +101,18 @@ window.BRIEFING = {
     {
       "date": "Mon Dec 14",
       "title": "Cantab open mic"
+    },
+    {
+      "date": "Wed Dec 16",
+      "title": "Tutoring &middot; Brighton Bangers"
+    },
+    {
+      "date": "Thu Dec 17",
+      "title": "Zemany 4pm"
+    },
+    {
+      "date": "Sun Dec 20",
+      "title": "Athletic vs Real Betis (home)"
     }
   ],
   "workOn": [
@@ -117,309 +129,265 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Iran calls its seven conditions for reopening Hormuz non-negotiable",
-      "blurb": "Tehran's security chief held firm as the US blockade passed 163 redirected vessels, and Trump said new Israeli strikes would make sense.",
-      "why": "Energy and shipping shocks from the strait drive prices and the AI data center buildout that rides on cheap power.",
-      "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+      "title": "Judge lets the Kennedy Center close for a two-year renovation",
+      "blurb": "A federal judge partly lifted his own block on Friday; Monday's Kennedy Center Honors had already moved to Capital One Arena.",
+      "why": "The country's flagship performing arts house goes dark for two years, which moves orchestras, tours and jobs that working musicians depend on.",
+      "link": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board"
     },
     {
-      "title": "Los Angeles schools switch off Google's AI search features",
-      "blurb": "LAUSD disabled AI Overviews on school devices, the largest district yet to sideline them, and is weighing a move off Google products.",
-      "why": "A district this size saying no to built-in AI shows schools can push back on vendors, a live question in any AI consulting job.",
-      "link": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features"
+      "title": "US F-16 goes down near the Strait of Hormuz; pilot rescued by a drone boat",
+      "blurb": "The military is investigating possible friendly fire and has not ruled out a missile, while Iran's foreign minister spoke at the Doha Forum.",
+      "why": "An unmanned boat making the rescue is a plain example of autonomy doing real work, and the strait still sets energy prices for everyone.",
+      "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
     },
     {
-      "title": "NIH plans to require grantees to post preprints before journal submission",
-      "blurb": "A draft policy headed for public comment would make federally funded findings public before peer review.",
-      "why": "It shifts how research reaches the public and how students will learn to weigh unreviewed findings.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings"
+      "title": "WMO: the strongest El Niño since records began in 1950 will last into 2027",
+      "blurb": "The agency puts the chance of El Niño conditions through March at near 100%, with the peak expected in December and January.",
+      "why": "Many international students have family in the regions facing floods and drought, and it is a ready topic for a news reading class.",
+      "link": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
     }
   ],
   "feedNews": [
     {
-      "source": "Robin Sloan",
-      "title": "Gemini PSA",
-      "blurb": "The novelist and tinkerer says Google's new Gemini 4 models code very well and finds its simple command-line tool refreshing next to Claude Code.",
-      "link": "https://www.robinsloan.com/lab/gemini-agi-2/"
-    },
-    {
       "source": "Simon Willison",
-      "title": "Datasette in WebAssembly using Datasette Lite",
-      "blurb": "A whole Python data app running in the browser with no server, a useful pattern for class tools that need to work from a link.",
-      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
-    },
-    {
-      "source": "Online Learning Consortium",
-      "title": "Learning without Social Pressure",
-      "blurb": "Argues online spaces can give anxious students a lower-risk place to practise speaking up, relevant to ESL rooms where fear of mistakes is the main barrier.",
-      "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/learning-without-social-pressure/"
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Ash: a compact robot model built for the edge",
-      "blurb": "A compressed vision-language-action model about 60% smaller than the original, now running on an 8 GB Jetson board; benchmarks are the company's own.",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      "title": "Datasette Agent: an AI assistant for analyzing data in SQLite",
+      "blurb": "A video demo of asking questions of a database in plain language and having the agent annotate a chart to explain a gap, a model for class data tools.",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
     },
     {
       "source": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI services bet",
-      "blurb": "A services firm on what happens when code gets cheap: small teams, picking projects, and pricing the work, close to the questions an AI consultant faces.",
-      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
-    },
-    {
-      "source": "Zvi Mowshowitz",
-      "title": "Being Against Handoverism",
-      "blurb": "A long critique of lab plans that amount to handing the world over to AI for the right reasons; dense, but the sharpest safety read of the week.",
-      "link": "https://thezvi.substack.com/p/being-against-handoverism"
+      "title": "Top 100 Papers of 2026: NeurIPS preview with alphaXiv",
+      "blurb": "A 90-minute episode plus a searchable index of the year's 100 most-read AI papers, filterable by topic and length; a fast way to build a winter reading list.",
+      "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
     }
   ],
   "wordCloud": [
     {
-      "text": "Gemini Psa",
+      "text": "Datasette Agent",
       "weight": 5
     },
     {
-      "text": "Datasette Lite",
+      "text": "AI Assistant",
       "weight": 5
     },
     {
-      "text": "Learning Without",
+      "text": "Neurips Preview",
       "weight": 5
     },
     {
-      "text": "Compact Robot",
+      "text": "Data",
       "weight": 5
     },
     {
-      "text": "Inside Ode",
+      "text": "Papers",
       "weight": 5
     },
     {
-      "text": "AI Services",
-      "weight": 5
+      "text": "Year Most-read",
+      "weight": 3
+    },
+    {
+      "text": "Analyzing",
+      "weight": 3
+    },
+    {
+      "text": "Sqlite",
+      "weight": 3
+    },
+    {
+      "text": "Alphaxiv",
+      "weight": 3
+    },
+    {
+      "text": "Demo",
+      "weight": 1
+    },
+    {
+      "text": "Asking",
+      "weight": 1
+    },
+    {
+      "text": "Questions",
+      "weight": 1
+    },
+    {
+      "text": "Database",
+      "weight": 1
+    },
+    {
+      "text": "Plain",
+      "weight": 1
+    },
+    {
+      "text": "Language",
+      "weight": 1
+    },
+    {
+      "text": "Annotate",
+      "weight": 1
+    },
+    {
+      "text": "Chart",
+      "weight": 1
+    },
+    {
+      "text": "Explain",
+      "weight": 1
+    },
+    {
+      "text": "Gap",
+      "weight": 1
     },
     {
       "text": "Model",
-      "weight": 5
-    },
-    {
-      "text": "Gemini Models",
       "weight": 1
     },
     {
-      "text": "Useful Pattern",
+      "text": "Tools",
       "weight": 1
     },
     {
-      "text": "Give Anxious",
+      "text": "Plus",
       "weight": 1
     },
     {
-      "text": "Jetson Board",
+      "text": "Searchable",
       "weight": 1
     },
     {
-      "text": "Long Critique",
-      "weight": 1
-    },
-    {
-      "text": "Lab Plans",
-      "weight": 1
-    },
-    {
-      "text": "Code",
-      "weight": 1
-    },
-    {
-      "text": "Webassembly",
-      "weight": 1
-    },
-    {
-      "text": "Running",
-      "weight": 1
-    },
-    {
-      "text": "Social",
-      "weight": 1
-    },
-    {
-      "text": "Pressure",
-      "weight": 1
-    },
-    {
-      "text": "Ash",
-      "weight": 1
-    },
-    {
-      "text": "Built",
-      "weight": 1
-    },
-    {
-      "text": "Edge",
-      "weight": 1
-    },
-    {
-      "text": "Anthropic",
-      "weight": 1
-    },
-    {
-      "text": "Bet",
-      "weight": 1
-    },
-    {
-      "text": "Handoverism",
+      "text": "Index",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Anthropic",
-        "title": "Anthropic publishes its pretraining loss curve, Claude 1 to unreleased models",
-        "explainer": "Pretraining loss measures how well a model predicts the next token of held-out text; lower means a stronger base model. Anthropic's chart shows three Sonnet versions with near-identical loss but capability scores of 130, 133 and 140, and OpenAI's o3 scoring well above GPT-4.5 despite worse loss. The gains came from post-training: reinforcement learning and tuning after the base model was built.",
-        "why": "When a client asks which model is smarter, the honest answer is that training size and loss explain less than ever, so test on their own tasks.",
-        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        "source": "Anthropic and OpenAI",
+        "title": "Two AI labs say unreleased models found weaknesses in the internet's encryption math",
+        "explainer": "Public-key cryptography protects web traffic with math problems that are meant to be too hard to reverse. In a joint statement on December 5, the two labs say their researchers, testing unreleased models, separately found weaknesses in some of that math. They say the newer post-quantum standards from NIST are not affected, there is no immediate threat to the public, and they are not publishing the methods.",
+        "why": "This is the first time AI research ability has forced a change to basic internet plumbing, and every school and client will be asked what it means for them.",
+        "link": "https://www.anthropic.com/news/joint-statement-cryptography"
       },
       {
-        "source": "Education Week",
-        "title": "Two-thirds of educators have now had AI training, but it still skips the hard parts",
-        "explainer": "A nationally representative survey of 852 educators found about two-thirds had at least one AI professional development session, up from 56% last year. Teachers say sessions rarely include hands-on practice and leave their most-asked question, students using AI to cheat, unanswered.",
-        "why": "That gap, hands-on practice plus a real answer on cheating, is exactly what a paid AI workshop for teachers should sell.",
-        "link": "https://www.edweek.org/leadership/teachers-pinpoint-whats-missing-in-professional-development-about-ai/2026/11"
+        "source": "The Register",
+        "title": "Chrome sets a March 15, 2027 deadline to stop trusting P-256 certificate authorities",
+        "explainer": "P-256 is an elliptic curve, one of the most common tools for proving a website is who it says it is. Google says Chrome will show a full-page warning for sites whose certificates chain to a certificate authority using a P-256 key after March 15, 2027, and Mozilla says it is speeding up its own move. Neither company has confirmed which algorithm the undisclosed findings weaken.",
+        "why": "Anyone who runs a course site or a tool on a custom domain should check where its certificate comes from before spring.",
+        "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
       },
       {
-        "source": "Simon Willison",
-        "title": "Lawrence Lessig: against AI-shaming",
-        "explainer": "The legal scholar points out that powerful people routinely have staff write and prepare their speeches, and nobody shames them. If ordinary people are shamed for using AI, he argues, the standard is inconsistent.",
-        "why": "It is a ready-made discussion prompt for any class or faculty workshop arguing about what counts as your own work.",
-        "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+        "source": "arXiv, via Latent Space",
+        "title": "Recursive Language Models: a way to read prompts far bigger than the context window",
+        "explainer": "A context window is the amount of text a model can hold at once. A Recursive Language Model treats a long prompt as an outside file: the model writes code to inspect it, split it up, and call itself on the pieces. The authors report handling inputs up to two orders of magnitude beyond the window; two of five panelists on Latent Space's year-end show named it the 2026 paper most worth reading in full.",
+        "why": "It explains how an assistant can work across a whole semester of files without pasting them all in, which is a useful picture for teachers building course assistants.",
+        "link": "https://arxiv.org/abs/2512.24601"
       }
     ],
     "tryThisWeek": {
-      "title": "Build a ten-question private test",
-      "steps": "Write ten questions from your own course that are not online anywhere, with your answer key. Run them through two AI models and score them yourself. Models that ace public tests often slip on questions they have never seen, so your own ten tell you more than any leaderboard.",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      "title": "Check the lock on your own course site",
+      "steps": "Open your course site in Chrome, open DevTools, and click the Privacy and security panel to see the key exchange and certificate for the connection. If the key exchange reads X25519MLKEM768, the encryption is already post-quantum. Then note who issued the certificate and ask your host or IT office whether it is affected by Chrome's March 15 deadline.",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/"
     },
     "policy": {
-      "title": "Faculty follow their own views on AI more than campus policy",
-      "blurb": "A study of 90 early-career science faculty found 64% reported institution-wide AI initiatives but only 8% saw them in their own department, and personal beliefs drove classroom choices more than policy did.",
-      "link": "https://now.tufts.edu/2026/12/01/how-higher-ed-faculty-view-ai"
+      "title": "AAUP report: faculty call AI a tool of austerity",
+      "blurb": "The American Association of University Professors published The State of AI in Higher Education, based on a qualitative survey of more than 200 faculty. Respondents describe using AI to cover for lost teaching assistants and graders, and the committee chair urges faculty to question their institutions' AI vendor contracts.",
+      "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
     }
   },
-  "hook": "A model that predicts text better should score higher on capability tests, right? Guess before you look.",
+  "hook": "Most browser connections to one of the internet's biggest networks already use post-quantum encryption. How many of them can prove who is on the other end the same way?",
   "lead": {
     "kicker": "The story",
-    "title": "Same engine, faster car",
-    "dek": "Anthropic published its pretraining loss curve from Claude 1 to three unreleased models, and the chart shows that much of the recent progress came after pretraining, which matters for anyone regulating or buying AI by size.",
+    "title": "The math was always broken",
+    "dek": "OpenAI and Anthropic say unreleased models found weaknesses in cryptography that protects the internet, and within a week browsers, networks and governments pulled their upgrade plans forward by years.",
     "paragraphs": [
-      "Pretraining loss is the score a model earns at predicting the next piece of held-out text before any tuning. It is the cleanest single measure of how strong a base model is. In a post dated December 4, Jared Kaplan argues it is a far better gauge of capability than total training compute, and he showed the curve to prove it.",
-      "The surprise is in the details. Claude 3.5, 3.6 and 3.7 Sonnet have near-identical pretraining loss, yet their scores on Anthropic's internal version of the Epoch Capabilities Index rose from 130 to 133 to 140. On OpenAI's side, GPT-4o, o1 and o3 sit at about the same loss, 0.904 to 0.902, while their index scores climb from 127 to 142.5 to 149. GPT-4.5, with a clearly better loss of about 0.876, scores only 137.",
-      "The gap is post-training: reinforcement learning and tuning on top of a fixed base. Anthropic also says most Claude models it released this year used less than 1e26 training FLOPs, the kind of compute threshold some laws use to decide which models count as frontier. If the biggest jumps come from what happens after pretraining, rules and purchases keyed to model size are measuring the wrong thing."
+      "Nearly every secure connection on the web rests on public-key cryptography: math problems that are easy to set up and assumed to be too hard to undo. On December 5 the two labs published a joint statement saying that, in recent months, their researchers separately found weaknesses in some of that math while testing unreleased models. In their words, the weaknesses are in the underlying mathematics and have always existed. They told the US government first, and they are not publishing the methods or the timeline.",
+      "The response came before the explanation. On December 2 the NSA advised an immediate, faster transition to post-quantum cryptography, a family of newer algorithms built on different math. Cloudflare moved its target for being fully post-quantum from 2029 to 2027. Google said Chrome will stop trusting certificate authorities that use the P-256 curve on March 15, 2027; one count from public certificate logs finds about 23% of unexpired certificates chain through such an authority. The labs say they are moving their own migration from several years out to the first half of 2027.",
+      "What changes is the source of the deadline. For a decade the reason to upgrade was a quantum computer that did not exist yet, so the work could wait. Now the reason is a model that reads mathematics, and the people who built it say other labs will find the same things. The fix is known and already half deployed. The new part is that an AI system did original research with consequences, and the world had to act on it without being shown the proof."
     ],
-    "against": "This is a lab arguing about how it should be regulated, using an internal capability index and loss figures measured on its own code, which other labs cannot check; Kaplan himself concedes loss is easy to game and that capping it would push labs to do more reinforcement learning.",
-    "watch": "Whether regulators move from compute thresholds toward capability tests, and whether other labs publish comparable curves on a shared test set.",
-    "ask": "If the same base model can gain ten points from tuning, what is the tuning in your own teaching: the same course content, made stronger by how you run the room?",
-    "source": "Anthropic",
-    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    "against": "Nobody outside a small circle has seen the findings. The public has a vague statement from two companies that benefit when their models look powerful, and one earlier scare this same week, a lattice paper, turned out to have no practical effect. Engineers who read the NSA advisory closely think only 256-bit elliptic curves are affected, RSA and larger curves may hold for now, and the move to post-quantum was already planned. Seen that way this is a schedule change, not a break.",
+    "watch": "Whether the labs or the government ever publish the mathematics, and how many sites still show a Chrome warning on March 15, 2027.",
+    "ask": "When a student asks whether AI can really discover something new, is this the example you would reach for, given that nobody can check it yet?",
+    "source": "Anthropic and OpenAI joint statement",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Better base, weaker model",
-    "tease": "Anthropic's December 4 post plots OpenAI's models by pretraining loss and by Anthropic's internal capability index.",
-    "question": "GPT-4.5 has the best pretraining loss here. Which model scores highest on the capability index?",
+    "title": "New lock, old ID card",
+    "tease": "Cloudflare counted how many browser connections to its network use post-quantum encryption, in a December 3 post.",
+    "question": "73% of human connections to Cloudflare are post-quantum encrypted. What share of those connections also prove the site's identity with a post-quantum certificate?",
     "choices": [
       {
-        "label": "GPT-4.5, the best base model"
+        "label": "About 73%, the two go together"
       },
       {
-        "label": "o3, built on the same base as GPT-4o",
+        "label": "About a quarter"
+      },
+      {
+        "label": "None",
         "correct": true
-      },
-      {
-        "label": "They all land within a point or two"
       }
     ],
     "panels": [
       {
-        "label": "Pretraining loss (lower is better)",
-        "unit": "loss",
-        "max": 1,
+        "label": "Human connections to Cloudflare, by encryption",
+        "unit": "% of connections",
+        "max": 100,
         "hidden": false,
         "bars": [
           {
-            "name": "GPT-4o",
-            "value": 0.904,
-            "display": "0.904",
+            "name": "Post-quantum encryption",
+            "value": 73,
+            "display": "73%",
             "voice": "a"
           },
           {
-            "name": "o1",
-            "value": 0.904,
-            "display": "0.904",
-            "voice": "a"
-          },
-          {
-            "name": "o3",
-            "value": 0.902,
-            "display": "0.902",
-            "voice": "a"
-          },
-          {
-            "name": "GPT-4.5",
-            "value": 0.876,
-            "display": "0.876",
+            "name": "Classical only",
+            "value": 27,
+            "display": "27%",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Capability index score (higher is better)",
-        "unit": "index points",
-        "max": 149,
+        "label": "Share of connections with each post-quantum protection",
+        "unit": "% of connections",
+        "max": 100,
         "hidden": true,
         "bars": [
           {
-            "name": "GPT-4o",
-            "value": 127,
-            "display": "127",
+            "name": "Encryption (keeps it secret)",
+            "value": 73,
+            "display": "73%",
             "voice": "a"
           },
           {
-            "name": "o1",
-            "value": 142.5,
-            "display": "142.5",
-            "voice": "a"
-          },
-          {
-            "name": "o3",
-            "value": 149,
-            "display": "149",
-            "voice": "a"
-          },
-          {
-            "name": "GPT-4.5",
-            "value": 137,
-            "display": "137",
+            "name": "Certificate (proves who it is)",
+            "value": 0,
+            "display": "0%",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "o3 scores 149 on essentially the same base as GPT-4o, while GPT-4.5, with the best loss, scores 137. What happens after pretraining now moves capability more than a better base model does.",
-    "caveat": "Loss values are approximate readings reported by Anthropic, and the capability index is Anthropic's internal version of the Epoch index, so these are one lab's measurements of another lab's models.",
+    "reveal": "None. Cloudflare says those connections still use classical certificates, and Mozilla notes there are no publicly trusted post-quantum certificate authorities yet. Encryption was upgraded first on purpose, because recorded traffic can be broken later, and proving identity is the part now being rushed.",
+    "caveat": "One company's count of its own traffic, though Cloudflare carries a large share of the web. The 27% bar is 100 minus the reported 73%. Private networks can already use post-quantum certificates; the zero is for the public web.",
     "sources": [
       {
-        "label": "Anthropic, Measuring model capabilities for pacing the frontier (Dec 4, 2026)",
-        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        "label": "Cloudflare, Project Quantum Leap (Dec 3, 2026)",
+        "link": "https://blog.cloudflare.com/project-quantum-leap/"
+      },
+      {
+        "label": "The Register on Google and Mozilla (Dec 4, 2026)",
+        "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "If a senator can have staff write a speech without shame, a student who drafts with AI deserves the same allowance.",
-    "context": "Lawrence Lessig argues that shaming ordinary people for AI help while ignoring the speechwriters of the powerful is a double standard.",
-    "source": "Simon Willison, quoting Lawrence Lessig",
-    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+    "claim": "A college that buys an AI contract while cutting teaching assistants and graders is not adopting a tool; it is choosing austerity.",
+    "context": "The AAUP's new report quotes faculty who use AI to cover for vanished support staff, and committee chair Britt Paris calls AI a tool of austerity for many professors. One respondent says the assistant has been invaluable because the campus has no human TAs.",
+    "source": "Inside Higher Ed, on the AAUP report",
+    "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
