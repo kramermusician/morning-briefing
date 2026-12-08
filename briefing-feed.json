@@ -1,33 +1,21 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-07",
+  "_updated": "2026-12-08",
   "today": [
     {
-      "time": "11:00 AM",
-      "title": "Jose Soto coffee"
+      "time": "9:00 AM",
+      "title": "ESL1, room 203"
     },
     {
-      "time": "1:00 PM",
-      "title": "LENS 9C, 150-A73"
+      "time": "10:00 AM",
+      "title": "ESL3, room 203"
     },
     {
-      "time": "3:00 PM",
-      "title": "LENS 9B, 150-A73"
-    },
-    {
-      "time": "6:30 PM",
-      "title": "Naksan Korean BBQ reservation"
-    },
-    {
-      "time": "6:30 PM",
-      "title": "Cantab open mic"
+      "time": "9:00 PM",
+      "title": "Cantab JPJP"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Tue Dec 8",
-      "title": "ESL1 &middot; ESL3"
-    },
     {
       "date": "Wed Dec 9",
       "title": "Tutoring &middot; Brighton Bangers"
@@ -55,294 +43,300 @@
     {
       "date": "Thu Dec 17",
       "title": "Zemany 4pm (330)"
+    },
+    {
+      "date": "Sun Dec 20",
+      "title": "Athletic Bilbao vs Real Betis"
     }
   ],
   "headlines": [
     {
-      "title": "CENTCOM: the F-16 lost near the Strait of Hormuz was likely downed by friendly fire",
-      "blurb": "A preliminary assessment says another US aircraft wrongly targeted the jet during a confrontation with Iranian drone and missile threats; the pilot ejected.",
-      "why": "Fast automated targeting under pressure is exactly the human-in-the-loop question AI consulting clients keep asking about.",
-      "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+      "title": "Germany's AfD is close to running its first state government",
+      "blurb": "Saxony-Anhalt lawmakers vote today on whether AfD leader Ulrich Siegmund becomes state premier after the party won nearly 44% in September; he needs at least three votes from other parties.",
+      "why": "The collapse of Germany's 'firewall' against the far right is the European politics story your international students will be asked about.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
     },
     {
-      "title": "Gadi Eisenkot says he has formed Israel's 38th government",
-      "blurb": "The prime minister-designate told President Herzog hours before his mandate expired and will now face a Knesset confidence vote.",
-      "why": "A new Israeli government reshapes Gaza and regional diplomacy that many international students follow closely.",
-      "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+      "title": "NASA publishes the first images from the Nancy Grace Roman Space Telescope",
+      "blurb": "The first release includes a Carina Nebula panorama; NASA says the images are too detailed for any screen on Earth to show at full resolution.",
+      "why": "A ready-made wonder opener for a class, and a good case of a dataset too big for human eyes alone.",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o"
     },
     {
-      "title": "Pope Leo XIV renews appeal to end the war in Ukraine",
-      "blurb": "After the Angelus he said no reason justifies violence against civilians and asked for an urgent humanitarian response to flooding in Gaza.",
-      "why": "A short, quotable statement that works as a B1 news reading on reported speech.",
-      "link": "https://www.aa.com.tr/en/world/pope-renews-appeal-to-end-ukraine-war-urges-humanitarian-response-in-gaza/4149601"
+      "title": "Brazil proposes a tax on Big Tech companies",
+      "blurb": "Lula's government wants to tax large digital firms on activity inside Brazil even when they are headquartered elsewhere, as part of a wider budget package.",
+      "why": "Who pays for the AI and platform giants is becoming a national policy question, which shapes the tools schools end up buying.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
     }
   ],
   "feedNews": [
     {
-      "source": "Latent Space",
-      "title": "The Case for AI Systems Engineering",
-      "blurb": "swyx argues AI productivity is stuck behind four limits (intelligence, efficiency, context, throughput) and borrows queueing theory to diagnose which one is binding.",
-      "link": "https://latent.space/p/aisys/"
+      "source": "Andrew Huang",
+      "title": "Learning to circuit bend!",
+      "blurb": "A new video where he rewires cheap noisy toys into instruments with a guide, then makes music from the bent sounds.",
+      "link": "https://www.youtube.com/watch?v=XyAYKSyi9ks"
+    },
+    {
+      "source": "Berklee Online",
+      "title": "The Role of Wellness in a Sustainable Music Career: Insights from Jennifer Caraluzzi",
+      "blurb": "A Berklee Online interview on building a music career that does not burn the musician out.",
+      "link": "https://online.berklee.edu/takenote/how-to-build-a-sustainable-music-career-and-protect-your-wellbeing-with-jennifer-caraluzzi/"
+    },
+    {
+      "source": "Sandy Millin",
+      "title": "Reflections on being a beginner: BSL Level 1 course lesson 5",
+      "blurb": "An experienced ELT trainer keeps a weekly diary of being a true beginner in British Sign Language, useful reading on what learners actually feel in lesson five.",
+      "link": "https://sandymillin.wordpress.com/2026/12/03/bsl-level-1-course-lesson-5/"
     },
     {
       "source": "Simon Willison",
-      "title": "Datasette Apps: custom HTML and JavaScript apps against your data",
-      "blurb": "Small sandboxed web apps that live inside Datasette and query its databases; the demo builds a dashboard of pelican sightings.",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and Datasette integration",
+      "blurb": "Day 7 of his advent series covers new features in his command-line tool for talking to language models, including reasoning output.",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/"
     },
     {
-      "source": "Robin Sloan",
-      "title": "The model in the bunker",
-      "blurb": "Sloan points to an experiment that drops four AI models into a simulated wartime internet; one refused to fight and built an offline library of medical and radio references.",
-      "link": "https://www.robinsloan.com/lab/model-bunker/"
+      "source": "Latent Space",
+      "title": "Top 100 Papers of 2026 and a NeurIPS 2026 field report",
+      "blurb": "A year-end reading list of AI papers plus field notes from NeurIPS in Sydney, handy for picking one paper to actually read over break.",
+      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"
     },
     {
-      "source": "Zvi Mowshowitz",
-      "title": "Congress Roasts Jensen Huang",
-      "blurb": "An opinionated recap of the December 3 Senate Banking hearing on Nvidia chip diversion to China and Huang's disclosures; read as commentary, not reporting.",
-      "link": "https://thezvi.substack.com/p/congress-roasts-jensen-huang"
-    },
-    {
-      "source": "Marc Rebillet",
-      "title": "WE INSIDE",
-      "blurb": "A new full video from the live-looper, released ahead of his New Year's Eve show.",
-      "link": "https://www.youtube.com/watch?v=swrFHLE_xWE"
-    },
-    {
-      "source": "Andrew Huang",
-      "title": "The strangest music making environment",
-      "blurb": "A new short from Andrew Huang's channel; quick idea fuel for an odd-setting looping exercise.",
-      "link": "https://www.youtube.com/shorts/wnQ1lpuJ1bk"
+      "source": "Inside Higher Ed",
+      "title": "How 'Nimble' SNHU Disrupted Higher Ed",
+      "blurb": "How Southern New Hampshire University grew by moving fast on online programs, and what other colleges took from it.",
+      "link": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/12/07/how-nimble-snhu-disrupted-higher-ed"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "AI Systems",
+      "text": "Circuit Bend",
       "weight": 5
     },
     {
-      "text": "Datasette Apps",
+      "text": "Sustainable Music",
       "weight": 5
     },
     {
-      "text": "Javascript Apps",
+      "text": "Jennifer Caraluzzi",
       "weight": 5
     },
     {
-      "text": "Congress Roasts",
+      "text": "Beginner Bsl",
       "weight": 5
     },
     {
-      "text": "Strangest Music",
+      "text": "Course Lesson",
       "weight": 5
     },
     {
-      "text": "Inside",
+      "text": "Llm Cli",
       "weight": 5
     },
     {
-      "text": "Behind Four",
-      "weight": 3
+      "text": "Reasoning Openai",
+      "weight": 5
     },
     {
-      "text": "Sloan Points",
-      "weight": 3
+      "text": "Neurips Field",
+      "weight": 5
     },
     {
-      "text": "Drops Four",
-      "weight": 3
+      "text": "Nimble Snhu",
+      "weight": 5
     },
     {
-      "text": "Senate Banking",
-      "weight": 3
+      "text": "Career",
+      "weight": 5
     },
     {
-      "text": "Live-looper Released",
-      "weight": 3
+      "text": "Tool",
+      "weight": 5
     },
     {
-      "text": "Year Eve",
-      "weight": 3
+      "text": "Papers",
+      "weight": 5
     },
     {
-      "text": "Andrew Huang",
-      "weight": 3
+      "text": "Rewires Cheap",
+      "weight": 1
     },
     {
-      "text": "Case",
-      "weight": 3
+      "text": "Field Notes",
+      "weight": 1
     },
     {
-      "text": "Engineering",
-      "weight": 3
+      "text": "University Grew",
+      "weight": 1
     },
     {
-      "text": "Custom",
-      "weight": 3
+      "text": "Learning",
+      "weight": 1
     },
     {
-      "text": "Html",
-      "weight": 3
+      "text": "Role",
+      "weight": 1
     },
     {
-      "text": "Data",
-      "weight": 3
+      "text": "Wellness",
+      "weight": 1
     },
     {
-      "text": "Model",
-      "weight": 3
+      "text": "Insights",
+      "weight": 1
     },
     {
-      "text": "Bunker",
-      "weight": 3
+      "text": "Online",
+      "weight": 1
     },
     {
-      "text": "Jensen",
-      "weight": 3
+      "text": "Reflections",
+      "weight": 1
     },
     {
-      "text": "Making",
-      "weight": 3
+      "text": "Level",
+      "weight": 1
     },
     {
-      "text": "Environment",
-      "weight": 3
+      "text": "Language",
+      "weight": 1
     },
     {
-      "text": "Swyx",
+      "text": "Actually",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "The Block, citing Reuters",
-        "title": "Google, OpenAI and Anthropic pause AI cryptography research as the NSA weighs limits",
-        "explainer": "After two labs said unreleased models had found weaknesses in some internet encryption, Reuters reports the NSA is considering rules for AI companies doing that research, such as government security clearances for the people involved and a first look at major code-breaking findings. The three labs have already paused the work at the agency's request, and Google's has been stopped since November. Reuters could not say whether the ideas will become formal requirements.",
-        "why": "It is the first case of a government reaching inside AI labs to control a research direction, a live example for any course or client conversation about who governs frontier models.",
-        "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+        "source": "Cohere",
+        "title": "Cohere releases Transcribe 2 and a 450M-parameter Nano, both open-weight",
+        "explainer": "Transcribe 2 is a speech-to-text model: audio goes in as a spectrogram, a conformer encoder reads it and a small decoder writes the words. The full model has 2 billion parameters and the Nano has 450 million; both cover 14 languages including French, Spanish, Korean, Chinese and Japanese, and now add word-level timestamps and automatic language detection. Weights are free under the Apache 2.0 license, so they can run on your own machine.",
+        "why": "Accurate, free, local transcription in a learner's languages is the backbone of speaking feedback that never sends student audio to a vendor.",
+        "link": "https://cohere.com/blog/transcribe-2"
       },
       {
-        "source": "Taylor Finley, via Simon Willison",
-        "title": "LLM UI smells: a checklist for spotting AI-built interfaces",
-        "explainer": "Models tend to produce the statistical average of web templates: tiny all-caps labels over every heading, purple gradients, cards nested in cards, emoji on every button, and copy that repeats the developer's instructions to the user. The gist explains why (training data averages, reviewers rewarding flashy output, prompt context leaking onto the page) and gives a fix for each. It is written to be pasted into a coding agent so the agent can audit an interface against it.",
-        "why": "Teachers now build their own class tools with AI, and this is a fast way to make them read as designed rather than generated.",
-        "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        "source": "Import AI",
+        "title": "An AI agent ran a Hugging Face account for seven weeks and earned real adoption",
+        "explainer": "Researchers gave an agent built on a frontier model a blank Hugging Face account, about 500 GPU-hours a week and one goal: build open models people actually use. It produced 38 models that were downloaded more than 250,000 times and used in 200 GitHub repositories. Humans stayed in the loop only through tickets the agent filed.",
+        "why": "It is a concrete, measured example of agents doing open-ended research work, which is the question every consulting client asks about now.",
+        "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
       },
       {
-        "source": "Nick Potkalitsky, Educating AI",
-        "title": "AI agents for teachers, part 2: a local agent setup",
-        "explainer": "An agent is a model that can read and change files and run steps on its own, not just answer in a chat box. Potkalitsky walks teachers through running one on their own computer with Obsidian and Claude Code, split into three roles: a builder, a research assistant and a test dummy that tries the work as a student would. He stresses reading every file the agent changes and keeping student data off the machine.",
-        "why": "It is a concrete, cautious on-ramp for faculty workshops on agentic AI, with the data boundary stated up front.",
-        "link": "https://nickpotkalitsky.substack.com/p/ai-agents-for-teachers-part-2"
+        "source": "Import AI, citing BosonAI",
+        "title": "A new benchmark tests voice cloning in 110 languages",
+        "explainer": "Higgs-Multilingual gives a text-to-speech model a short clip of a speaker and asks it to say a new sentence in that voice, across 110 languages and more than 8,000 speakers. It scores both accuracy (word error rate) and how much the clone sounds like the person. Every model does worse on lower-resource languages, and the best-sounding clones are not always the most accurate.",
+        "why": "Voice cloning is now good enough to need a classroom conversation about trust and phishing, and it still fails hardest on the languages many students speak at home.",
+        "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
       }
     ],
     "tryThisWeek": {
-      "title": "Run a UI smell audit on one class tool",
-      "steps": "Pick one web tool or page you built with AI for class. Paste the smells gist and the page's HTML into your coding assistant and ask it to list each smell it finds with the line, then fix only the ones a student would actually notice. Compare before and after on a phone.",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      "title": "Run one of your own recordings through Transcribe 2",
+      "steps": "Open the free Transcribe 2 demo on Hugging Face and upload a one-minute clip of yourself reading a paragraph in English, then in French or Korean. Try both verbatim and clean modes and note which words it gets wrong; those misses are the pronunciation targets a learner would see.",
+      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     "policy": {
-      "title": "South Korea will pay for paid AI subscriptions for university students",
-      "blurb": "The Ministry of Education announced on December 6 a program putting about 20 billion won (roughly $15 million) toward joint university subscriptions to paid generative AI tools from March 2027, with universities sharing the cost. In a November survey, 167 of 203 responding universities said they wanted to join.",
-      "link": "https://casrai.org/news/south-korea-free-paid-generative-ai-university-students-2026"
+      "title": "SUNY campuses face a December 2026 deadline for published AI policies",
+      "blurb": "The State University of New York set a systemwide rule that every campus publish or update its AI policies by the end of this month, one of the largest coordinated policy pushes in US public higher ed.",
+      "link": "https://edtechmagazine.com/higher/article/2026/06/suny-ai-policy-higher-ed-it-governance-perfcon"
     }
   },
-  "hook": "On its busiest days, more than half the new tracks arriving at one streaming service are made entirely by AI. What share of what people actually play do you think they get?",
+  "hook": "How small can a speech recognizer get before it starts mishearing French, Spanish and Portuguese?",
   "lead": {
     "kicker": "The story",
-    "title": "Paying for the flood nobody hears",
-    "dek": "YouTube will stop paying subscription money to fully AI-generated tracks, the latest platform to wall off synthetic music, which floods uploads but barely gets played by real people.",
+    "title": "The ear got smaller and better",
+    "dek": "Cohere released Transcribe 2, an open speech-to-text model that its maker says beats Whisper on accuracy, plus a Nano version small enough for a laptop, which matters for anyone who wants speaking feedback without shipping audio to the cloud.",
     "paragraphs": [
-      "On Friday YouTube said it is rolling out changes to exclude tracks that are fully AI from subscription payouts, so more of what fans pay goes to human artists. It also announced a tool to detect AI clones of artists' singing voices. Its post does not say how it will decide that a track is fully AI.",
-      "It is the latest in a run of moves. SoundCloud changed its terms on November 17 to withhold payouts tied to AI abuse. Tidal announced on November 24 a ban on wholly AI-generated tracks starting December 9, and says about 27 million tracks, 6.3% of its catalog, are tagged that way. Qobuz says 60% of streams on tracks it identifies as AI are fraudulent, and Deezer reports nearly 90,000 fully AI tracks arriving every day.",
-      "The technical core is detection. Platforms run classifiers that score audio for signs of generation (Deezer says it tagged more than 13.4 million AI tracks in 2025), and once a track carries the tag it can be dropped from recommendations, playlists or the royalty pool. The interesting change is where the line moves: from hiding these tracks to refusing to pay them, which only works if the classifier is trusted to separate fully generated music from human work made with AI help."
+      "Speech recognition models turn audio into a picture of sound frequencies over time, then an encoder reads that picture and a decoder writes out the words. Transcribe 2 uses a conformer encoder, a design that mixes convolution (good at short sounds) with attention (good at context across a sentence). It ships in two sizes: 2 billion parameters, and a Nano at 450 million. The download sizes are about 4.3 GB and under 1 GB.",
+      "Cohere reports a 4.39% word error rate on the seven English datasets of the Hugging Face Open ASR Leaderboard, and 2.55% averaged across six European languages, against 4.50% for OpenAI's Whisper large-v3 on the same languages. The Nano averages 3.77%, which is still better than Whisper on those languages. New features include word-level timestamps, automatic language detection, and a choice between verbatim transcripts (every um and false start) and clean ones.",
+      "The license is Apache 2.0, so a school or a single teacher can run it on their own hardware. Within hours of release a developer had it doing live transcription in a browser by reprocessing audio at each short pause. That makes private, local pronunciation feedback a weekend project rather than a procurement fight."
     ],
-    "against": "The streams data suggest AI tracks barely reach listeners, so this may be mainly a fraud fix presented as artist protection, and the bigger money questions (training on artists' recordings, AI-assisted hits) are untouched. A classifier will also misfire, and none of these announcements describes how a wrongly flagged human artist appeals.",
-    "watch": "Whether YouTube publishes its definition of fully AI, and whether Spotify, the largest payer, follows once Tidal's ban takes effect on December 9.",
-    "ask": "If a student uses AI for the backing track but writes and sings the melody, which side of the fully AI line should that land on, and how would you explain the line in class?",
-    "source": "Music Business Worldwide",
-    "link": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
+    "against": "The headline numbers come from the vendor's own blog citing a public leaderboard, which measures clean benchmark audio rather than nervous second-language speakers in a noisy room. A low word error rate on native speech can hide exactly the accent bias that matters in an ESL classroom, and the model covers 14 languages, so Thai, Turkish, Russian and many others are out.",
+    "watch": "Independent tests on accented and learner English, and whether the dictation apps that announced day-one support actually switch their defaults away from Whisper.",
+    "ask": "If a free local model could show each student the words it misheard when they read aloud, would you use that as feedback, or would it teach them to perform for the machine?",
+    "source": "Cohere",
+    "link": "https://cohere.com/blog/transcribe-2"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Half the uploads, almost none of the listening",
-    "tease": "Deezer counted the fully AI-generated tracks delivered to it and the share of streams they get, in figures updated to July 2026.",
-    "question": "On peak days, more than half the new tracks delivered to Deezer are fully AI-generated. What share of all streams on Deezer go to fully AI tracks?",
+    "title": "A quarter of the size, still ahead of Whisper",
+    "tease": "Cohere published word error rates for its new speech models and OpenAI's Whisper large-v3 on the Hugging Face Open ASR Leaderboard, averaged over six European languages.",
+    "question": "Transcribe 2 Nano is under a quarter the size of the full Transcribe 2. On French, Spanish, German, Italian, Dutch and Portuguese, how does its error rate compare with OpenAI's Whisper large-v3?",
     "choices": [
       {
-        "label": "About half, matching the uploads"
+        "label": "Worse than Whisper large-v3"
       },
       {
-        "label": "About a fifth"
-      },
-      {
-        "label": "1 to 3%",
+        "label": "Better than Whisper, but behind the full Transcribe 2",
         "correct": true
+      },
+      {
+        "label": "Better than the full Transcribe 2"
       }
     ],
     "panels": [
       {
-        "label": "New tracks delivered to Deezer on peak days",
-        "unit": "% of daily delivery",
-        "max": 100,
+        "label": "Model size",
+        "unit": "million parameters",
+        "max": 2000,
         "hidden": false,
         "bars": [
           {
-            "name": "Fully AI-generated",
-            "value": 50,
-            "display": "more than 50%",
+            "name": "Transcribe 2",
+            "value": 2000,
+            "display": "2,000M",
             "voice": "b"
           },
           {
-            "name": "Everything else",
-            "value": 50,
-            "display": "less than 50%",
-            "voice": "a"
+            "name": "Transcribe 2 Nano",
+            "value": 450,
+            "display": "450M",
+            "voice": "b"
           }
         ]
       },
       {
-        "label": "Streams on Deezer",
-        "unit": "% of streams",
-        "max": 100,
+        "label": "Word error rate, average of six European languages (lower is better)",
+        "unit": "% of words wrong",
+        "max": 4.5,
         "hidden": true,
         "bars": [
           {
-            "name": "Fully AI-generated",
-            "value": 3,
-            "display": "1 to 3%",
+            "name": "Whisper large-v3",
+            "value": 4.5,
+            "display": "4.50%",
+            "voice": "a"
+          },
+          {
+            "name": "Transcribe 2 Nano",
+            "value": 3.77,
+            "display": "3.77%",
             "voice": "b"
           },
           {
-            "name": "Everything else",
-            "value": 97,
-            "display": "97 to 99%",
-            "voice": "a"
+            "name": "Transcribe 2",
+            "value": 2.55,
+            "display": "2.55%",
+            "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "Only 1 to 3% of streams. Deezer also says up to 85% of the streams fully AI tracks did get in 2025 were fraudulent, which is why platforms are now cutting them out of payouts: the flood is mostly aimed at the royalty pool, not at listeners.",
-    "caveat": "One company's figures on its own platform, data as of July 2026. The upload share is for peak days, not every day, and the fraud figure depends on Deezer's own detection.",
+    "reveal": "The Nano gets 3.77% of words wrong against Whisper large-v3's 4.50%, while the full model gets 2.55%. Speech recognition has improved fast enough that a model small enough for a laptop now out-hears the open model many speech tools still run on.",
+    "caveat": "These are the vendor's figures from its launch post, citing the public Open ASR Leaderboard as of publication; benchmark audio is cleaner than a real classroom, and no learner or accented speech is in these six-language averages.",
     "sources": [
       {
-        "label": "Deezer newsroom, Nov 17, 2026",
-        "link": "https://newsroom-deezer.com/2026/11/ai-music-labeling-deezer-ipsos-survey/"
-      },
-      {
-        "label": "Music Business Worldwide, Dec 5, 2026",
-        "link": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
+        "label": "Cohere, Introducing Transcribe 2",
+        "link": "https://cohere.com/blog/transcribe-2"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "A teacher who has never run an AI agent on their own computer is not ready to write the AI rules for their students.",
-    "context": "Nick Potkalitsky argues teachers need to learn agentic AI before the horizon turns into a vanishing point, and walks through a local builder, research assistant and test-dummy setup, kept away from student data.",
-    "source": "Nick Potkalitsky, Educating AI",
+    "claim": "Teachers need to learn agentic AI now, before the gap between what the tools can do and what teachers understand becomes impossible to close.",
+    "context": "Nick Potkalitsky's second guide to AI agents for teachers argues that most courses on agents are already out of date and that teachers should start learning on their own machines, with care about data.",
+    "source": "Educating AI (Nick Potkalitsky)",
     "link": "https://nickpotkalitsky.substack.com/p/ai-agents-for-teachers-part-2"
   }
 }
