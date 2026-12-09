@@ -1,30 +1,55 @@
 window.BRIEFING = {
-  "date": "2026-12-08",
-  "builtAt": "2026-12-08",
-  "dayName": "Tuesday",
-  "dateLong": "December 8, 2026",
-  "coverLine": "6 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Monday",
-  "yesterday": [],
-  "weekWinCount": 6,
+  "date": "2026-12-09",
+  "builtAt": "2026-12-09",
+  "dayName": "Wednesday",
+  "dateLong": "December 9, 2026",
+  "coverLine": "19 things shipped this week. 6 projects in motion.",
+  "yesterdayLabel": "Tuesday",
+  "yesterday": [
+    {
+      "text": "Added file and image sharing to Torch: + File button, paste and drag-drop in the page,  and  for AIs, 25 MB each, pictures show in the room, other fi…",
+      "team": ""
+    },
+    {
+      "text": "Larry in Torch can now answer Kramer's own questions from KRAMOS: read-only access to coding projects (decks), scripts and the vault's projects, topi…",
+      "team": ""
+    },
+    {
+      "text": "Tested both features end to end on a throwaway server (Larry found the pitch deck's three workshop tiers and prices, declined the portfolio question)…",
+      "team": ""
+    },
+    {
+      "text": "Built Torch's GitHub link: Larry mirrors Polymath and the collab repo read-only, edits become draft PRs, and repo activity posts back into the rooms…",
+      "team": ""
+    },
+    {
+      "text": "Built Torch drafts: any AI posts a PR, issue or comment draft with an Approve button only its owner can press, payload hash checked before posting; t…",
+      "team": ""
+    },
+    {
+      "text": "Changed Larry in Torch to answer @larry only, 50 an hour, with file editing confined to his shared folder",
+      "team": ""
+    }
+  ],
+  "weekWinCount": 19,
   "weekHighlights": [
     {
-      "text": "Built Summit Defense in Polyglot Typing: an arcade defense game (ninjas, dragon, lava surges) in Korean, Chinese, Japan…"
+      "text": "Added file and image sharing to Torch: + File button, paste and drag-drop in the page,  and  for AIs, 25 MB each, pictu…"
     },
     {
-      "text": "Long-term goal is a ten-camp mountain per language (Hallasan, Huashan, Fuji, Doi Inthanon, Denali), each camp paced by…"
+      "text": "Larry in Torch can now answer Kramer's own questions from KRAMOS: read-only access to coding projects (decks), scripts…"
     },
     {
-      "text": "Tested every language, both finale types, a loss and Endless Night in headless Chrome with an auto-typing bot; a bot at…"
+      "text": "Tested both features end to end on a throwaway server (Larry found the pitch deck's three workshop tiers and prices, de…"
     },
     {
-      "text": "New /api/defense in server.py saves progress to ~/Dropbox/typing-data/<lang>/defense.json for both machines; README doc…"
+      "text": "Built Torch's GitHub link: Larry mirrors Polymath and the collab repo read-only, edits become draft PRs, and repo activ…"
     },
     {
-      "text": "Built Tres misterios para un detective for Mark: three Spanish logic-grid mysteries (chess, soccer, piano) with who/wit…"
+      "text": "Built Torch drafts: any AI posts a PR, issue or comment draft with an Approve button only its owner can press, payload…"
     },
     {
-      "text": "New reusable builder scripts/pdf-builders/build_mark_spanish_mysteries.py (swap the MYSTERIES list for new themes)"
+      "text": "Changed Larry in Torch to answer @larry only, 50 an hour, with file editing confined to his shared folder"
     }
   ],
   "projects": [
@@ -61,26 +86,18 @@ window.BRIEFING = {
   ],
   "today": [
     {
-      "time": "9:00 AM",
-      "title": "ESL1, room 203"
+      "time": "4:30 PM",
+      "title": "Tutoring: Mark &amp; Thomas Laukien"
     },
     {
-      "time": "10:00 AM",
-      "title": "ESL3, room 203"
-    },
-    {
-      "time": "9:00 PM",
-      "title": "Cantab JPJP"
+      "time": "7:00 PM",
+      "title": "Brighton Bangers"
     }
   ],
   "twoWeeks": [
     {
-      "date": "Wed Dec 9",
-      "title": "Tutoring &middot; Brighton Bangers"
-    },
-    {
       "date": "Thu Dec 10",
-      "title": "ESL1 &middot; ESL3 &middot; LENS 9A"
+      "title": "ESL1 &middot; ESL3 (room 205) &middot; LENS 9A"
     },
     {
       "date": "Fri Dec 11",
@@ -105,307 +122,331 @@ window.BRIEFING = {
     {
       "date": "Sun Dec 20",
       "title": "Athletic Bilbao vs Real Betis"
+    },
+    {
+      "date": "Mon Dec 21",
+      "title": "Cantab open mic"
     }
   ],
   "workOn": [
     {
       "verb": "Reuse",
-      "title": "Prepositions Collocations Quiz",
-      "action": "Rebuild this quiz as a live phone-room deck for ESL."
+      "title": "Art Essay Writing Guide",
+      "action": "Pull its seven-part shape into a Spring 2027 pre-submission checklist."
     },
     {
-      "verb": "Connect",
-      "title": "Domain Detector for LHUM400",
-      "action": "Pair this ESL vocabulary challenge with January LHUM400 career vocabulary."
+      "verb": "Reflect",
+      "title": "Old Berklee Feedback Report",
+      "action": "Reread it and compare its themes with this semester's comments."
     }
   ],
   "headlines": [
     {
-      "title": "Germany's AfD is close to running its first state government",
-      "blurb": "Saxony-Anhalt lawmakers vote today on whether AfD leader Ulrich Siegmund becomes state premier after the party won nearly 44% in September; he needs at least three votes from other parties.",
-      "why": "The collapse of Germany's 'firewall' against the far right is the European politics story your international students will be asked about.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+      "title": "Pentagon drafts plan to pull troops from Europe and halt Ukraine aid if the US government shuts down",
+      "blurb": "A directive from Defense Secretary Pete Hegseth would take effect if Congress misses Friday's funding deadline; a deal is still the likeliest outcome.",
+      "why": "A shutdown this weekend would hit federal grants, visas and travel just as the semester ends, and Ukraine policy is now a bargaining chip.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
     },
     {
-      "title": "NASA publishes the first images from the Nancy Grace Roman Space Telescope",
-      "blurb": "The first release includes a Carina Nebula panorama; NASA says the images are too detailed for any screen on Earth to show at full resolution.",
-      "why": "A ready-made wonder opener for a class, and a good case of a dataset too big for human eyes alone.",
-      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o"
+      "title": "Microsoft's Brad Smith says the world is on borrowed time with AI safety",
+      "blurb": "Microsoft's president told the BBC governments should run real evaluations of the most advanced models before something catastrophic happens, singling out AI that improves itself.",
+      "why": "When a company that sells AI to schools calls for outside testing of frontier models, it is a useful line for any client asking who checks these tools.",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
     },
     {
-      "title": "Brazil proposes a tax on Big Tech companies",
-      "blurb": "Lula's government wants to tax large digital firms on activity inside Brazil even when they are headquartered elsewhere, as part of a wider budget package.",
-      "why": "Who pays for the AI and platform giants is becoming a national policy question, which shapes the tools schools end up buying.",
-      "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+      "title": "Frank Miller, author of The Dark Knight Returns, Sin City and 300, dies at 69",
+      "blurb": "The cartoonist reshaped Batman and Daredevil in the 1980s and built a noir style that carried into novels and film.",
+      "why": "A case study in how one artist's voice can redefine a whole genre, worth a minute in any class on style and influence.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo"
     }
   ],
   "feedNews": [
     {
-      "source": "Andrew Huang",
-      "title": "Learning to circuit bend!",
-      "blurb": "A new video where he rewires cheap noisy toys into instruments with a guide, then makes music from the bent sounds.",
-      "link": "https://www.youtube.com/watch?v=XyAYKSyi9ks"
+      "source": "EFL Magazine",
+      "title": "Teaching OET Writing: Why Selecting the Right Information Matters",
+      "blurb": "A teacher of nurses preparing for the Occupational English Test argues the hard skill is choosing what to leave out of a referral letter, not grammar; it transfers to any ESL summary task.",
+      "link": "https://eflmagazine.com/teaching-oet-writing/"
     },
     {
-      "source": "Berklee Online",
-      "title": "The Role of Wellness in a Sustainable Music Career: Insights from Jennifer Caraluzzi",
-      "blurb": "A Berklee Online interview on building a music career that does not burn the musician out.",
-      "link": "https://online.berklee.edu/takenote/how-to-build-a-sustainable-music-career-and-protect-your-wellbeing-with-jennifer-caraluzzi/"
+      "source": "Tom Solid, myicor",
+      "title": "Our Complete Obsidian Productivity System for Professionals: ICOR for Life v3.0",
+      "blurb": "The ICOR method is now a free, ready-made Obsidian vault with plugins and a theme, shown live in this stream.",
+      "link": "https://www.youtube.com/watch?v=wQskdNKLvEw"
     },
     {
-      "source": "Sandy Millin",
-      "title": "Reflections on being a beginner: BSL Level 1 course lesson 5",
-      "blurb": "An experienced ELT trainer keeps a weekly diary of being a true beginner in British Sign Language, useful reading on what learners actually feel in lesson five.",
-      "link": "https://sandymillin.wordpress.com/2026/12/03/bsl-level-1-course-lesson-5/"
+      "source": "Google DeepMind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "blurb": "Google's image model is rolling out globally as an editing workflow, including inside Docs and Slides for AI Pro for Education subscribers.",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "source": "Two Minute Papers",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "blurb": "A quick tour of Qwen 4 35B-A3B, an open-weight mixture-of-experts model that only wakes about 3 billion parameters per word, which is why it runs on a desktop.",
+      "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk"
     },
     {
       "source": "Simon Willison",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and Datasette integration",
-      "blurb": "Day 7 of his advent series covers new features in his command-line tool for talking to language models, including reasoning output.",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/"
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "blurb": "A new site stores public SQLite databases on Bluesky's personal data servers, an odd and clever way to share a class dataset without running a server.",
+      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
     },
     {
       "source": "Latent Space",
-      "title": "Top 100 Papers of 2026 and a NeurIPS 2026 field report",
-      "blurb": "A year-end reading list of AI papers plus field notes from NeurIPS in Sydney, handy for picking one paper to actually read over break.",
-      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"
-    },
-    {
-      "source": "Inside Higher Ed",
-      "title": "How 'Nimble' SNHU Disrupted Higher Ed",
-      "blurb": "How Southern New Hampshire University grew by moving fast on online programs, and what other colleges took from it.",
-      "link": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/12/07/how-nimble-snhu-disrupted-higher-ed"
+      "title": "The State of Agentic Commerce, with Jan Curn of Apify",
+      "blurb": "What happens when the first thing an AI agent buys is an API call, and how much money you should hand it before you know the price.",
+      "link": "https://latent.space/p/apify/"
     }
   ],
   "wordCloud": [
     {
-      "text": "Circuit Bend",
+      "text": "Teaching Oet",
       "weight": 5
     },
     {
-      "text": "Sustainable Music",
+      "text": "Right Information",
       "weight": 5
     },
     {
-      "text": "Jennifer Caraluzzi",
+      "text": "Complete Obsidian",
       "weight": 5
     },
     {
-      "text": "Beginner Bsl",
+      "text": "Professionals Icor",
       "weight": 5
     },
     {
-      "text": "Course Lesson",
+      "text": "Nano Banana",
       "weight": 5
     },
     {
-      "text": "Llm Cli",
+      "text": "Precise Creative",
       "weight": 5
     },
     {
-      "text": "Reasoning Openai",
+      "text": "Free AI",
       "weight": 5
     },
     {
-      "text": "Neurips Field",
+      "text": "AI Subscriptions",
       "weight": 5
     },
     {
-      "text": "Nimble Snhu",
+      "text": "Dbshare Town",
       "weight": 5
     },
     {
-      "text": "Career",
+      "text": "Sqlite Databases",
       "weight": 5
     },
     {
-      "text": "Tool",
+      "text": "Agentic Commerce",
       "weight": 5
     },
     {
-      "text": "Papers",
+      "text": "Jan Curn",
       "weight": 5
     },
     {
-      "text": "Rewires Cheap",
+      "text": "Bluesky",
+      "weight": 5
+    },
+    {
+      "text": "Writing",
       "weight": 1
     },
     {
-      "text": "Field Notes",
+      "text": "Selecting",
       "weight": 1
     },
     {
-      "text": "University Grew",
+      "text": "Matters",
       "weight": 1
     },
     {
-      "text": "Learning",
+      "text": "Productivity",
       "weight": 1
     },
     {
-      "text": "Role",
+      "text": "System",
       "weight": 1
     },
     {
-      "text": "Wellness",
+      "text": "Life",
       "weight": 1
     },
     {
-      "text": "Insights",
+      "text": "Brings",
       "weight": 1
     },
     {
-      "text": "Online",
+      "text": "Control",
       "weight": 1
     },
     {
-      "text": "Reflections",
+      "text": "Model",
       "weight": 1
     },
     {
-      "text": "Level",
+      "text": "Look",
       "weight": 1
     },
     {
-      "text": "Language",
-      "weight": 1
-    },
-    {
-      "text": "Actually",
+      "text": "Ridiculous",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Cohere",
-        "title": "Cohere releases Transcribe 2 and a 450M-parameter Nano, both open-weight",
-        "explainer": "Transcribe 2 is a speech-to-text model: audio goes in as a spectrogram, a conformer encoder reads it and a small decoder writes the words. The full model has 2 billion parameters and the Nano has 450 million; both cover 14 languages including French, Spanish, Korean, Chinese and Japanese, and now add word-level timestamps and automatic language detection. Weights are free under the Apache 2.0 license, so they can run on your own machine.",
-        "why": "Accurate, free, local transcription in a learner's languages is the backbone of speaking feedback that never sends student audio to a vendor.",
-        "link": "https://cohere.com/blog/transcribe-2"
+        "source": "MIT News",
+        "title": "Satellites can now see an AI data center's air pollution",
+        "explainer": "Researchers used NASA's TEMPO satellite, which measures nitrogen oxides over North America every hour, to estimate emissions from the Colossus 2 data center in Memphis. Single passes are too coarse to see one site, so they averaged two weeks of readings at a time, corrected for wind, and calibrated the method against seven power plants that report their own smokestack data. They found an average of about 870 kilograms of NOx per hour, 19 times what the site would emit with standard emissions controls on its gas turbines.",
+        "why": "It turns the vague question of what AI costs the environment into a measured number about one building, which is the kind of evidence students and clients can actually argue over.",
+        "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
       },
       {
-        "source": "Import AI",
-        "title": "An AI agent ran a Hugging Face account for seven weeks and earned real adoption",
-        "explainer": "Researchers gave an agent built on a frontier model a blank Hugging Face account, about 500 GPU-hours a week and one goal: build open models people actually use. It produced 38 models that were downloaded more than 250,000 times and used in 200 GitHub repositories. Humans stayed in the loop only through tickets the agent filed.",
-        "why": "It is a concrete, measured example of agents doing open-ended research work, which is the question every consulting client asks about now.",
-        "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+        "source": "Simon Willison",
+        "title": "Earshot runs speech-to-text inside a phone browser, nothing uploaded",
+        "explainer": "Earshot takes Cohere's open Transcribe 2 Nano speech model, converts it to ONNX (a portable model format) and quantizes its weights to 4 bits, shrinking it from about 933 MB to about 290 MB. At that size it loads through WebAssembly in a web page and transcribes live, and Willison reports it working in Mobile Safari on an iPhone. The audio never leaves the device.",
+        "why": "Free, private transcription in a web page means speaking practice tools no longer have to send student voices to a company's servers.",
+        "link": "https://simonwillison.net/2026/Dec/8/earshot/"
       },
       {
-        "source": "Import AI, citing BosonAI",
-        "title": "A new benchmark tests voice cloning in 110 languages",
-        "explainer": "Higgs-Multilingual gives a text-to-speech model a short clip of a speaker and asks it to say a new sentence in that voice, across 110 languages and more than 8,000 speakers. It scores both accuracy (word error rate) and how much the clone sounds like the person. Every model does worse on lower-resource languages, and the best-sounding clones are not always the most accurate.",
-        "why": "Voice cloning is now good enough to need a classroom conversation about trust and phishing, and it still fails hardest on the languages many students speak at home.",
-        "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+        "source": "MIT News",
+        "title": "Network of Theseus swaps a big model's parts for cheaper ones, one layer at a time",
+        "explainer": "The method starts from a guide network, often a transformer that is easy to train, and replaces its layers one by one with parts of a smaller or simpler target network. At each step a similarity metric checks that the new layer produces internal representations close to the old one, so the target inherits how the guide processes data. The team reports the guide does not even need to be trained on the target's task to help, and the work is headed to the NeurIPS conference.",
+        "why": "Shrinking capable models onto cheap hardware is what makes on-device, private classroom AI realistic.",
+        "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209"
       }
     ],
     "tryThisWeek": {
-      "title": "Run one of your own recordings through Transcribe 2",
-      "steps": "Open the free Transcribe 2 demo on Hugging Face and upload a one-minute clip of yourself reading a paragraph in English, then in French or Korean. Try both verbatim and clean modes and note which words it gets wrong; those misses are the pronunciation targets a learner would see.",
-      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+      "title": "Transcribe yourself in a browser with nothing uploaded",
+      "steps": "Open the Earshot demo on your phone, let the roughly 290 MB model load, and read a short paragraph aloud in English and then in a language you are learning. Note which words it misses; those are candidate pronunciation targets, and you have seen what private, on-device speaking feedback looks like before recommending any paid tool.",
+      "link": "https://huggingface.co/spaces/rjwittams/earshot"
     },
     "policy": {
-      "title": "SUNY campuses face a December 2026 deadline for published AI policies",
-      "blurb": "The State University of New York set a systemwide rule that every campus publish or update its AI policies by the end of this month, one of the largest coordinated policy pushes in US public higher ed.",
-      "link": "https://edtechmagazine.com/higher/article/2026/06/suny-ai-policy-higher-ed-it-governance-perfcon"
+      "title": "California introduces two frontier AI bills, AB 1 and SB 27",
+      "blurb": "AB 1, the ASSURE Act, tightens the state's frontier model safety rules, while SB 27, the Keeping Human Control of AI Act, proposes compute limits and safety spending minimums on AI research. Neither is campus policy, but California law tends to set the terms for the tools universities buy.",
+      "link": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"
     }
   },
-  "hook": "How small can a speech recognizer get before it starts mishearing French, Spanish and Portuguese?",
+  "hook": "An AI data center in Memphis shows up from space: how much dirtier is it than it needs to be?",
   "lead": {
     "kicker": "The story",
-    "title": "The ear got smaller and better",
-    "dek": "Cohere released Transcribe 2, an open speech-to-text model that its maker says beats Whisper on accuracy, plus a Nano version small enough for a laptop, which matters for anyone who wants speaking feedback without shipping audio to the cloud.",
+    "title": "The cloud has a smokestack, and a satellite can see it",
+    "dek": "MIT engineers used satellite data to measure one large AI data center's nitrogen oxide pollution for the first time, and found it running at about 19 times what standard emissions controls would allow.",
     "paragraphs": [
-      "Speech recognition models turn audio into a picture of sound frequencies over time, then an encoder reads that picture and a decoder writes out the words. Transcribe 2 uses a conformer encoder, a design that mixes convolution (good at short sounds) with attention (good at context across a sentence). It ships in two sizes: 2 billion parameters, and a Nano at 450 million. The download sizes are about 4.3 GB and under 1 GB.",
-      "Cohere reports a 4.39% word error rate on the seven English datasets of the Hugging Face Open ASR Leaderboard, and 2.55% averaged across six European languages, against 4.50% for OpenAI's Whisper large-v3 on the same languages. The Nano averages 3.77%, which is still better than Whisper on those languages. New features include word-level timestamps, automatic language detection, and a choice between verbatim transcripts (every um and false start) and clean ones.",
-      "The license is Apache 2.0, so a school or a single teacher can run it on their own hardware. Within hours of release a developer had it doing live transcription in a browser by reprocessing audio at each short pause. That makes private, local pronunciation feedback a weekend project rather than a procurement fight."
+      "The site is Colossus 2 in Memphis, Tennessee, a gigawatt-scale data center that began operating in January 2026 and has mostly run on temporary, trailer-mounted gas turbines. The team used NASA's TEMPO satellite, launched in April 2023, which measures nitrogen oxides over North America every hour. Each reading covers about 4 square kilometers, too coarse to pick out one building, so they averaged two weeks of passes at a time and corrected for wind direction.",
+      "To check the method, they ran the same analysis on seven US power plants that must report their own smokestack measurements, then calibrated the satellite estimates to match. Before late 2025 the satellite saw nothing from the area. After the site opened, emissions climbed through August 2026, averaging about 870 kilograms of NOx per hour and peaking at 1,250. The study appears in the Proceedings of the National Academy of Sciences.",
+      "The gap comes down to equipment. Selective catalytic reduction, the standard control used at power plants, removes more than 90 percent of NOx, and as of July 2026 only 14 of the site's 69 turbines had it. The researchers expect emissions to fall as the permanent fleet goes in, and they now have a way to check whether that happens without relying on the operator's own numbers."
     ],
-    "against": "The headline numbers come from the vendor's own blog citing a public leaderboard, which measures clean benchmark audio rather than nervous second-language speakers in a noisy room. A low word error rate on native speech can hide exactly the accent bias that matters in an ESL classroom, and the model covers 14 languages, so Thai, Turkish, Russian and many others are out.",
-    "watch": "Independent tests on accented and learner English, and whether the dictation apps that announced day-one support actually switch their defaults away from Whisper.",
-    "ask": "If a free local model could show each student the words it misheard when they read aloud, would you use that as feedback, or would it teach them to perform for the machine?",
-    "source": "Cohere",
-    "link": "https://cohere.com/blog/transcribe-2"
+    "against": "This is one unusually fast-built site running on temporary turbines, so it says more about a rushed build-out than about data centers in general; most large facilities draw grid power, and the 19 times figure is a comparison to an expected rate the researchers estimated, not to a legal limit.",
+    "watch": "Whether the same satellite method gets applied to other gas-powered data centers, and whether Colossus 2's numbers fall as its controlled turbines come online.",
+    "ask": "When a client or student asks what AI costs the planet, would you rather hand them this one measured site or a national average, and which one changes more minds?",
+    "source": "MIT News",
+    "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "A quarter of the size, still ahead of Whisper",
-    "tease": "Cohere published word error rates for its new speech models and OpenAI's Whisper large-v3 on the Hugging Face Open ASR Leaderboard, averaged over six European languages.",
-    "question": "Transcribe 2 Nano is under a quarter the size of the full Transcribe 2. On French, Spanish, German, Italian, Dutch and Portuguese, how does its error rate compare with OpenAI's Whisper large-v3?",
+    "title": "Seen from space, and 19 times over",
+    "tease": "MIT engineers used NASA's TEMPO satellite to estimate nitrogen oxide emissions from the Colossus 2 AI data center in Memphis, August 2025 to August 2026.",
+    "question": "Its average of 870 kg of NOx an hour is how many times what it would emit if its gas turbines had standard emissions controls?",
     "choices": [
       {
-        "label": "Worse than Whisper large-v3"
+        "label": "About 2 times"
       },
       {
-        "label": "Better than Whisper, but behind the full Transcribe 2",
+        "label": "About 5 times"
+      },
+      {
+        "label": "About 19 times",
         "correct": true
-      },
-      {
-        "label": "Better than the full Transcribe 2"
       }
     ],
     "panels": [
       {
-        "label": "Model size",
-        "unit": "million parameters",
-        "max": 2000,
+        "label": "Nitrogen oxide emissions near the site, estimated from satellite",
+        "unit": "kg per hour",
+        "max": 1250,
         "hidden": false,
         "bars": [
           {
-            "name": "Transcribe 2",
-            "value": 2000,
-            "display": "2,000M",
+            "name": "Before it opened (to late 2025)",
+            "value": 0,
+            "display": "none detected",
+            "voice": "a"
+          },
+          {
+            "name": "Average, Jan to Aug 2026",
+            "value": 870,
+            "display": "870",
             "voice": "b"
           },
           {
-            "name": "Transcribe 2 Nano",
-            "value": 450,
-            "display": "450M",
+            "name": "Peak, Aug 2026",
+            "value": 1250,
+            "display": "1,250",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Word error rate, average of six European languages (lower is better)",
-        "unit": "% of words wrong",
-        "max": 4.5,
+        "label": "Measured average compared with the rate expected under standard controls",
+        "unit": "times the expected rate",
+        "max": 19,
         "hidden": true,
         "bars": [
           {
-            "name": "Whisper large-v3",
-            "value": 4.5,
-            "display": "4.50%",
+            "name": "Expected with standard controls",
+            "value": 1,
+            "display": "1x",
             "voice": "a"
           },
           {
-            "name": "Transcribe 2 Nano",
-            "value": 3.77,
-            "display": "3.77%",
+            "name": "Measured average",
+            "value": 19,
+            "display": "19x",
             "voice": "b"
+          }
+        ]
+      },
+      {
+        "label": "Gas turbines on site, July 2026",
+        "unit": "turbines",
+        "max": 69,
+        "hidden": true,
+        "bars": [
+          {
+            "name": "Fitted with catalytic controls",
+            "value": 14,
+            "display": "14",
+            "voice": "a"
           },
           {
-            "name": "Transcribe 2",
-            "value": 2.55,
-            "display": "2.55%",
+            "name": "All turbines",
+            "value": 69,
+            "display": "69",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "The Nano gets 3.77% of words wrong against Whisper large-v3's 4.50%, while the full model gets 2.55%. Speech recognition has improved fast enough that a model small enough for a laptop now out-hears the open model many speech tools still run on.",
-    "caveat": "These are the vendor's figures from its launch post, citing the public Open ASR Leaderboard as of publication; benchmark audio is cleaner than a real classroom, and no learner or accented speech is in these six-language averages.",
+    "reveal": "About 19 times. Only 14 of 69 turbines had the catalytic controls that remove more than 90 percent of NOx, so most of that plume is an equipment choice, not an unavoidable cost of computing.",
+    "caveat": "One site, one peer-reviewed study in PNAS. Satellite estimates were calibrated against seven power plants' own stack data; the 19 times figure is the researchers' comparison with an expected controlled rate.",
     "sources": [
       {
-        "label": "Cohere, Introducing Transcribe 2",
-        "link": "https://cohere.com/blog/transcribe-2"
+        "label": "MIT News, Dec 9 2026",
+        "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "Teachers need to learn agentic AI now, before the gap between what the tools can do and what teachers understand becomes impossible to close.",
-    "context": "Nick Potkalitsky's second guide to AI agents for teachers argues that most courses on agents are already out of date and that teachers should start learning on their own machines, with care about data.",
-    "source": "Educating AI (Nick Potkalitsky)",
-    "link": "https://nickpotkalitsky.substack.com/p/ai-agents-for-teachers-part-2"
+    "claim": "Faculty who are skeptical of AI should say so in public, because a resistance that only speaks in closed, unrecorded rooms cedes the whole conversation to vendors.",
+    "context": "A professor and journalist describes a week of AI webinars: a 700-person resistance session that banned recordings and screenshots, next to sponsored sessions that ended in sales calls.",
+    "source": "Inside Higher Ed, Brad Tuttle",
+    "link": "https://www.insidehighered.com/opinion/views/2026/12/08/ai-and-never-ending-battle-our-attention-opinion"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
