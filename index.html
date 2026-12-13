@@ -415,6 +415,23 @@
     `, 'frontier');
   }
 
+  // 8b3. from the channels (Channel Miner, Mondays only: videos mined in the last week)
+  const CH = B.channels;
+  if (CH && CH.items && CH.items.length){
+    add(`
+      <div class="kicker"><span class="dot"></span>From the channels</div>
+      <h1>Watched for you this week.</h1>
+      <div class="news">
+        ${CH.items.slice(0,6).map((h,i)=>
+          `<div class="nrow reveal" style="animation-delay:${.2+i*.12}s">
+            <div class="nsource">${esc(h.source||'')}${h.date?' &middot; '+esc(h.date):''}</div>
+            <div class="ntitle">${h.link?`<a href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a>`:esc(h.title)}</div>
+            ${h.take?`<div class="fr-ex"><span style="color:var(--rust)">Could apply:</span> ${esc(h.take)}</div>`:''}
+          </div>`).join('')}
+      </div>
+    `, 'channels');
+  }
+
   // 8c. word cloud — animated phrases pulled from the feeds
   if (B.wordCloud && B.wordCloud.length){
     const cols = ['var(--slate)','var(--slate)','var(--rust)','var(--ocean)','var(--ink)'];
@@ -492,7 +509,7 @@
   }
 
   // reading order: the things worth your attention first, your own logistics after
-  const ORDER = ['cover','lead','graph','frontier','world','argue','feeds','today','twoWeeks','yesterday','week','projects','workOn','cloud','close'];
+  const ORDER = ['cover','lead','graph','frontier','channels','world','argue','feeds','today','twoWeeks','yesterday','week','projects','workOn','cloud','close'];
   {
     const idx = slides.map((_,i)=>i).sort((a,b)=>{
       const ra = ORDER.indexOf(slideIds[a]), rb = ORDER.indexOf(slideIds[b]);
@@ -507,7 +524,7 @@
   const dotsBar = document.getElementById('dots');
   const els = slides.map((html,i)=>{
     const d = document.createElement('section');
-    d.className = 'slide' + (['frontier','lead','graph'].includes(slideIds[i]) ? ' scroll' : ''); d.innerHTML = html;
+    d.className = 'slide' + (['frontier','channels','lead','graph'].includes(slideIds[i]) ? ' scroll' : ''); d.innerHTML = html;
     deck.appendChild(d);
     const pd = document.createElement('span'); pd.className='pd'; dotsBar.appendChild(pd);
     return d;

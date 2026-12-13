@@ -42,6 +42,9 @@ FEED       = HERE / "briefing-feed.json"
 OUT        = HERE / "briefing-data.js"
 SCHEDULES  = REPO / "knowledge" / "Berklee Courses" / "course-schedules"
 
+CHANNEL_NOTES = REPO / "Owner's Inbox" / "the-daily-briefing" / "watson" / "channel-notes"
+CHANNELS_JSON = REPO / "scripts" / "utilities" / "channel_miner" / "channels.json"
+
 SEMESTER_RE = re.compile(r"\b(Spring|Summer|Fall|Winter)\s+(20\d{2})\b", re.IGNORECASE)
 
 
@@ -161,6 +164,58 @@ def load_workon():
     return picks
 
 
+def load_channel_notes(today, force=False):
+    """Channel Miner on the Monday briefing (Kramer, Slack 2026-12-12).
+
+    The miner runs Sundays 8pm; on Mondays this lists every video mined in the
+    last 7 days: title, link and the note's one-line takeaway. Other days: None.
+    Only the title, the YouTube link and that one line go on the page; the full
+    notes and transcripts stay local."""
+    if today.weekday() != 0 and not force:
+        return None
+    state_file = CHANNEL_NOTES / "state.json"
+    if not state_file.exists():
+        return None
+    try:
+        state = json.loads(state_file.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return None
+    names = {}
+    try:
+        raw = json.loads(CHANNELS_JSON.read_text(encoding="utf-8"))
+        for c in (raw.get("channels", []) if isinstance(raw, dict) else raw):
+            names[c.get("slug")] = c.get("name")
+    except (OSError, json.JSONDecodeError, AttributeError):
+        pass
+    items = []
+    for vid, v in state.items():
+        if not isinstance(v, dict) or v.get("status") != "done" or not v.get("note"):
+            continue
+        try:
+            mined = date.fromisoformat(v.get("mined", ""))
+        except ValueError:
+            continue
+        if not (today - timedelta(days=7) <= mined <= today):
+            continue
+        take = ""
+        note = CHANNEL_NOTES / v["note"]
+        if note.exists():
+            for ln in note.read_text(encoding="utf-8").splitlines():
+                if ln.startswith("INDEX:"):
+                    take = ln[6:].strip()
+                    break
+        if not take:
+            continue
+        take = re.sub(r"`[^`]*`", "", take).replace("KRAMOS", "the system").replace("\u2014", ",")
+        items.append({"source": names.get(v.get("channel")) or "One-off video",
+                      "title": v.get("title", ""),
+                      "date": v.get("date", ""),
+                      "take": take,
+                      "link": f"https://www.youtube.com/watch?v={vid}"})
+    items.sort(key=lambda x: x["date"], reverse=True)
+    return {"items": items[:6]} if items else None
+
+
 def load_feed():
     if not FEED.exists():
         return {}
@@ -211,6 +266,7 @@ def build(today):
         "feedNews": feed.get("feedNews", []),
         "wordCloud": feed.get("wordCloud", []),
         "frontier": feed.get("frontier"),
+        "channels": load_channel_notes(today),   # Mondays only
         # the daily pieces only show on the day they were written, never a day late
         "hook": feed.get("hook") if fresh else None,
         "lead": feed.get("lead") if fresh else None,
@@ -242,5 +298,6 @@ if __name__ == "__main__":
     print(f"  headlines      : {len(d['headlines'])}")
     print(f"  feed news      : {len(d['feedNews'])}")
     print(f"  frontier items : {len((d.get('frontier') or {}).get('items', []))}")
+    print(f"  channel videos : {len((d.get('channels') or {}).get('items', []))}")
     print(f"  word cloud     : {len(d['wordCloud'])}")
     print(f"  -> {OUT}")
