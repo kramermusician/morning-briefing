@@ -1,10 +1,10 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-14",
+  "_updated": "2026-12-15",
   "today": [
     {
-      "time": "6:30 PM",
-      "title": "Cantab open mic"
+      "time": "Open day",
+      "title": "No fixed appointments"
     }
   ],
   "twoWeeks": [
@@ -35,135 +35,153 @@
   ],
   "headlines": [
     {
-      "title": "G20 opens in Miami with about 35 countries, and without Ukraine, South Africa or the UN",
-      "blurb": "The two-day summit at Trump National Doral starts today with sessions on growth, secure and trustworthy AI, and energy security; Zelenskyy, Ramaphosa, UN officials and the heads of the IMF and World Bank were not invited.",
-      "why": "AI is one of three agenda items at a leaders' summit, and who is left out of the room is the part your international students will be talking about.",
-      "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+      "title": "G20 closes in Doral with Trump pushing energy production and an upbeat AI agenda",
+      "blurb": "The second and final day opens with sessions on energy and AI innovation after a first day in which European leaders pushed back on Putin's video remarks; AP reports it is unclear whether leaders will agree a joint communique.",
+      "why": "AI is now a standing item at a leaders' summit, and the gap between Trump's upbeat pitch and the warnings several leaders raised on Monday is the same argument your students hear everywhere.",
+      "link": "https://www.dailygazette.com/leader_herald/ap/business/trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for/article_4675b08b-9863-59e5-b4a9-420d5325489c.html"
     },
     {
-      "title": "Australia's prime minister asks AI chiefs to keep humans in control after a wave of cyberattacks",
-      "blurb": "Anthony Albanese met Sam Altman, Dario Amodei and Sundar Pichai on the G20 sidelines; Woolworths has gone about a week without home deliveries and Australia Post says about five million records were accessed.",
-      "why": "It pairs with today's Inside Higher Ed piece on campus hacks: the same tools you teach with have lowered the skill needed to break into the systems that hold student records.",
-      "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+      "title": "Supreme Court lets stand a Louisiana law putting the Ten Commandments in college classrooms",
+      "blurb": "The court declined to hear the case without explanation, leaving in place rulings that uphold Louisiana's poster requirement for public schools, colleges and universities and a similar K-12 law in Texas.",
+      "why": "It reaches college classrooms, not only schools, and it is the kind of church-and-state question international students will ask you to explain.",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/15/scotus-allows-laws-requiring-ten-commandments-classrooms"
     },
     {
-      "title": "Fears of an AI bubble have eased as 2027 nears, but have not gone away",
-      "blurb": "After an autumn sell-off, the S&P 500 trades at 20.10 times earnings, down from 25.63 a year ago, and AI-related stocks make up 40 to 45 percent of the index's value.",
-      "why": "Clients who ask whether AI is a fad are really asking about this number, and it helps to know the money question is separate from whether the tools work.",
-      "link": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears"
+      "title": "Don Toliver's NITROUS debuts at No. 1 with 207,000 units, his second chart-topper of 2026",
+      "blurb": "It is the biggest opening week of his career, ahead of the 162,000 units OCTANE earned in January, and puts him with Drake and J. Cole as the only rappers past 200,000 first-week units this year.",
+      "why": "Two No. 1 albums in one calendar year is a release-strategy story worth a class conversation about how often artists now put out full records.",
+      "link": "https://inmusicblog.com/rap/don-toliver-nitrous-billboard-200-number-one-debut/"
     }
   ],
   "feedNews": [
     {
-      "source": "Inside Higher Ed",
-      "title": "University of Minnesota Returns Land to Tribe",
-      "blurb": "Regents voted unanimously to give 3,400 acres, home of the Cloquet Forestry Center, back to the Fond du Lac Band, which calls it the biggest land return by any university; the university keeps access for teaching. A strong real-news reading for a class discussion of culture and institutions.",
-      "link": "https://www.insidehighered.com/news/governance/trustees-regents/2026/12/14/university-minnesota-returns-land-local-tribe"
+      "source": "Rebble",
+      "title": "A Decade of Rebble",
+      "blurb": "Ten years after setting out to keep Pebble alive, Rebble looks back on an open-source PebbleOS and new watches from Core Devices, asks what its next decade should be, and announces a community-themed hackathon, online and in person at the 40th Chaos Communication Congress.",
+      "link": "https://rebble.io/2026/12/15/a-decade-of-rebble.html"
+    },
+    {
+      "source": "Frank Force",
+      "title": "A Trio of Board Game Trainers",
+      "blurb": "Free, open-source browser trainers for Go, Reversi and Backgammon that step the opponent up or down a level after every game and grade each move with a reason; a clean model for any practice tool that adapts to the learner.",
+      "link": "https://frankforce.com/a-trio-of-board-game-trainers/"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Refactoring tables in Datasette with \"extract columns\"",
+      "blurb": "A new Datasette feature gives a point-and-click way to pull repeated values out of a messy table into their own linked table; the sqlite-utils 4.4 release behind it adds a hook that GPT-6.3 Astra suggested.",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+    },
+    {
+      "source": "Marc Rebillet",
+      "title": "BIRTHDAY STREAM",
+      "blurb": "New video: the loop-pedal improviser's birthday live stream, posted yesterday.",
+      "link": "https://www.youtube.com/watch?v=QQguaou1Ccw"
     },
     {
       "source": "Inside Higher Ed",
-      "title": "Penn State Sells 3 Campuses for $1 Each",
-      "blurb": "Trustees approved selling the closing Fayette, Mont Alto and New Kensington campuses to public or community-linked groups for a dollar apiece, a plain marker of how fast small campuses are shrinking. A light Monday: only two non-AI items in the feeds cleared the bar.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/14/penn-state-sells-3-campuses-1-each"
+      "title": "Hey, How Can I Make $800K as an Adjunct?",
+      "blurb": "A lecturer reacts to reports of professors earning nearly $800,000 by teaching more than a dozen online courses at once, and describes the semester-to-semester uncertainty that drives adjuncts to wonder how they could do the same.",
+      "link": "https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Minnesota Returns",
+      "text": "Board Game",
       "weight": 5
     },
     {
-      "text": "Penn State",
+      "text": "Refactoring Tables",
       "weight": 5
     },
     {
-      "text": "University",
+      "text": "Extract Columns",
       "weight": 5
     },
     {
-      "text": "Land",
+      "text": "Birthday Stream",
       "weight": 5
     },
     {
-      "text": "Campuses",
+      "text": "Decade",
       "weight": 5
     },
     {
-      "text": "Acres Home",
+      "text": "Rebble",
+      "weight": 5
+    },
+    {
+      "text": "Trainers",
+      "weight": 5
+    },
+    {
+      "text": "Datasette",
+      "weight": 5
+    },
+    {
+      "text": "Ten Years",
       "weight": 3
     },
     {
-      "text": "Closing Fayette",
+      "text": "Keep Pebble",
       "weight": 3
     },
     {
-      "text": "Tribe",
+      "text": "Every Game",
       "weight": 3
     },
     {
-      "text": "Sells",
+      "text": "Loop-pedal Improviser",
       "weight": 3
     },
     {
-      "text": "Regents",
+      "text": "Lecturer Reacts",
+      "weight": 3
+    },
+    {
+      "text": "Professors Earning",
+      "weight": 3
+    },
+    {
+      "text": "Open-source",
+      "weight": 3
+    },
+    {
+      "text": "Online",
+      "weight": 3
+    },
+    {
+      "text": "Trio",
+      "weight": 3
+    },
+    {
+      "text": "Hey",
+      "weight": 3
+    },
+    {
+      "text": "Adjunct",
+      "weight": 3
+    },
+    {
+      "text": "Setting",
       "weight": 1
     },
     {
-      "text": "Voted",
+      "text": "Alive",
       "weight": 1
     },
     {
-      "text": "Unanimously",
+      "text": "Looks",
       "weight": 1
     },
     {
-      "text": "Give",
+      "text": "Pebbleos",
       "weight": 1
     },
     {
-      "text": "Cloquet",
-      "weight": 1
-    },
-    {
-      "text": "Forestry",
-      "weight": 1
-    },
-    {
-      "text": "Center",
-      "weight": 1
-    },
-    {
-      "text": "Fond",
-      "weight": 1
-    },
-    {
-      "text": "Lac",
-      "weight": 1
-    },
-    {
-      "text": "Band",
-      "weight": 1
-    },
-    {
-      "text": "Calls",
-      "weight": 1
-    },
-    {
-      "text": "Biggest",
-      "weight": 1
-    },
-    {
-      "text": "Return",
-      "weight": 1
-    },
-    {
-      "text": "Keeps",
-      "weight": 1
-    },
-    {
-      "text": "Access",
+      "text": "Watches",
       "weight": 1
     }
   ],
@@ -171,136 +189,126 @@
     "items": [
       {
         "source": "OpenAI",
-        "title": "GPT-6.3 Astra: sound and video as input, and a mode that works for hours",
-        "explainer": "OpenAI's new flagship model reads audio directly as tokens, the same small units it uses for text, and encodes video frames together so a clip costs fewer tokens than frame-by-frame reading. A new persistent mode lets it work on one request for hours, sometimes more than a day, checking its own progress. Most of the benchmark comparisons are OpenAI's own, and on two outside measures a rival model still scores slightly higher; the price is unchanged at $8 in and $40 out per million tokens.",
-        "why": "A model that listens to a recording itself, with Edu plans included in the rollout, changes what you can ask it about a student performance or a spoken answer.",
-        "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        "title": "Skydive: ChatGPT watches a live video of your Mac and works it in real time",
+        "explainer": "Earlier computer-use agents worked in a loop: take a screenshot, send it to the model, act, then take another screenshot. Skydive streams a live video of the whole desktop to the model and feeds your voice in directly as audio tokens, so it can act while you are still talking and you can take over by moving the mouse. On OpenAI's own OSWorld 2.1 test it finished desktop tasks in about 2 minutes instead of 11, with accuracy it describes as similar.",
+        "why": "A tool that can circle where to click in any app is a new kind of software tutor, and also a new way for a student to hand off a whole assignment.",
+        "link": "https://openai.com/index/meet-skydive"
       },
       {
-        "source": "Google DeepMind",
-        "title": "AlphaFold Kinome maps which enzyme flips which switch in a cell",
-        "explainer": "Kinases are enzymes that switch proteins on and off by attaching a phosphate tag, and for more than 95 percent of known tag sites nobody knows which kinase does it. This model, built on AlphaFold 3, ranks all 372 human kinases for a given site; a known kinase typically lands in its top 12, against the top 33 for lab screens. It also gives each site a trust score and tells scientists to hold off where its guess is weak.",
-        "why": "The trust score is the teachable part: a tool that says when not to rely on it is the standard to ask of any AI you bring into a classroom.",
-        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        "source": "IBM Research",
+        "title": "Programmatic Inference: the model writes a checker before it answers",
+        "explainer": "IBM trained a small adapter that turns each request into a Python program: model calls for the language work, plus code checks for anything countable, such as word limits, row counts or order. When a check fails, only that call is retried with the failure as feedback, and you get the program and a trace of what passed. On seven instruction-following benchmarks the 3B Granite model with this method averaged 42.1, slightly above the larger 8B model answering directly at 41.0.",
+        "why": "Much of what goes wrong in AI-made class materials is checkable, and this shows that checks written in code do better than asking the model to try harder.",
+        "link": "https://huggingface.co/blog/ibm-research/programmatic-inference"
       },
       {
-        "source": "Anthropic",
-        "title": "A lab raises its own risk ratings for a model it has not released",
-        "explainer": "Anthropic updated the risk report it published in August. It moved its alignment risk rating, meaning the chance a model pursues goals its makers did not intend, from very low to low, and its rating for AI speeding up AI research from low to uncertain, citing an internal model it calls Model 7. There are no numeric scores; the stated steps are a delay in training the next model until January and a 14-day wait before new models are used for capabilities research.",
-        "why": "It is a rare case of a vendor publishing bad news about its own product, and a useful example when a client asks how seriously the labs take their own warnings.",
-        "link": "https://www.anthropic.com/news/risk-report-updates"
+        "source": "Inside Higher Ed",
+        "title": "What does AI literacy mean? Cal State asked 238 people",
+        "explainer": "Ithaka S+R researchers interviewed 123 faculty and 115 students across 15 Cal State campuses between November 2025 and May 2026. Their definitions shared a practical core, knowing how to use AI tools and how to judge what they produce, but about a quarter of students had never heard the term. More than half the faculty strongly opposed AI, yet only a quarter banned it in their courses.",
+        "why": "If you are writing an AI literacy outcome for a syllabus or a client, this report is a ready set of definitions to test yours against.",
+        "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean"
       }
     ],
     "tryThisWeek": {
-      "title": "Have an agent film a 30-second demo of something you built",
-      "steps": "Simon Willison's shot-scraper tool now has a video command: you describe scenes in a short YAML file (a page address, what to wait for, pauses and clicks) and it records the browser as a video. Ask your coding agent to read the output of shot-scraper video --help, write a storyboard for one of your web tools, and run shot-scraper video storyboard.yml --mp4. You get a clip you can show a class or a client without rehearsing a live demo.",
-      "link": "https://shot-scraper.datasette.io/en/stable/video.html"
+      "title": "Write the checks before you ask",
+      "steps": "Pick one prompt you reuse for class materials and list every requirement in it that a person could count or verify, such as length, number of items, or words that must appear. Ask your chatbot to write a short Python script that checks a draft against that list, then run your next three drafts through it and note which rule breaks most often. Put that rule first in the prompt, or fix it by hand every time.",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference"
     },
     "policy": {
-      "title": "Education Department turns to AI and contractors to review civil rights complaints",
-      "blurb": "Public records show the department will pay two technology companies a combined $107 million to help screen Office for Civil Rights complaints that attorneys used to read, about a year after nearly half the office's staff was laid off. Advocates say the first read of a complaint needs human judgment and follow-up questions.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/14/ed-uses-ai-review-civil-rights-complaints"
+      "title": "Education Department turns to AI to screen civil rights complaints",
+      "blurb": "With its Office for Civil Rights down to 291 employees, less than half its December 2024 size, the department has contracts with Kaiva Tech, worth up to $102.5 million over five years, to help review incoming complaints, and with Kaizen Laboratories, $5 million, to use AI to recommend which ones merit investigation. Advocates worry the systems will miss complaints from families who do not use legal terms.",
+      "link": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/"
     }
   },
-  "hook": "A class averaged 96 percent on a take-home midterm. What do you think it averaged when the final moved back into the room?",
+  "hook": "On the desktop tasks an AI agent now finishes in about two minutes, how long does the typical person take?",
   "lead": {
     "kicker": "The story",
-    "title": "The exam that came back into the room",
-    "dek": "A Brown economics class scored 96 percent on a take-home midterm and 48.6 percent on an in-person final, and six months later the case is still the cleanest picture we have of what an unwatched exam measures.",
+    "title": "The fastest way to hand off your computer, and a warning about handing off",
+    "dek": "OpenAI released Skydive, which lets ChatGPT operate a Mac in real time, on the same day it published a post arguing that delegation to AI can become dependence, and the two read best together.",
     "paragraphs": [
-      "In spring 2026 Roberto Serrano, an economics professor at Brown, taught Welfare Economics and Social Choice Theory to 86 students, a course that usually draws up to 30. He gave the midterm as a take-home, a choice made out of care for students after the December 2025 shooting on campus, and he says he wrote it harder than his usual exams. The average came back at 96 percent. In earlier years the midterm average had ranged between 65 and 80.",
-      "He then moved the final into a classroom. Eighteen students dropped the course, nine stayed enrolled but did not sit the exam, and three scored zero. The average was 48.6 percent; it had never before fallen below 65. Serrano ran his midterm questions through ChatGPT and says the answers mirrored what students had handed in. He voided the midterm, lowered the passing line from 50 to 40 percent, and 19 students failed.",
-      "A new essay on the Educating AI newsletter argues from this case that appeals to students' honesty will not be enough, and that teachers have to make cheating harder, grade the process and not only the product, and make the case for why the learning matters. It also cites a RAND survey from December 2025 in which 67 percent of students agreed that the more students use AI for schoolwork, the more it will harm their critical thinking. Students can see the problem and still take the shortcut, which makes this a design problem more than a character problem."
+      "Skydive is a new mode in the ChatGPT desktop app for macOS that sees the screen and clicks, types and navigates while you talk to it. Earlier computer use worked by screenshot: capture, send, act, capture again. Skydive instead streams a live video of the desktop to the model and feeds your voice in directly as audio tokens, so it can start on the first step while you are still describing the rest. It can also draw on an overlay, for example circling where to click when you ask it to teach you a feature.",
+      "The numbers come from OpenAI's own tests. Response time is 17 times faster on the default tier and 26 times faster on the fastest tier than earlier computer use with the same model, and on the OSWorld 2.1 desktop benchmark a task took about 2 minutes instead of 11, with accuracy OpenAI calls similar. The reported median human time for those tasks is 1.6 hours.",
+      "The same day, OpenAI's head of alignment published a post that reads like a note to every teacher. It argues that delegation can become dependence, eroding the independent judgment people need to stay in control, and asks how new researchers will gain experience when delegating the work would be faster or cheaper. It also admits the company is already struggling internally with models producing verbose writing that makes the underlying work harder to evaluate."
     ],
-    "against": "Nothing here was proven. The cheating is one professor's suspicion; Brown says he has not filed the individual complaints its process requires, and no finding has been reported. The two exams also differ in more than supervision: the midterm was open-book and harder by design, the final was timed and in person, the class was nearly three times its usual size, and 27 students who took the midterm did not take the final. Some of that 47-point gap is format and some is who was left in the room.",
-    "watch": "Whether Brown's academic code committee rules on the case at all, and whether spring 2027 syllabi move graded work back into class time.",
-    "ask": "Which of your graded assignments would show a gap like this if you ran it once at home and once in the room, and is that gap something you want to close or something you want to teach with?",
-    "source": "Educating AI; Inside Higher Ed",
-    "link": "https://nickpotkalitsky.substack.com/p/ais-historical-present-how-we-can"
+    "against": "Speed is not what most people lack: the accuracy is only described as similar to the slower version, the benchmark and the human comparison are OpenAI's own framing, and a fast agent that is sometimes wrong still needs someone who could have done the task to check it. The understanding post is a statement of intent from the company selling the tool, with no measure yet of whether it changes what ships.",
+    "watch": "Whether Skydive reaches Windows and education plans, whether teachers start seeing work completed by an agent driving a student's own apps, and whether OpenAI publishes the measures of human understanding it says it is developing.",
+    "ask": "If an agent can drive the software you teach while a student watches, which skills in your courses must students still perform with their own hands, and how will you tell?",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/meet-skydive"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Same class, two exams, one at home and one in the room",
-    "tease": "A Brown economics professor reported his class averages on a take-home midterm and an in-person final in spring 2026, next to the course's own history.",
-    "question": "The take-home midterm averaged 96 percent. What was the class average on the in-person final?",
+    "title": "Two minutes for the agent. And for a person?",
+    "tease": "OpenAI timed its new Skydive agent on OSWorld 2.1, a benchmark of tasks in desktop software, and reported the median human time for the same tasks.",
+    "question": "Skydive takes about 2 minutes per task. What is the reported median time for a person?",
     "choices": [
       {
-        "label": "About 80 percent"
+        "label": "About 5 minutes"
       },
       {
-        "label": "About 65 percent"
+        "label": "About 30 minutes"
       },
       {
-        "label": "About 49 percent",
+        "label": "About 1.6 hours",
         "correct": true
       }
     ],
     "panels": [
       {
-        "label": "Midterm class average",
-        "unit": "percent",
-        "max": 100,
+        "label": "Minutes per OSWorld task, AI agents",
+        "unit": "minutes",
+        "max": 11,
         "hidden": false,
         "bars": [
           {
-            "name": "Past years, low end",
-            "value": 65,
-            "display": "65%",
+            "name": "Earlier ChatGPT computer use",
+            "value": 11,
+            "display": "11 min",
             "voice": "a"
           },
           {
-            "name": "Past years, high end",
-            "value": 80,
-            "display": "80%",
+            "name": "Skydive",
+            "value": 2,
+            "display": "about 2 min",
             "voice": "a"
-          },
-          {
-            "name": "Spring 2026, take-home",
-            "value": 96,
-            "display": "96%",
-            "voice": "b"
           }
         ]
       },
       {
-        "label": "Final exam class average",
-        "unit": "percent",
-        "max": 100,
+        "label": "Minutes per OSWorld task, agent and person",
+        "unit": "minutes",
+        "max": 96,
         "hidden": true,
         "bars": [
           {
-            "name": "Lowest in past years",
-            "value": 65,
-            "display": "65%",
+            "name": "Skydive",
+            "value": 2,
+            "display": "about 2 min",
             "voice": "a"
           },
           {
-            "name": "Spring 2026, in person",
-            "value": 48.6,
-            "display": "48.6%",
+            "name": "Median human",
+            "value": 96,
+            "display": "1.6 hours",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "About 49 percent: the final averaged 48.6, well under the lowest average the course had ever recorded. The same group sat far above the course's history at home and far below it in the room.",
-    "caveat": "One professor's figures for one course, reported to a news outlet, with no formal finding of cheating. The two exams differ in format and difficulty, and 18 students dropped and nine skipped the final, so the two averages do not cover the same students.",
+    "reveal": "The reported median human time is 1.6 hours, about 48 times Skydive's 2 minutes. But accuracy was only about the same as the slower agent, so the time saved still has to be checked by someone who knows the task.",
+    "caveat": "All three figures come from OpenAI's own announcement: the agent time is given as around 2 minutes, the human time is the benchmark's reported median, and the post gives no success rates, only that accuracy was similar.",
     "sources": [
       {
-        "label": "Inside Higher Ed: Brown Professor Suspects Majority of His Class Used AI to Cheat (July 8, 2026)",
-        "link": "https://www.insidehighered.com/news/faculty/learning-assessment/2026/07/08/brown-professor-suspects-most-his-class-used-ai-cheat"
-      },
-      {
-        "label": "Educating AI: AI's Historical Present: How We Can Address Cheating with AI (December 14, 2026)",
-        "link": "https://nickpotkalitsky.substack.com/p/ais-historical-present-how-we-can"
+        "label": "OpenAI, Meet Skydive (Dec 14, 2026)",
+        "link": "https://openai.com/index/meet-skydive"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "Colleges are easy to hack mostly because they keep too much about their students for too long, and no security budget fixes a habit.",
-    "context": "Inside Higher Ed's look back at 2026 reports ransomware attacks on colleges up 88 percent between the second and third quarters, with one security executive saying universities over-share data and hold it for decades, and analyst Phil Hill saying higher ed is still holding on to old assumptions about how to secure its systems.",
+    "claim": "A course that bans AI can still teach AI literacy, because knowing when not to use a tool is part of knowing the tool.",
+    "context": "Ithaka S+R's new report on the Cal State system found more than half of the faculty interviewed strongly opposed AI but only a quarter banned it, and one professor asked, \"If we don't want them to use AI, is that literacy?\"",
     "source": "Inside Higher Ed",
-    "link": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack"
+    "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean"
   }
 }
