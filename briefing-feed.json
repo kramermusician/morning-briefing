@@ -1,17 +1,17 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-15",
+  "_updated": "2026-12-16",
   "today": [
     {
-      "time": "Open day",
-      "title": "No fixed appointments"
+      "time": "4:30 PM",
+      "title": "Tutoring"
+    },
+    {
+      "time": "7:00 PM",
+      "title": "Brighton Bangers"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Wed Dec 16",
-      "title": "Tutoring &middot; Brighton Bangers"
-    },
     {
       "date": "Thu Dec 17",
       "title": "Appointment, 98 Binney St"
@@ -31,89 +31,105 @@
     {
       "date": "Mon Dec 28",
       "title": "Cantab open mic &middot; Privacy Sweep session"
+    },
+    {
+      "date": "Wed Dec 30",
+      "title": "Brighton Bangers"
     }
   ],
   "headlines": [
     {
-      "title": "G20 closes in Doral with Trump pushing energy production and an upbeat AI agenda",
-      "blurb": "The second and final day opens with sessions on energy and AI innovation after a first day in which European leaders pushed back on Putin's video remarks; AP reports it is unclear whether leaders will agree a joint communique.",
-      "why": "AI is now a standing item at a leaders' summit, and the gap between Trump's upbeat pitch and the warnings several leaders raised on Monday is the same argument your students hear everywhere.",
-      "link": "https://www.dailygazette.com/leader_herald/ap/business/trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for/article_4675b08b-9863-59e5-b4a9-420d5325489c.html"
+      "title": "Guterres says goodbye to the UN General Assembly \"with a heavy heart\"",
+      "blurb": "The outgoing secretary-general told member states he sees geopolitical fractures deepening and impunity reigning, while the race to succeed him stays deadlocked under the threat of Security Council vetoes.",
+      "why": "The UN has been the main global forum pushing for shared AI safeguards, and a leadership vacuum there leaves AI rules to national governments and companies.",
+      "link": "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/"
     },
     {
-      "title": "Supreme Court lets stand a Louisiana law putting the Ten Commandments in college classrooms",
-      "blurb": "The court declined to hear the case without explanation, leaving in place rulings that uphold Louisiana's poster requirement for public schools, colleges and universities and a similar K-12 law in Texas.",
-      "why": "It reaches college classrooms, not only schools, and it is the kind of church-and-state question international students will ask you to explain.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/15/scotus-allows-laws-requiring-ten-commandments-classrooms"
+      "title": "Chief Raoni, who took the fight for the Amazon global, dies at about 94",
+      "blurb": "The Kayapo leader, recognizable worldwide by his lip plate and yellow feathered headdress, spent decades defending the rainforest and Indigenous land rights, and his profile went global after Sting met him in the Xingu in 1987.",
+      "why": "His reach came partly through musicians, which makes him a ready case study in how artists carry a cause across borders.",
+      "link": "https://www.wunc.org/2026-12-14/brazils-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94"
     },
     {
-      "title": "Don Toliver's NITROUS debuts at No. 1 with 207,000 units, his second chart-topper of 2026",
-      "blurb": "It is the biggest opening week of his career, ahead of the 162,000 units OCTANE earned in January, and puts him with Drake and J. Cole as the only rappers past 200,000 first-week units this year.",
-      "why": "Two No. 1 albums in one calendar year is a release-strategy story worth a class conversation about how often artists now put out full records.",
-      "link": "https://inmusicblog.com/rap/don-toliver-nitrous-billboard-200-number-one-debut/"
+      "title": "Trump and Xi close the Doral G20 with a dinner and a tariff truce on the table",
+      "blurb": "Reuters reported the White House expected no major announcements from the fourth Trump and Xi meeting this year, with AI and the truce capping US-China tariffs at 20% likely topics, as Britain takes over the G20 next year.",
+      "why": "US-China terms on AI chips and trade shape which AI tools, and at what price, reach classrooms and clients next year.",
+      "link": "https://virginiabusiness.com/trump-hosts-g20-summit-doral-trade-deals/"
     }
   ],
   "feedNews": [
     {
-      "source": "Rebble",
-      "title": "A Decade of Rebble",
-      "blurb": "Ten years after setting out to keep Pebble alive, Rebble looks back on an open-source PebbleOS and new watches from Core Devices, asks what its next decade should be, and announces a community-themed hackathon, online and in person at the 40th Chaos Communication Congress.",
-      "link": "https://rebble.io/2026/12/15/a-decade-of-rebble.html"
-    },
-    {
-      "source": "Frank Force",
-      "title": "A Trio of Board Game Trainers",
-      "blurb": "Free, open-source browser trainers for Go, Reversi and Backgammon that step the opponent up or down a level after every game and grade each move with a reason; a clean model for any practice tool that adapts to the learner.",
-      "link": "https://frankforce.com/a-trio-of-board-game-trainers/"
+      "source": "Sandy Millin",
+      "title": "The Life Bank: Personalising One-to-One Lessons Without Extra Prep",
+      "blurb": "A guest post from a Dutch teacher who keeps a short list of each learner's real life (shifts, exams, trips) marked open, used in passing, main topic or homework, and checks it before planning; the teacher counted two months of lessons and found one student had written an email in eight of nine writing tasks.",
+      "link": "https://sandymillin.wordpress.com/2026/12/15/the-life-bank-personalising-one-to-one-lessons-without-extra-prep-guest-post/"
     },
     {
       "source": "Simon Willison",
-      "title": "Refactoring tables in Datasette with \"extract columns\"",
-      "blurb": "A new Datasette feature gives a point-and-click way to pull repeated values out of a messy table into their own linked table; the sqlite-utils 4.4 release behind it adds a hook that GPT-6.3 Astra suggested.",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+      "title": "Ask HN: How do I stop getting dumber",
+      "blurb": "His answer to a programmer worried about leaning on AI: stay curious, and follow Brad Fitzpatrick's advice that learning the next layer down the stack keeps paying off.",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
     },
     {
-      "source": "Marc Rebillet",
-      "title": "BIRTHDAY STREAM",
-      "blurb": "New video: the loop-pedal improviser's birthday live stream, posted yesterday.",
-      "link": "https://www.youtube.com/watch?v=QQguaou1Ccw"
+      "source": "Simon Willison",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+      "blurb": "Fly.io shipped Sprites 2.0, and he used it to give his Datasette agent a sandbox where it can run code to import messy data and clean it up without touching the host machine.",
+      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
     },
     {
-      "source": "Inside Higher Ed",
-      "title": "Hey, How Can I Make $800K as an Adjunct?",
-      "blurb": "A lecturer reacts to reports of professors earning nearly $800,000 by teaching more than a dozen online courses at once, and describes the semester-to-semester uncertainty that drives adjuncts to wonder how they could do the same.",
-      "link": "https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion"
+      "source": "Latent Space",
+      "title": "GPT-6.3 Unshreds Paper and Shreds Minds",
+      "blurb": "A user says GPT-6.3 Astra reassembled four cross-cut shredded documents from one overhead scan in 20 minutes; the issue sets that claim against DARPA's 2011 Shredder Challenge, where the winning team needed 33 days.",
+      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals",
+      "blurb": "An interview with the team behind Terminal-Bench on how their Harbor framework became the common way to test AI agents.",
+      "link": "https://latent.space/p/harbor/"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Board Game",
+      "text": "Life Bank",
       "weight": 5
     },
     {
-      "text": "Refactoring Tables",
+      "text": "One-to-one Lessons",
       "weight": 5
     },
     {
-      "text": "Extract Columns",
+      "text": "Stop Getting",
       "weight": 5
     },
     {
-      "text": "Birthday Stream",
+      "text": "Fly Sprites",
       "weight": 5
     },
     {
-      "text": "Decade",
+      "text": "Sandboxed Code",
       "weight": 5
     },
     {
-      "text": "Rebble",
+      "text": "Gpt Unshreds",
       "weight": 5
     },
     {
-      "text": "Trainers",
+      "text": "Shreds Minds",
+      "weight": 5
+    },
+    {
+      "text": "Harbor Became",
+      "weight": 5
+    },
+    {
+      "text": "AI Agent",
+      "weight": 5
+    },
+    {
+      "text": "Without",
       "weight": 5
     },
     {
@@ -121,194 +137,202 @@
       "weight": 5
     },
     {
-      "text": "Ten Years",
-      "weight": 3
-    },
-    {
-      "text": "Keep Pebble",
-      "weight": 3
-    },
-    {
-      "text": "Every Game",
-      "weight": 3
-    },
-    {
-      "text": "Loop-pedal Improviser",
-      "weight": 3
-    },
-    {
-      "text": "Lecturer Reacts",
-      "weight": 3
-    },
-    {
-      "text": "Professors Earning",
-      "weight": 3
-    },
-    {
-      "text": "Open-source",
-      "weight": 3
-    },
-    {
-      "text": "Online",
-      "weight": 3
-    },
-    {
-      "text": "Trio",
-      "weight": 3
-    },
-    {
-      "text": "Hey",
-      "weight": 3
-    },
-    {
-      "text": "Adjunct",
-      "weight": 3
-    },
-    {
-      "text": "Setting",
+      "text": "AI Stay",
       "weight": 1
     },
     {
-      "text": "Alive",
+      "text": "Personalising",
       "weight": 1
     },
     {
-      "text": "Looks",
+      "text": "Extra",
       "weight": 1
     },
     {
-      "text": "Pebbleos",
+      "text": "Prep",
       "weight": 1
     },
     {
-      "text": "Watches",
+      "text": "Keeps",
+      "weight": 1
+    },
+    {
+      "text": "Ask",
+      "weight": 1
+    },
+    {
+      "text": "Dumber",
+      "weight": 1
+    },
+    {
+      "text": "Execution",
+      "weight": 1
+    },
+    {
+      "text": "Environment",
+      "weight": 1
+    },
+    {
+      "text": "Paper",
+      "weight": 1
+    },
+    {
+      "text": "Team",
+      "weight": 1
+    },
+    {
+      "text": "Standard",
+      "weight": 1
+    },
+    {
+      "text": "Evals",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "OpenAI",
-        "title": "Skydive: ChatGPT watches a live video of your Mac and works it in real time",
-        "explainer": "Earlier computer-use agents worked in a loop: take a screenshot, send it to the model, act, then take another screenshot. Skydive streams a live video of the whole desktop to the model and feeds your voice in directly as audio tokens, so it can act while you are still talking and you can take over by moving the mouse. On OpenAI's own OSWorld 2.1 test it finished desktop tasks in about 2 minutes instead of 11, with accuracy it describes as similar.",
-        "why": "A tool that can circle where to click in any app is a new kind of software tutor, and also a new way for a student to hand off a whole assignment.",
-        "link": "https://openai.com/index/meet-skydive"
+        "source": "Google DeepMind",
+        "title": "Lyria 4: a music model that writes a song plan before it plays a note",
+        "explainer": "Lyria 4 first breaks audio into timestamped sections and tags the instruments, tempo, style and lyrics in each, then drafts a full outline (intro, verse, chorus, bridge, outro, with BPM and instrumentation) before it generates sound. Because that plan stays in place, you can redo one section, swap one instrument stem or flip the genre without regenerating the whole track. It takes your own instrumental stem or a 5 to 20 second clip as an anchor and renders 48kHz audio up to five minutes long.",
+        "why": "Editing by section and stem turns AI music into something a songwriting or production class can critique decision by decision, not just accept or reject.",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
       },
       {
-        "source": "IBM Research",
-        "title": "Programmatic Inference: the model writes a checker before it answers",
-        "explainer": "IBM trained a small adapter that turns each request into a Python program: model calls for the language work, plus code checks for anything countable, such as word limits, row counts or order. When a check fails, only that call is retried with the failure as feedback, and you get the program and a trace of what passed. On seven instruction-following benchmarks the 3B Granite model with this method averaged 42.1, slightly above the larger 8B model answering directly at 41.0.",
-        "why": "Much of what goes wrong in AI-made class materials is checkable, and this shows that checks written in code do better than asking the model to try harder.",
-        "link": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+        "source": "Educating AI (Potkalitsky and Hoskinson)",
+        "title": "Five roles for students in an AI-rich lesson, and a call for teachers to test them",
+        "explainer": "The authors define expertise as domain knowledge used well under uncertainty, and give students five roles that each leave evidence of thinking: Explorer (a first sketch), Editor (a revision plus a note on why), Critic (an annotated comparison), Verifier (a judgment backed by evidence) and Architect (instructions another person or an AI must follow). They are inviting K-12 and college teachers to try the roles in one lesson they already plan to teach and report back.",
+        "why": "The Editor's note on why a change was made is a cheap fix for the problem of AI-polished drafts that hide what the student actually decided.",
+        "link": "https://nickpotkalitsky.substack.com/p/developing-expertise-in-an-ai-rich"
       },
       {
-        "source": "Inside Higher Ed",
-        "title": "What does AI literacy mean? Cal State asked 238 people",
-        "explainer": "Ithaka S+R researchers interviewed 123 faculty and 115 students across 15 Cal State campuses between November 2025 and May 2026. Their definitions shared a practical core, knowing how to use AI tools and how to judge what they produce, but about a quarter of students had never heard the term. More than half the faculty strongly opposed AI, yet only a quarter banned it in their courses.",
-        "why": "If you are writing an AI literacy outcome for a syllabus or a client, this report is a ready set of definitions to test yours against.",
-        "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean"
+        "source": "Online Learning Consortium",
+        "title": "TRACE: a five-step evidence check for anything a chatbot tells a student",
+        "explainer": "Tag each checkable claim, Retrieve the original source, Assess whether that source fits the claim, Corroborate with an independent source, and Explain the verdict in a short evidence log (supported, partly supported, unsupported, outdated or unverifiable). The worked example takes a confident chatbot statistic about invented citations, finds no study behind it, and rewrites the sentence without the number.",
+        "why": "The evidence log is a ready-made assignment format that makes a student's checking visible, which is the part a teacher can actually grade.",
+        "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/trace-framework/"
       }
     ],
     "tryThisWeek": {
-      "title": "Write the checks before you ask",
-      "steps": "Pick one prompt you reuse for class materials and list every requirement in it that a person could count or verify, such as length, number of items, or words that must appear. Ask your chatbot to write a short Python script that checks a draft against that list, then run your next three drafts through it and note which rule breaks most often. Put that rule first in the prompt, or fix it by hand every time.",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+      "title": "Hand Lyria 4 one of your own loops",
+      "steps": "Export an 8 bar instrumental loop (no vocals; the API takes instrumental uploads only) and upload it in the Music Playground in Google AI Studio, if your account has access. Ask for the song plan first and read the outline it proposes, then change one section and regenerate only that window. Write down one thing it heard correctly in your groove and one thing a bandmate would have done differently.",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
     },
     "policy": {
-      "title": "Education Department turns to AI to screen civil rights complaints",
-      "blurb": "With its Office for Civil Rights down to 291 employees, less than half its December 2024 size, the department has contracts with Kaiva Tech, worth up to $102.5 million over five years, to help review incoming complaints, and with Kaizen Laboratories, $5 million, to use AI to recommend which ones merit investigation. Advocates worry the systems will miss complaints from families who do not use legal terms.",
-      "link": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/"
+      "title": "University of Kentucky reviews AI rules as AI cases rise",
+      "blurb": "AI-related academic offenses rose from 19 in 2024 to 24 in 2025 and 36 in 2026, now 21 percent of all offenses, yet the university has no campus-wide student AI policy; the ombud says one rule would be hard because detectors are unreliable and courses differ, and the provost's office is drafting expectations that may vary by assignment.",
+      "link": "https://www.govtech.com/education/higher-ed/academic-offenses-prompt-university-of-kentucky-to-review-ai-policy"
     }
   },
-  "hook": "On the desktop tasks an AI agent now finishes in about two minutes, how long does the typical person take?",
+  "hook": "When language learners talk about their own lives instead of a textbook topic, how much more do they actually say?",
   "lead": {
     "kicker": "The story",
-    "title": "The fastest way to hand off your computer, and a warning about handing off",
-    "dek": "OpenAI released Skydive, which lets ChatGPT operate a Mac in real time, on the same day it published a post arguing that delegation to AI can become dependence, and the two read best together.",
+    "title": "Google's new music model writes the chart before it plays",
+    "dek": "Lyria 4 plans a song as a timestamped outline, builds around a musician's own recording and lets you redo one section at a time, which moves AI music from a slot machine toward a session player.",
     "paragraphs": [
-      "Skydive is a new mode in the ChatGPT desktop app for macOS that sees the screen and clicks, types and navigates while you talk to it. Earlier computer use worked by screenshot: capture, send, act, capture again. Skydive instead streams a live video of the desktop to the model and feeds your voice in directly as audio tokens, so it can start on the first step while you are still describing the rest. It can also draw on an overlay, for example circling where to click when you ask it to teach you a feature.",
-      "The numbers come from OpenAI's own tests. Response time is 17 times faster on the default tier and 26 times faster on the fastest tier than earlier computer use with the same model, and on the OSWorld 2.1 desktop benchmark a task took about 2 minutes instead of 11, with accuracy OpenAI calls similar. The reported median human time for those tasks is 1.6 hours.",
-      "The same day, OpenAI's head of alignment published a post that reads like a note to every teacher. It argues that delegation can become dependence, eroding the independent judgment people need to stay in control, and asks how new researchers will gain experience when delegating the work would be faster or cheaper. It also admits the company is already struggling internally with models producing verbose writing that makes the underlying work harder to evaluate."
+      "Earlier music models worked like a slot machine: type a prompt, get a clip, and start over if anything was off. Lyria 4 starts by listening. It splits audio into timestamped sections and tags the instruments, transitions, tempo, style and lyrics in each one, and before it generates a note it drafts a structured outline of the song, from intro and build-up through verse, chorus, bridge and outro, with BPM and instrumentation for each part.",
+      "That plan is what makes editing possible. Google says you can rewrite one window of a track while the rest stays fixed, isolate or swap a single instrument stem, flip a whole song into another genre while keeping the melody, and translate lyrics into Spanish, French, Italian, Portuguese or Japanese while keeping the singer's timbre and cadence. Tracks run from 45 seconds to five minutes at 48kHz, and you can anchor a song with your own drum loop or a 5 to 20 second clip. It is live in Google Flow Music, AI Studio and the Gemini API (instrumental uploads only), and every output carries a SynthID watermark.",
+      "What changes is the unit of work. The musician's choices, which section and which stem, become the interface, and the outline is a readable document a student could critique before hearing a note. Google also lists what still fails: small local tweaks inside a dense mix, fine mixing, complex time-signature changes and lyric pronunciation in some languages."
     ],
-    "against": "Speed is not what most people lack: the accuracy is only described as similar to the slower version, the benchmark and the human comparison are OpenAI's own framing, and a fast agent that is sometimes wrong still needs someone who could have done the task to check it. The understanding post is a statement of intent from the company selling the tool, with no measure yet of whether it changes what ships.",
-    "watch": "Whether Skydive reaches Windows and education plans, whether teachers start seeing work completed by an agent driving a student's own apps, and whether OpenAI publishes the measures of human understanding it says it is developing.",
-    "ask": "If an agent can drive the software you teach while a student watches, which skills in your courses must students still perform with their own hands, and how will you tell?",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/meet-skydive"
+    "against": "Every capability claim and demo comes from Google's own post, with no independent listening tests, and the training data is described only as material Google and YouTube have a right to use under their terms, which is exactly the question many working musicians care about. A tool that edits a song section by section also makes competent background music cheaper, and that is the work many session players and library composers are paid for now.",
+    "watch": "Whether vocal uploads reach the API, whether the SynthID check survives re-recording and compression, and whether labels and publishers sign on as Lyria 4 rolls into YouTube's Dream Track.",
+    "ask": "If a student hands in a track whose song plan they wrote and revised section by section with Lyria 4, which part of that work would you grade?",
+    "source": "Google DeepMind",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Two minutes for the agent. And for a person?",
-    "tease": "OpenAI timed its new Skydive agent on OSWorld 2.1, a benchmark of tasks in desktop software, and reported the median human time for the same tasks.",
-    "question": "Skydive takes about 2 minutes per task. What is the reported median time for a person?",
+    "title": "Your own life, or the textbook topic?",
+    "tease": "A teacher of Dutch to adults counted two months of their own one-to-one lessons and timed how much each student said.",
+    "question": "In speaking tasks about their own lives, how many words a minute did students say, against 31 in other speaking tasks?",
     "choices": [
       {
-        "label": "About 5 minutes"
+        "label": "About 32, barely more"
       },
       {
-        "label": "About 30 minutes"
-      },
-      {
-        "label": "About 1.6 hours",
+        "label": "About 36",
         "correct": true
+      },
+      {
+        "label": "About 60, nearly double"
       }
     ],
     "panels": [
       {
-        "label": "Minutes per OSWorld task, AI agents",
-        "unit": "minutes",
-        "max": 11,
+        "label": "Writing tasks one student got over two months",
+        "unit": "tasks",
+        "max": 8,
         "hidden": false,
         "bars": [
           {
-            "name": "Earlier ChatGPT computer use",
-            "value": 11,
-            "display": "11 min",
+            "name": "Write an email",
+            "value": 8,
+            "display": "8 of 9",
             "voice": "a"
           },
           {
-            "name": "Skydive",
-            "value": 2,
-            "display": "about 2 min",
-            "voice": "a"
+            "name": "Anything else",
+            "value": 1,
+            "display": "1 of 9",
+            "voice": "b"
           }
         ]
       },
       {
-        "label": "Minutes per OSWorld task, agent and person",
-        "unit": "minutes",
-        "max": 96,
+        "label": "Words a minute in speaking tasks",
+        "unit": "words per minute",
+        "max": 36,
         "hidden": true,
         "bars": [
           {
-            "name": "Skydive",
-            "value": 2,
-            "display": "about 2 min",
+            "name": "Other topics",
+            "value": 31,
+            "display": "about 31",
             "voice": "a"
           },
           {
-            "name": "Median human",
-            "value": 96,
-            "display": "1.6 hours",
+            "name": "Their own life",
+            "value": 36,
+            "display": "about 36",
+            "voice": "b"
+          }
+        ]
+      },
+      {
+        "label": "Students who said more about their own life",
+        "unit": "students",
+        "max": 8,
+        "hidden": true,
+        "bars": [
+          {
+            "name": "The other students",
+            "value": 4,
+            "display": "4 of 12",
+            "voice": "a"
+          },
+          {
+            "name": "Said more",
+            "value": 8,
+            "display": "8 of 12",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "The reported median human time is 1.6 hours, about 48 times Skydive's 2 minutes. But accuracy was only about the same as the slower agent, so the time saved still has to be checked by someone who knows the task.",
-    "caveat": "All three figures come from OpenAI's own announcement: the agent time is given as around 2 minutes, the human time is the benchmark's reported median, and the post gives no success rates, only that accuracy was similar.",
+    "reveal": "About 36 words a minute against 31, roughly a sixth more, and it held for 8 of the 12 students. The gain is modest, but the teacher only spotted the rut, eight emails in nine writing tasks, by going back and counting.",
+    "caveat": "One teacher's own count from two months of one-to-one online Dutch lessons with 12 adults; not a controlled study, and the post does not say how words were counted or how tasks were matched.",
     "sources": [
       {
-        "label": "OpenAI, Meet Skydive (Dec 14, 2026)",
-        "link": "https://openai.com/index/meet-skydive"
+        "label": "Sandy Millin blog, guest post: The Life Bank (Dec 15, 2026)",
+        "link": "https://sandymillin.wordpress.com/2026/12/15/the-life-bank-personalising-one-to-one-lessons-without-extra-prep-guest-post/"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "A course that bans AI can still teach AI literacy, because knowing when not to use a tool is part of knowing the tool.",
-    "context": "Ithaka S+R's new report on the Cal State system found more than half of the faculty interviewed strongly opposed AI but only a quarter banned it, and one professor asked, \"If we don't want them to use AI, is that literacy?\"",
-    "source": "Inside Higher Ed",
-    "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean"
+    "claim": "The part of teaching AI cannot take over is the live part, so courses should move more of the grade into the room.",
+    "context": "Two OpenAI researchers argue that even perfect advice has a communication cost, so live, high-tempo work such as holding the attention of thirty adolescents stays inside a protected 'judgement bubble', while memos and other work that can be handed over finished may not.",
+    "source": "OpenAI, The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble"
   }
 }
