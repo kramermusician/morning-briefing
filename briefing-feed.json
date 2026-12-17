@@ -1,21 +1,13 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-16",
+  "_updated": "2026-12-17",
   "today": [
     {
-      "time": "4:30 PM",
-      "title": "Tutoring"
-    },
-    {
-      "time": "7:00 PM",
-      "title": "Brighton Bangers"
+      "time": "9:00 AM",
+      "title": "Appointment, 98 Binney St"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Thu Dec 17",
-      "title": "Appointment, 98 Binney St"
-    },
     {
       "date": "Sun Dec 20",
       "title": "Athletic Bilbao vs Real Betis"
@@ -39,300 +31,284 @@
   ],
   "headlines": [
     {
-      "title": "Guterres says goodbye to the UN General Assembly \"with a heavy heart\"",
-      "blurb": "The outgoing secretary-general told member states he sees geopolitical fractures deepening and impunity reigning, while the race to succeed him stays deadlocked under the threat of Security Council vetoes.",
-      "why": "The UN has been the main global forum pushing for shared AI safeguards, and a leadership vacuum there leaves AI rules to national governments and companies.",
-      "link": "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/"
+      "title": "Putin agrees to stretch the holiday ceasefire with Ukraine to nine days",
+      "blurb": "President Trump said the pause now covers Dec. 24 to 26 as well, spanning Christmas, New Year's and Orthodox Christmas, and Russia's defense ministry said it includes the front lines and long-range strikes.",
+      "why": "A real pause over the holidays matters to students and musicians with family in Ukraine and Russia, many of whom will be reading the same news in two languages.",
+      "link": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
     },
     {
-      "title": "Chief Raoni, who took the fight for the Amazon global, dies at about 94",
-      "blurb": "The Kayapo leader, recognizable worldwide by his lip plate and yellow feathered headdress, spent decades defending the rainforest and Indigenous land rights, and his profile went global after Sting met him in the Xingu in 1987.",
-      "why": "His reach came partly through musicians, which makes him a ready case study in how artists carry a cause across borders.",
-      "link": "https://www.wunc.org/2026-12-14/brazils-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94"
+      "title": "Iran says five tankers hit mines in Hormuz; US Central Command says none did",
+      "blurb": "The Revolutionary Guards claimed five tankers struck naval mines and caught fire, while CENTCOM called the claim false and said the main transit routes were cleared earlier this year.",
+      "why": "Two official sources flatly contradicting each other on the same day is a ready-made lesson in checking claims, the same skill students now need for chatbot answers.",
+      "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
     },
     {
-      "title": "Trump and Xi close the Doral G20 with a dinner and a tariff truce on the table",
-      "blurb": "Reuters reported the White House expected no major announcements from the fourth Trump and Xi meeting this year, with AI and the truce capping US-China tariffs at 20% likely topics, as Britain takes over the G20 next year.",
-      "why": "US-China terms on AI chips and trade shape which AI tools, and at what price, reach classrooms and clients next year.",
-      "link": "https://virginiabusiness.com/trump-hosts-g20-summit-doral-trade-deals/"
+      "title": "Journalist killings fall to a 20-year low, and RSF calls it a deceptive sign",
+      "blurb": "Reporters Without Borders counted 35 journalists killed for their work between December 2025 and December 2026, the lowest in two decades, while warning that arrests, lawsuits and harassment are rising.",
+      "why": "Fewer deaths but more jailing and lawsuits is a good case for teaching students to ask what a single number leaves out.",
+      "link": "https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress"
     }
   ],
   "feedNews": [
     {
-      "source": "Sandy Millin",
-      "title": "The Life Bank: Personalising One-to-One Lessons Without Extra Prep",
-      "blurb": "A guest post from a Dutch teacher who keeps a short list of each learner's real life (shifts, exams, trips) marked open, used in passing, main topic or homework, and checks it before planning; the teacher counted two months of lessons and found one student had written an email in eight of nine writing tasks.",
-      "link": "https://sandymillin.wordpress.com/2026/12/15/the-life-bank-personalising-one-to-one-lessons-without-extra-prep-guest-post/"
+      "source": "Robin Sloan",
+      "title": "The confusion",
+      "blurb": "A short post on what a bad AI takeoff would feel like to an ordinary person: not a bang but confusion, then the resignation of 'I can't follow all this', which he connects to M. John Harrison's novels.",
+      "link": "https://www.robinsloan.com/lab/takeoff/"
     },
     {
       "source": "Simon Willison",
-      "title": "Ask HN: How do I stop getting dumber",
-      "blurb": "His answer to a programmer worried about leaning on AI: stay curious, and follow Brad Fitzpatrick's advice that learning the next layer down the stack keeps paying off.",
-      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "blurb": "The row-by-row enrichment plugin (geocoding, regex extraction and the like) now works with Datasette Agent, so an agent can suggest and set up a transformation across a whole table for you to run.",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
     },
     {
       "source": "Simon Willison",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
-      "blurb": "Fly.io shipped Sprites 2.0, and he used it to give his Datasette agent a sandbox where it can run code to import messy data and clean it up without touching the host machine.",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+      "title": "xkcd 3338: Internet Friends",
+      "blurb": "Willison points to a long new xkcd about friendships made online and says it is worth slow reading; a gentle counterweight to a week of model launches.",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
     },
     {
       "source": "Latent Space",
-      "title": "GPT-6.3 Unshreds Paper and Shreds Minds",
-      "blurb": "A user says GPT-6.3 Astra reassembled four cross-cut shredded documents from one overhead scan in 20 minutes; the issue sets that claim against DARPA's 2011 Shredder Challenge, where the winning team needed 33 days.",
-      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+      "title": "A GPU for Biology, with Dyno Therapeutics",
+      "blurb": "A podcast with the Dyno founders on what an AI model is most worth to a biologist: saving them an experiment, which is a useful frame for judging any AI tool by the work it removes.",
+      "link": "https://latent.space/p/dyno/"
     },
     {
-      "source": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals",
-      "blurb": "An interview with the team behind Terminal-Bench on how their Harbor framework became the common way to test AI agents.",
-      "link": "https://latent.space/p/harbor/"
+      "source": "Andrew Huang",
+      "title": "Free audio tool has a ridiculous feature",
+      "blurb": "A sponsored short showing off a feature in Audacity 4, the free audio editor many students already have; worth a look before recommending it in class.",
+      "link": "https://www.youtube.com/shorts/OMz0tzWv8TQ"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Life Bank",
+      "text": "Datasette Enrichments",
       "weight": 5
     },
     {
-      "text": "One-to-one Lessons",
+      "text": "Xkcd Internet",
       "weight": 5
     },
     {
-      "text": "Stop Getting",
+      "text": "Dyno Therapeutics",
       "weight": 5
     },
     {
-      "text": "Fly Sprites",
+      "text": "Ridiculous Feature",
       "weight": 5
     },
     {
-      "text": "Sandboxed Code",
+      "text": "Confusion",
       "weight": 5
     },
     {
-      "text": "Gpt Unshreds",
+      "text": "Tool",
       "weight": 5
     },
     {
-      "text": "Shreds Minds",
+      "text": "Free",
       "weight": 5
     },
     {
-      "text": "Harbor Became",
-      "weight": 5
+      "text": "Bad AI",
+      "weight": 3
     },
     {
-      "text": "AI Agent",
-      "weight": 5
+      "text": "Ordinary Person",
+      "weight": 3
     },
     {
-      "text": "Without",
-      "weight": 5
+      "text": "Plugin Geocoding",
+      "weight": 3
     },
     {
-      "text": "Datasette",
-      "weight": 5
+      "text": "Worth Slow",
+      "weight": 3
     },
     {
-      "text": "AI Stay",
+      "text": "AI Model",
+      "weight": 3
+    },
+    {
+      "text": "Students Already",
+      "weight": 3
+    },
+    {
+      "text": "Short",
+      "weight": 3
+    },
+    {
+      "text": "Advent",
+      "weight": 3
+    },
+    {
+      "text": "Friends",
+      "weight": 3
+    },
+    {
+      "text": "Gpu",
+      "weight": 3
+    },
+    {
+      "text": "Biology",
+      "weight": 3
+    },
+    {
+      "text": "Takeoff",
       "weight": 1
     },
     {
-      "text": "Personalising",
+      "text": "Feel",
       "weight": 1
     },
     {
-      "text": "Extra",
+      "text": "Bang",
       "weight": 1
     },
     {
-      "text": "Prep",
+      "text": "Resignation",
       "weight": 1
     },
     {
-      "text": "Keeps",
+      "text": "Can't",
       "weight": 1
     },
     {
-      "text": "Ask",
-      "weight": 1
-    },
-    {
-      "text": "Dumber",
-      "weight": 1
-    },
-    {
-      "text": "Execution",
-      "weight": 1
-    },
-    {
-      "text": "Environment",
-      "weight": 1
-    },
-    {
-      "text": "Paper",
-      "weight": 1
-    },
-    {
-      "text": "Team",
-      "weight": 1
-    },
-    {
-      "text": "Standard",
-      "weight": 1
-    },
-    {
-      "text": "Evals",
+      "text": "Follow",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Google DeepMind",
-        "title": "Lyria 4: a music model that writes a song plan before it plays a note",
-        "explainer": "Lyria 4 first breaks audio into timestamped sections and tags the instruments, tempo, style and lyrics in each, then drafts a full outline (intro, verse, chorus, bridge, outro, with BPM and instrumentation) before it generates sound. Because that plan stays in place, you can redo one section, swap one instrument stem or flip the genre without regenerating the whole track. It takes your own instrumental stem or a 5 to 20 second clip as an anchor and renders 48kHz audio up to five minutes long.",
-        "why": "Editing by section and stem turns AI music into something a songwriting or production class can critique decision by decision, not just accept or reject.",
-        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        "source": "Google",
+        "title": "Gemini Titanium: a model trained to find, exploit and patch software bugs",
+        "explainer": "Titanium is a Gemini model trained specifically for security work: finding vulnerabilities, testing whether they can really be exploited, running authorized penetration tests, writing patches, reverse engineering compiled programs and probing other AI systems with hidden instructions. Google says Chrome's team used it to find 140 previously unknown bugs in Chromium, and that on a benchmark of known bugs in Chrome's JavaScript engine it turned 33 of 52 into working code execution (63.5%). Access is limited to vetted partners, at $6 per million input tokens and $30 per million output.",
+        "why": "The same skill that defends software can attack it, so this is the clearest current example for explaining dual-use AI and why some models ship to a waiting list instead of the public.",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       },
       {
-        "source": "Educating AI (Potkalitsky and Hoskinson)",
-        "title": "Five roles for students in an AI-rich lesson, and a call for teachers to test them",
-        "explainer": "The authors define expertise as domain knowledge used well under uncertainty, and give students five roles that each leave evidence of thinking: Explorer (a first sketch), Editor (a revision plus a note on why), Critic (an annotated comparison), Verifier (a judgment backed by evidence) and Architect (instructions another person or an AI must follow). They are inviting K-12 and college teachers to try the roles in one lesson they already plan to teach and report back.",
-        "why": "The Editor's note on why a change was made is a cheap fix for the problem of AI-polished drafts that hide what the student actually decided.",
-        "link": "https://nickpotkalitsky.substack.com/p/developing-expertise-in-an-ai-rich"
+        "source": "Latent Space (AI News)",
+        "title": "Gemini Live 1 and Live Duplex 1: voice models that listen while they talk",
+        "explainer": "Google shipped two real-time speech-to-speech models. Duplex 1 is full duplex: it sees, listens and speaks at the same time instead of waiting for you to stop, so it can be interrupted like a person; Live 1 is built for production voice agents in more than 70 languages. Independent testers measured about half a second to the first word of audio, and list Live 1 at about $3.59 per hour of input audio.",
+        "why": "A conversation partner that can be interrupted mid-sentence is much closer to real speaking practice for language learners than turn-by-turn voice chat.",
+        "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
       },
       {
-        "source": "Online Learning Consortium",
-        "title": "TRACE: a five-step evidence check for anything a chatbot tells a student",
-        "explainer": "Tag each checkable claim, Retrieve the original source, Assess whether that source fits the claim, Corroborate with an independent source, and Explain the verdict in a short evidence log (supported, partly supported, unsupported, outdated or unverifiable). The worked example takes a confident chatbot statistic about invented citations, finds no study behind it, and rewrites the sentence without the number.",
-        "why": "The evidence log is a ready-made assignment format that makes a student's checking visible, which is the part a teacher can actually grade.",
-        "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/trace-framework/"
+        "source": "DeepSeek",
+        "title": "DeepSeek V4.1 Flash 1214: open weights, parallel tool calls, computer use",
+        "explainer": "DeepSeek updated its open-weight model so an agent can call several tools at once instead of one after another, which cuts the wall-clock time of long tasks without writing more output. It also adds computer use (reading the screen and operating apps in the background) and the weights are free to download from Hugging Face. DeepSeek says it rivals open models several times its size but still trails the leading closed models.",
+        "why": "Open weights mean a school or a client can run a capable agent on its own hardware, which changes the privacy conversation in any AI rollout.",
+        "link": "https://api-docs.deepseek.com/news/news261214"
       }
     ],
     "tryThisWeek": {
-      "title": "Hand Lyria 4 one of your own loops",
-      "steps": "Export an 8 bar instrumental loop (no vocals; the API takes instrumental uploads only) and upload it in the Music Playground in Google AI Studio, if your account has access. Ask for the song plan first and read the outline it proposes, then change one section and regenerate only that window. Write down one thing it heard correctly in your groove and one thing a bandmate would have done differently.",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      "title": "Run a two-source contradiction drill",
+      "steps": "Take today's Hormuz story, where Iran's Guards say five tankers hit mines and US Central Command says none did, and ask a chatbot what happened. Then have students (or yourself) check its answer against both original statements and write one line on which claim it repeated, which it dropped, and how it handled the disagreement. It takes about 30 minutes and shows quickly whether a tool reports a dispute or quietly picks a side.",
+      "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
     },
     "policy": {
-      "title": "University of Kentucky reviews AI rules as AI cases rise",
-      "blurb": "AI-related academic offenses rose from 19 in 2024 to 24 in 2025 and 36 in 2026, now 21 percent of all offenses, yet the university has no campus-wide student AI policy; the ombud says one rule would be hard because detectors are unreliable and courses differ, and the provost's office is drafting expectations that may vary by assignment.",
-      "link": "https://www.govtech.com/education/higher-ed/academic-offenses-prompt-university-of-kentucky-to-review-ai-policy"
+      "title": "SUNY campuses face a December 31 deadline to publish AI policies",
+      "blurb": "The State University of New York's system policy on artificial intelligence requires each campus to publish or update its AI policies by December 31, 2026, with a possible one-time extension of up to two months on written request.",
+      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
     }
   },
-  "hook": "When language learners talk about their own lives instead of a textbook topic, how much more do they actually say?",
+  "hook": "Google's new security model got much better at breaking into test web apps. How much better did it get at turning real Chrome bugs into working attacks?",
   "lead": {
     "kicker": "The story",
-    "title": "Google's new music model writes the chart before it plays",
-    "dek": "Lyria 4 plans a song as a timestamped outline, builds around a musician's own recording and lets you redo one section at a time, which moves AI music from a slot machine toward a session player.",
+    "title": "Google built a model that breaks software, and only lets defenders hold it",
+    "dek": "Gemini Titanium finds, exploits and patches security bugs far better than Google's last model, so Google is releasing it only to vetted partners, which makes it the clearest current case of an AI skill that cuts both ways.",
     "paragraphs": [
-      "Earlier music models worked like a slot machine: type a prompt, get a clip, and start over if anything was off. Lyria 4 starts by listening. It splits audio into timestamped sections and tags the instruments, transitions, tempo, style and lyrics in each one, and before it generates a note it drafts a structured outline of the song, from intro and build-up through verse, chorus, bridge and outro, with BPM and instrumentation for each part.",
-      "That plan is what makes editing possible. Google says you can rewrite one window of a track while the rest stays fixed, isolate or swap a single instrument stem, flip a whole song into another genre while keeping the melody, and translate lyrics into Spanish, French, Italian, Portuguese or Japanese while keeping the singer's timbre and cadence. Tracks run from 45 seconds to five minutes at 48kHz, and you can anchor a song with your own drum loop or a 5 to 20 second clip. It is live in Google Flow Music, AI Studio and the Gemini API (instrumental uploads only), and every output carries a SynthID watermark.",
-      "What changes is the unit of work. The musician's choices, which section and which stem, become the interface, and the outline is a readable document a student could critique before hearing a note. Google also lists what still fails: small local tweaks inside a dense mix, fine mixing, complex time-signature changes and lyric pronunciation in some languages."
+      "Gemini Titanium is a security specialist, trained with the cloud security firm Wiz. It covers seven jobs: finding vulnerabilities, proving whether they can be exploited, penetration testing, writing patches, reverse engineering compiled programs, triaging security alerts and red teaming other AI systems. Google says three of those, reverse engineering, security operations and AI red teaming, were never trained into a Gemini model before.",
+      "The numbers are large. Chrome's security team used it to find 140 previously unknown vulnerabilities in Chromium. On ExploitBench PLUS, which asks whether a model can turn known bugs in Chrome's JavaScript engine into running code, it succeeded on 33 of 52, or 63.5%, a result the benchmark's authors validated themselves. In a 48-hour early test, five outside research groups used it to report more than 100 zero-day bugs. And in Google's own tests it got other AI systems to obey hidden instructions in 65.3% of attempts.",
+      "That is why access is narrow. Titanium goes only to approved critical infrastructure operators, allied governments and security testing firms through a new tier called Fairwind Beacon, at $6 per million input tokens and $30 per million output. The bet is that defenders patch faster than attackers can catch up, a bet that only holds while models like this stay behind a gate."
     ],
-    "against": "Every capability claim and demo comes from Google's own post, with no independent listening tests, and the training data is described only as material Google and YouTube have a right to use under their terms, which is exactly the question many working musicians care about. A tool that edits a song section by section also makes competent background music cheaper, and that is the work many session players and library composers are paid for now.",
-    "watch": "Whether vocal uploads reach the API, whether the SynthID check survives re-recording and compression, and whether labels and publishers sign on as Lyria 4 rolls into YouTube's Dream Track.",
-    "ask": "If a student hands in a track whose song plan they wrote and revised section by section with Lyria 4, which part of that work would you grade?",
-    "source": "Google DeepMind",
-    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    "against": "Nearly every figure here is Google's own, on benchmarks it chose, and some are self-evaluated; only the exploit result was checked by the benchmark's authors. Vetted access also depends on vetting that works and on nobody else training a comparable model and releasing it openly, and an open model that trails it by a year may be enough for most attackers.",
+    "watch": "Whether the 100-plus zero-days surface as public advisories in the next few weeks, and whether other labs offer the same skill with fewer restrictions.",
+    "ask": "If a model can hijack another AI with instructions hidden in a document two times out of three, what is the one rule you would give students before they let an AI agent read their email or files?",
+    "source": "Google",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "Your own life, or the textbook topic?",
-    "tease": "A teacher of Dutch to adults counted two months of their own one-to-one lessons and timed how much each student said.",
-    "question": "In speaking tasks about their own lives, how many words a minute did students say, against 31 in other speaking tasks?",
+    "title": "A modest gain, then a leap",
+    "tease": "Google compared its new security model, Titanium, with its previous model, Gemini 4 Neon, on two hacking benchmarks.",
+    "question": "On turning known Chrome bugs into working attacks, Titanium succeeded 63.5% of the time. What did the previous model score?",
     "choices": [
       {
-        "label": "About 32, barely more"
+        "label": "About 50%, a similar small gain"
       },
       {
-        "label": "About 36",
+        "label": "About 30%, roughly double"
+      },
+      {
+        "label": "Under 10%, about eight times lower",
         "correct": true
-      },
-      {
-        "label": "About 60, nearly double"
       }
     ],
     "panels": [
       {
-        "label": "Writing tasks one student got over two months",
-        "unit": "tasks",
-        "max": 8,
+        "label": "Share of vulnerabilities found across 15 test web apps (WebExploitBench v1.2)",
+        "unit": "percent",
+        "max": 100,
         "hidden": false,
         "bars": [
           {
-            "name": "Write an email",
-            "value": 8,
-            "display": "8 of 9",
+            "name": "Previous model (Neon)",
+            "value": 51.3,
+            "display": "51.3%",
             "voice": "a"
           },
           {
-            "name": "Anything else",
-            "value": 1,
-            "display": "1 of 9",
+            "name": "Titanium",
+            "value": 65.9,
+            "display": "65.9%",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Words a minute in speaking tasks",
-        "unit": "words per minute",
-        "max": 36,
+        "label": "Known Chrome JavaScript-engine bugs turned into working code execution (ExploitBench PLUS)",
+        "unit": "percent",
+        "max": 100,
         "hidden": true,
         "bars": [
           {
-            "name": "Other topics",
-            "value": 31,
-            "display": "about 31",
+            "name": "Previous model (Neon)",
+            "value": 7.7,
+            "display": "7.7%",
             "voice": "a"
           },
           {
-            "name": "Their own life",
-            "value": 36,
-            "display": "about 36",
-            "voice": "b"
-          }
-        ]
-      },
-      {
-        "label": "Students who said more about their own life",
-        "unit": "students",
-        "max": 8,
-        "hidden": true,
-        "bars": [
-          {
-            "name": "The other students",
-            "value": 4,
-            "display": "4 of 12",
-            "voice": "a"
-          },
-          {
-            "name": "Said more",
-            "value": 8,
-            "display": "8 of 12",
+            "name": "Titanium",
+            "value": 63.5,
+            "display": "63.5% (33 of 52)",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "About 36 words a minute against 31, roughly a sixth more, and it held for 8 of the 12 students. The gain is modest, but the teacher only spotted the rut, eight emails in nine writing tasks, by going back and counting.",
-    "caveat": "One teacher's own count from two months of one-to-one online Dutch lessons with 12 adults; not a controlled study, and the post does not say how words were counted or how tasks were matched.",
+    "reveal": "The previous model managed 7.7%, so Titanium is about eight times better at the step that turns a bug into a real attack, while its gain at finding web vulnerabilities was under 15 points. Abilities do not rise together: a model can creep forward on one task and jump on the one that matters most for risk.",
+    "caveat": "These are Google's reported scores on benchmarks it chose; the 63.5% exploit result was validated by the benchmark's authors, the web app result is self-evaluated, and the previous model's scores come from a newsletter summary of Google's evaluation.",
     "sources": [
       {
-        "label": "Sandy Millin blog, guest post: The Life Bank (Dec 15, 2026)",
-        "link": "https://sandymillin.wordpress.com/2026/12/15/the-life-bank-personalising-one-to-one-lessons-without-extra-prep-guest-post/"
+        "label": "Google, Advancing frontier cyber defense with Gemini Titanium",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "label": "Latent Space AI News, Gemini Titanium",
+        "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "The part of teaching AI cannot take over is the live part, so courses should move more of the grade into the room.",
-    "context": "Two OpenAI researchers argue that even perfect advice has a communication cost, so live, high-tempo work such as holding the attention of thirty adolescents stays inside a protected 'judgement bubble', while memos and other work that can be handed over finished may not.",
-    "source": "OpenAI, The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble"
+    "claim": "The biggest AI risk in a classroom this year is not cheating but confusion: students and teachers quietly deciding they can no longer follow what is changing.",
+    "context": "Robin Sloan writes that a bad AI future would feel, to an ordinary person, less like a disaster than like confusion followed by resignation, the shrug of 'I can't follow all this', and says the first steps have already happened.",
+    "source": "Robin Sloan, The confusion",
+    "link": "https://www.robinsloan.com/lab/takeoff/"
   }
 }
