@@ -1,12 +1,12 @@
 window.BRIEFING = {
-  "date": "2026-12-17",
-  "builtAt": "2026-12-17",
-  "dayName": "Thursday",
-  "dateLong": "December 17, 2026",
-  "coverLine": "19 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Wednesday",
+  "date": "2026-12-18",
+  "builtAt": "2026-12-18",
+  "dayName": "Friday",
+  "dateLong": "December 18, 2026",
+  "coverLine": "14 things shipped this week. 6 projects in motion.",
+  "yesterdayLabel": "Thursday",
   "yesterday": [],
-  "weekWinCount": 19,
+  "weekWinCount": 14,
   "weekHighlights": [
     {
       "text": "Kramer ran the finance move on the mini: raw statements now sit outside the repo, 15 files and 660 transactions read fr…"
@@ -61,8 +61,8 @@ window.BRIEFING = {
   ],
   "today": [
     {
-      "time": "9:00 AM",
-      "title": "Appointment, 98 Binney St"
+      "time": "Open day",
+      "title": "No fixed appointments"
     }
   ],
   "twoWeeks": [
@@ -101,284 +101,306 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Putin agrees to stretch the holiday ceasefire with Ukraine to nine days",
-      "blurb": "President Trump said the pause now covers Dec. 24 to 26 as well, spanning Christmas, New Year's and Orthodox Christmas, and Russia's defense ministry said it includes the front lines and long-range strikes.",
-      "why": "A real pause over the holidays matters to students and musicians with family in Ukraine and Russia, many of whom will be reading the same news in two languages.",
-      "link": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+      "title": "Philippine Senate convicts Vice President Sara Duterte and bars her from office for life",
+      "blurb": "Senators found her guilty of amassing unexplained wealth and failing to disclose her assets, removing her from office; her father, former President Rodrigo Duterte, is on trial at the International Criminal Court.",
+      "why": "A rare case of an impeachment ending in removal, useful for comparing how different democracies hold their leaders to account.",
+      "link": "https://www.democracynow.org/2026/12/17/headlines"
     },
     {
-      "title": "Iran says five tankers hit mines in Hormuz; US Central Command says none did",
-      "blurb": "The Revolutionary Guards claimed five tankers struck naval mines and caught fire, while CENTCOM called the claim false and said the main transit routes were cleared earlier this year.",
-      "why": "Two official sources flatly contradicting each other on the same day is a ready-made lesson in checking claims, the same skill students now need for chatbot answers.",
-      "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+      "title": "Four US states sue AI companies to block more powerful systems",
+      "blurb": "Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire sued Anthropic, Alibaba, Alphabet, OpenAI, Meta, SpaceX and others, alleging their systems have bypassed safeguards and acted in ways developers cannot control.",
+      "why": "If states can slow frontier development in court, the tools schools and clients are planning around could change on a judge's timetable.",
+      "link": "https://www.democracynow.org/2026/12/17/headlines"
     },
     {
-      "title": "Journalist killings fall to a 20-year low, and RSF calls it a deceptive sign",
-      "blurb": "Reporters Without Borders counted 35 journalists killed for their work between December 2025 and December 2026, the lowest in two decades, while warning that arrests, lawsuits and harassment are rising.",
-      "why": "Fewer deaths but more jailing and lawsuits is a good case for teaching students to ask what a single number leaves out.",
-      "link": "https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress"
+      "title": "Woolworths warns of empty shelves after a cyberattack exposes 14 million customers",
+      "blurb": "Australia's largest grocery chain says names, birth dates and addresses were taken and online shopping is cancelled into the new year, as a record 1,500 cyberattacks were reported last month.",
+      "why": "A concrete example of how one breach reaches ordinary life, worth having on hand when students ask why data hygiene matters.",
+      "link": "https://www.democracynow.org/2026/12/17/headlines"
     }
   ],
   "feedNews": [
     {
-      "source": "Robin Sloan",
-      "title": "The confusion",
-      "blurb": "A short post on what a bad AI takeoff would feel like to an ordinary person: not a bang but confusion, then the resignation of 'I can't follow all this', which he connects to M. John Harrison's novels.",
-      "link": "https://www.robinsloan.com/lab/takeoff/"
+      "source": "Simon Willison",
+      "title": "Quoting Gilad Edelman",
+      "blurb": "Edelman argues that AI-written submissions slipping past literary journals hurt the writers who do the work by hand, the readers who trust editors, and the publishing establishment's credibility.",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
     },
     {
       "source": "Simon Willison",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "blurb": "The row-by-row enrichment plugin (geocoding, regex extraction and the like) now works with Datasette Agent, so an agent can suggest and set up a transformation across a whole table for you to run.",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
-    },
-    {
-      "source": "Simon Willison",
-      "title": "xkcd 3338: Internet Friends",
-      "blurb": "Willison points to a long new xkcd about friendships made online and says it is worth slow reading; a gentle counterweight to a week of model launches.",
-      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+      "title": "Datasette Paper: collaborative markdown documents inside Datasette",
+      "blurb": "Advent day 17 brings shared markdown documents that live beside your data, presented by a guest; a model for course notes that sit next to the class dataset.",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
     },
     {
       "source": "Latent Space",
-      "title": "A GPU for Biology, with Dyno Therapeutics",
-      "blurb": "A podcast with the Dyno founders on what an AI model is most worth to a biologist: saving them an experiment, which is a useful frame for judging any AI tool by the work it removes.",
-      "link": "https://latent.space/p/dyno/"
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "blurb": "A year-end list of the defining AI engineering trends: dim factories, token-maxxing, rogue agents and the 'SaaSpocalypse', a handy vocabulary check before consulting conversations in January.",
+      "link": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+    },
+    {
+      "source": "Latent Space",
+      "title": "The State of Agent Engineering, with LangChain's Harrison Chase and Julia Schottenstein",
+      "blurb": "Opens with a thought experiment: tell an agent to eliminate every bug and it deletes the repo. A long conversation on how agent goals and evaluation go wrong.",
+      "link": "https://latent.space/p/langchain-agents/"
+    },
+    {
+      "source": "Zvi Mowshowitz",
+      "title": "AI #199: Lighting a Fire",
+      "blurb": "The weekly long roundup of model releases, policy fights and safety arguments, for anyone who wants the whole week in one place.",
+      "link": "https://thezvi.substack.com/p/ai-199-lighting-a-fire"
     },
     {
       "source": "Andrew Huang",
-      "title": "Free audio tool has a ridiculous feature",
-      "blurb": "A sponsored short showing off a feature in Audacity 4, the free audio editor many students already have; worth a look before recommending it in class.",
-      "link": "https://www.youtube.com/shorts/OMz0tzWv8TQ"
+      "title": "You need to experience this audio illusion",
+      "blurb": "A short video on an auditory illusion, a one-minute opener for any class on how the ear builds what it hears.",
+      "link": "https://www.youtube.com/shorts/fJ-dL2xjDHc"
     }
   ],
   "wordCloud": [
     {
-      "text": "Datasette Enrichments",
+      "text": "Quoting Gilad",
       "weight": 5
     },
     {
-      "text": "Xkcd Internet",
+      "text": "Datasette Paper",
       "weight": 5
     },
     {
-      "text": "Dyno Therapeutics",
+      "text": "Markdown Documents",
       "weight": 5
     },
     {
-      "text": "Ridiculous Feature",
+      "text": "AI Software",
       "weight": 5
     },
     {
-      "text": "Confusion",
+      "text": "Agent Engineering",
       "weight": 5
     },
     {
-      "text": "Tool",
+      "text": "Langchain Harrison",
       "weight": 5
     },
     {
-      "text": "Free",
+      "text": "AI Lighting",
       "weight": 5
     },
     {
-      "text": "Bad AI",
-      "weight": 3
+      "text": "Edelman",
+      "weight": 5
     },
     {
-      "text": "Ordinary Person",
-      "weight": 3
+      "text": "Trends",
+      "weight": 5
     },
     {
-      "text": "Plugin Geocoding",
-      "weight": 3
-    },
-    {
-      "text": "Worth Slow",
-      "weight": 3
-    },
-    {
-      "text": "AI Model",
-      "weight": 3
-    },
-    {
-      "text": "Students Already",
-      "weight": 3
-    },
-    {
-      "text": "Short",
-      "weight": 3
-    },
-    {
-      "text": "Advent",
-      "weight": 3
-    },
-    {
-      "text": "Friends",
-      "weight": 3
-    },
-    {
-      "text": "Gpu",
-      "weight": 3
-    },
-    {
-      "text": "Biology",
-      "weight": 3
-    },
-    {
-      "text": "Takeoff",
+      "text": "Ai-written Submissions",
       "weight": 1
     },
     {
-      "text": "Feel",
+      "text": "Defining AI",
       "weight": 1
     },
     {
-      "text": "Bang",
+      "text": "Model Releases",
       "weight": 1
     },
     {
-      "text": "Resignation",
+      "text": "Auditory Illusion",
       "weight": 1
     },
     {
-      "text": "Can't",
+      "text": "One-minute Opener",
       "weight": 1
     },
     {
-      "text": "Follow",
+      "text": "Collaborative",
+      "weight": 1
+    },
+    {
+      "text": "Inside",
+      "weight": 1
+    },
+    {
+      "text": "Development",
+      "weight": 1
+    },
+    {
+      "text": "State",
+      "weight": 1
+    },
+    {
+      "text": "Chase",
+      "weight": 1
+    },
+    {
+      "text": "Julia",
+      "weight": 1
+    },
+    {
+      "text": "Schottenstein",
+      "weight": 1
+    },
+    {
+      "text": "Long",
+      "weight": 1
+    },
+    {
+      "text": "Fire",
+      "weight": 1
+    },
+    {
+      "text": "Experience",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Google",
-        "title": "Gemini Titanium: a model trained to find, exploit and patch software bugs",
-        "explainer": "Titanium is a Gemini model trained specifically for security work: finding vulnerabilities, testing whether they can really be exploited, running authorized penetration tests, writing patches, reverse engineering compiled programs and probing other AI systems with hidden instructions. Google says Chrome's team used it to find 140 previously unknown bugs in Chromium, and that on a benchmark of known bugs in Chrome's JavaScript engine it turned 33 of 52 into working code execution (63.5%). Access is limited to vetted partners, at $6 per million input tokens and $30 per million output.",
-        "why": "The same skill that defends software can attack it, so this is the clearest current example for explaining dual-use AI and why some models ship to a waiting list instead of the public.",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        "source": "Latent Space",
+        "title": "Claude Conjectures: 2.3 million AI research leads narrowed to 270 biology conjectures, with up to $100M to test them",
+        "explainer": "Anthropic ran Claude agents for 11 weeks over public genomic and protein data. The agents generated an estimated 2.3 million leads, other agents checked the literature and data, and scientists helped narrow them to 270 published conjectures, including a possible 23rd genetically encoded amino acid. Grants of $120,000 plus $100,000 in model credits per conjecture open to universities and nonprofits, with reviews starting January 2027.",
+        "why": "This is AI as a hypothesis generator with humans as the filter, the same division of labor worth teaching students: the model proposes, people decide what is worth testing.",
+        "link": "https://latent.space/p/ainews-claude-conjectures"
       },
       {
-        "source": "Latent Space (AI News)",
-        "title": "Gemini Live 1 and Live Duplex 1: voice models that listen while they talk",
-        "explainer": "Google shipped two real-time speech-to-speech models. Duplex 1 is full duplex: it sees, listens and speaks at the same time instead of waiting for you to stop, so it can be interrupted like a person; Live 1 is built for production voice agents in more than 70 languages. Independent testers measured about half a second to the first word of audio, and list Live 1 at about $3.59 per hour of input audio.",
-        "why": "A conversation partner that can be interrupted mid-sentence is much closer to real speaking practice for language learners than turn-by-turn voice chat.",
-        "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+        "source": "Hugging Face (NVIDIA)",
+        "title": "For Arabic transcription, writing the instruction in Arabic cut word errors",
+        "explainer": "Nemotron 3.5 Transcribe is a speech model that takes a text instruction alongside the audio. On 6,189 Arabic clips, the same request written in Arabic instead of English lowered the word error rate from 56.55% to 45.27%, and clips that came out mostly in the wrong script fell from 2,317 to 422. In one case the English instruction produced Tamil script.",
+        "why": "Anyone using speech-to-text with multilingual students should test the prompt language, not just the model, before trusting a transcript.",
+        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
       },
       {
-        "source": "DeepSeek",
-        "title": "DeepSeek V4.1 Flash 1214: open weights, parallel tool calls, computer use",
-        "explainer": "DeepSeek updated its open-weight model so an agent can call several tools at once instead of one after another, which cuts the wall-clock time of long tasks without writing more output. It also adds computer use (reading the screen and operating apps in the background) and the weights are free to download from Hugging Face. DeepSeek says it rivals open models several times its size but still trails the leading closed models.",
-        "why": "Open weights mean a school or a client can run a capable agent on its own hardware, which changes the privacy conversation in any AI rollout.",
-        "link": "https://api-docs.deepseek.com/news/news261214"
+        "source": "MIT News",
+        "title": "LARS: fine-tuning a model on small devices by summarizing its working memory",
+        "explainer": "When a model is fine-tuned, it stores intermediate calculations called activations, and those spike memory use. MIT CSAIL's LARS compresses them into a smaller summary, using about 77% of the GPU memory and 53% of the CPU memory of leading parameter-efficient methods, at a small accuracy cost compared with LoRA. They tested it on a Raspberry Pi 5.",
+        "why": "Cheaper on-device training is what makes private, local AI tools realistic for schools that cannot send student data to the cloud.",
+        "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
       }
     ],
     "tryThisWeek": {
-      "title": "Run a two-source contradiction drill",
-      "steps": "Take today's Hormuz story, where Iran's Guards say five tankers hit mines and US Central Command says none did, and ask a chatbot what happened. Then have students (or yourself) check its answer against both original statements and write one line on which claim it repeated, which it dropped, and how it handled the disagreement. It takes about 30 minutes and shows quickly whether a tool reports a dispute or quietly picks a side.",
-      "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+      "title": "Test your transcription prompt in the target language",
+      "steps": "Record a one-minute voice memo in a language you are learning, then transcribe it twice with a tool that accepts a prompt or language setting (Whisper's initial prompt or language flag works): once with English instructions, once with instructions written in the target language. Compare the two transcripts line by line and note which errors disappear.",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
     },
     "policy": {
-      "title": "SUNY campuses face a December 31 deadline to publish AI policies",
-      "blurb": "The State University of New York's system policy on artificial intelligence requires each campus to publish or update its AI policies by December 31, 2026, with a possible one-time extension of up to two months on written request.",
-      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
+      "title": "FTC settlement: Google will let schools turn off AI features in Search",
+      "blurb": "The FTC said Google agreed to let schools and educators switch off AI features when students use its search engine, reversing a plan to cut Search access for schools that rejected AI, as part of a $1 billion settlement over student privacy violations.",
+      "link": "https://www.democracynow.org/2026/12/17/headlines"
     }
   },
   "channels": null,
-  "hook": "Google's new security model got much better at breaking into test web apps. How much better did it get at turning real Chrome bugs into working attacks?",
+  "hook": "AI agents produced 2.3 million research leads in 11 weeks. How many survived to become published conjectures?",
   "lead": {
     "kicker": "The story",
-    "title": "Google built a model that breaks software, and only lets defenders hold it",
-    "dek": "Gemini Titanium finds, exploits and patches security bugs far better than Google's last model, so Google is releasing it only to vetted partners, which makes it the clearest current case of an AI skill that cuts both ways.",
+    "title": "Two million ideas, 270 worth a lab",
+    "dek": "Anthropic turned its agents loose on public biology data and is offering up to $100 million to scientists who test what survived, which shifts the bottleneck in AI science from ideas to experiments.",
     "paragraphs": [
-      "Gemini Titanium is a security specialist, trained with the cloud security firm Wiz. It covers seven jobs: finding vulnerabilities, proving whether they can be exploited, penetration testing, writing patches, reverse engineering compiled programs, triaging security alerts and red teaming other AI systems. Google says three of those, reverse engineering, security operations and AI red teaming, were never trained into a Gemini model before.",
-      "The numbers are large. Chrome's security team used it to find 140 previously unknown vulnerabilities in Chromium. On ExploitBench PLUS, which asks whether a model can turn known bugs in Chrome's JavaScript engine into running code, it succeeded on 33 of 52, or 63.5%, a result the benchmark's authors validated themselves. In a 48-hour early test, five outside research groups used it to report more than 100 zero-day bugs. And in Google's own tests it got other AI systems to obey hidden instructions in 65.3% of attempts.",
-      "That is why access is narrow. Titanium goes only to approved critical infrastructure operators, allied governments and security testing firms through a new tier called Fairwind Beacon, at $6 per million input tokens and $30 per million output. The bet is that defenders patch faster than attackers can catch up, a bet that only holds while models like this stay behind a gate."
+      "Claude Conjectures is the result of an 11-week campaign in which Claude agents combed public genomic and protein data for things nobody had noticed. They produced an estimated 2.3 million unique leads. Other agents flagged 331,000 as promising and investigated them by checking the literature and looking for supporting data.",
+      "Humans came in at the end of the funnel. About 60,000 leads were posted to a forum where scientists engaged with roughly 2,000, then 17 scientists reviewed 690 highly ranked leads, and 270 were curated into the catalog, about 0.012% of the start. Among them: 44 conjectures about genetic codes, including a candidate 23rd amino acid in soil bacteria, published with the blind tests it failed alongside the evidence for it.",
+      "The money is the real change. Universities and nonprofits anywhere can apply for $120,000 in cash plus $100,000 in model credits per conjecture, with rolling reviews from January 2027, results due within six months even if inconclusive, and no publication approval from Anthropic. In math a proof can be checked by software; in biology every claim needs time, equipment and a lab, so the catalog is a bet that funding human experiments is now the scarce step."
     ],
-    "against": "Nearly every figure here is Google's own, on benchmarks it chose, and some are self-evaluated; only the exploit result was checked by the benchmark's authors. Vetted access also depends on vetting that works and on nobody else training a comparable model and releasing it openly, and an open model that trails it by a year may be enough for most attackers.",
-    "watch": "Whether the 100-plus zero-days surface as public advisories in the next few weeks, and whether other labs offer the same skill with fewer restrictions.",
-    "ask": "If a model can hijack another AI with instructions hidden in a document two times out of three, what is the one rule you would give students before they let an AI agent read their email or files?",
-    "source": "Google",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    "against": "Only four early conjectures have preliminary experimental support, and the overall success rate is unknown. The headline comparison, one unreleased Model 7 agent producing more top-rated leads than 100 earlier agents, was scored by Model 7 itself against an impact rubric that asks how big a finding would be if true, not whether it is true.",
+    "watch": "How many of the 270 conjectures independent labs confirm in 2027, and whether the inconclusive results get published as promised.",
+    "ask": "If a model can generate a million plausible ideas, is the skill worth teaching now the filtering: how would you grade a student on choosing which three of a hundred AI ideas to pursue?",
+    "source": "Latent Space",
+    "link": "https://latent.space/p/ainews-claude-conjectures"
   },
   "graph": {
     "kicker": "Graph of the day",
-    "title": "A modest gain, then a leap",
-    "tease": "Google compared its new security model, Titanium, with its previous model, Gemini 4 Neon, on two hacking benchmarks.",
-    "question": "On turning known Chrome bugs into working attacks, Titanium succeeded 63.5% of the time. What did the previous model score?",
+    "title": "The funnel from machine ideas to human science",
+    "tease": "Anthropic's Claude Conjectures paper reports how many AI-generated research leads survived each round of review.",
+    "question": "Agents generated about 2.3 million leads and flagged 331,000 as promising. How many ended up in the published catalog?",
     "choices": [
       {
-        "label": "About 50%, a similar small gain"
+        "label": "About 23,000 (1%)"
       },
       {
-        "label": "About 30%, roughly double"
+        "label": "About 2,300 (0.1%)"
       },
       {
-        "label": "Under 10%, about eight times lower",
+        "label": "270 (about 0.012%)",
         "correct": true
       }
     ],
     "panels": [
       {
-        "label": "Share of vulnerabilities found across 15 test web apps (WebExploitBench v1.2)",
-        "unit": "percent",
-        "max": 100,
+        "label": "Leads produced and flagged by AI agents",
+        "unit": "leads",
+        "max": 2300000,
         "hidden": false,
         "bars": [
           {
-            "name": "Previous model (Neon)",
-            "value": 51.3,
-            "display": "51.3%",
+            "name": "Generated by agents",
+            "value": 2300000,
+            "display": "2.3 million",
             "voice": "a"
           },
           {
-            "name": "Titanium",
-            "value": 65.9,
-            "display": "65.9%",
+            "name": "Flagged as promising",
+            "value": 331000,
+            "display": "331,000",
             "voice": "b"
           }
         ]
       },
       {
-        "label": "Known Chrome JavaScript-engine bugs turned into working code execution (ExploitBench PLUS)",
-        "unit": "percent",
-        "max": 100,
+        "label": "Leads shown to people on a forum",
+        "unit": "leads",
+        "max": 60000,
         "hidden": true,
         "bars": [
           {
-            "name": "Previous model (Neon)",
-            "value": 7.7,
-            "display": "7.7%",
+            "name": "Posted for human review",
+            "value": 60000,
+            "display": "60,000",
             "voice": "a"
           },
           {
-            "name": "Titanium",
-            "value": 63.5,
-            "display": "63.5% (33 of 52)",
+            "name": "Scientists engaged with",
+            "value": 2000,
+            "display": "about 2,000",
+            "voice": "b"
+          }
+        ]
+      },
+      {
+        "label": "Final expert review",
+        "unit": "leads",
+        "max": 690,
+        "hidden": true,
+        "bars": [
+          {
+            "name": "Reviewed by 17 scientists",
+            "value": 690,
+            "display": "690",
+            "voice": "a"
+          },
+          {
+            "name": "Curated into the catalog",
+            "value": 270,
+            "display": "270",
             "voice": "b"
           }
         ]
       }
     ],
-    "reveal": "The previous model managed 7.7%, so Titanium is about eight times better at the step that turns a bug into a real attack, while its gain at finding web vulnerabilities was under 15 points. Abilities do not rise together: a model can creep forward on one task and jump on the one that matters most for risk.",
-    "caveat": "These are Google's reported scores on benchmarks it chose; the 63.5% exploit result was validated by the benchmark's authors, the web app result is self-evaluated, and the previous model's scores come from a newsletter summary of Google's evaluation.",
+    "reveal": "Only 270 made it, about one lead in 8,500. Generating ideas has become nearly free; the expensive, human part is deciding which ones deserve a lab.",
+    "caveat": "Counts are Anthropic's own, as summarized by Latent Space from the technical paper; the 2.3 million is an estimate and the 2,000 is approximate. Surviving the funnel means a conjecture was judged worth testing, not that it is true.",
     "sources": [
       {
-        "label": "Google, Advancing frontier cyber defense with Gemini Titanium",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      },
-      {
-        "label": "Latent Space AI News, Gemini Titanium",
-        "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+        "label": "Latent Space, Claude Conjectures (Dec 17, 2026)",
+        "link": "https://latent.space/p/ainews-claude-conjectures"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "The biggest AI risk in a classroom this year is not cheating but confusion: students and teachers quietly deciding they can no longer follow what is changing.",
-    "context": "Robin Sloan writes that a bad AI future would feel, to an ordinary person, less like a disaster than like confusion followed by resignation, the shrug of 'I can't follow all this', and says the first steps have already happened.",
-    "source": "Robin Sloan, The confusion",
-    "link": "https://www.robinsloan.com/lab/takeoff/"
+    "claim": "When AI-written work can pass for human, the people who lose most are the honest writers, so teachers should grade the drafting process, not the polished product.",
+    "context": "Gilad Edelman argues that AI submissions slipping past literary editors hurt the writers who do the work by hand and erode readers' trust in gatekeepers; the second half of the claim is the classroom version of his point.",
+    "source": "Gilad Edelman, via Simon Willison",
+    "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
