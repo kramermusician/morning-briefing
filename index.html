@@ -521,13 +521,29 @@ function startBriefing(){
   const K = B.korean;
   if (K && K.sentences && K.sentences.length){
     let wi = 0;
-    const sent = K.sentences.map(s => (s.tokens||[]).map(t => {
-      const i = wi++;
-      return `<button class="kw${t.challenge?' ch':''}" data-w="${i}">${esc(t.t)}</button>`;
-    }).join(' ') + esc((s.ko.match(/[.?!]+$/)||[''])[0])).join(' ');
+    // Each word is found in the sentence text in order, so the commas, colons and spacing of the
+    // original stay as written (and Chinese and Japanese get no gaps between words). If a token
+    // cannot be found, the sentence falls back to words joined by spaces.
+    const KP_RE = /[\s.,!?"'“”‘’«»…·:;()。，、！？：；「」『』（）]+$/;
+    const kBtn = (t, label) => `<button class="kw${t.challenge?' ch':''}" data-w="${wi++}">${esc(label)}</button>`;
+    const kSent = s => {
+      const txt = s.ko || '', start = wi; let pos = 0, out = '';
+      for (const t of (s.tokens||[])){
+        const bare = String(t.t||'').replace(KP_RE, '');
+        const at = bare ? txt.indexOf(bare, pos) : -1;
+        if (at < 0){
+          wi = start;
+          return (s.tokens||[]).map(t => kBtn(t, t.t)).join(' ') + esc((txt.match(/[.?!。！？]+$/)||[''])[0]);
+        }
+        out += esc(txt.slice(pos, at)) + kBtn(t, bare);
+        pos = at + bare.length;
+      }
+      return out + esc(txt.slice(pos));
+    };
+    const sent = K.sentences.map(kSent).join(/^(zh|ja)$/.test(K.lang||'') ? '' : ' ');
     add(`
-      <div class="kicker"><span class="dot"></span>Korean reading &middot; day ${esc(K.day)} of ${esc(K.of)}</div>
-      <div class="kr-new kr reveal" style="animation-delay:.1s">Today's new word <b>${esc(K.challenge.ko)}</b> <span>tap it in the passage</span></div>
+      <div class="kicker"><span class="dot"></span>${esc(K.lang_name||'Korean')} reading${K.level?' ('+esc(K.level)+')':''} &middot; day ${esc(K.day)} of ${esc(K.of)}${K.wanted&&K.wanted!==K.lang?' &middot; '+esc((K.wanted))+' bank not built yet':''}</div>
+      <div class="kr-new kr reveal" style="animation-delay:.1s">Today's new word <b>${esc(K.challenge.ko)}</b>${K.challenge.r?' '+esc(K.challenge.r):''} <span>tap it in the passage</span></div>
       <div class="kr-text kr reveal" style="animation-delay:.25s">${sent}</div>
       <div class="kr-gloss reveal" style="animation-delay:.4s"><span class="gn">Tap any word to see what it means.</span></div>
       <div class="kr-qs reveal" style="animation-delay:.55s">${(K.questions||[]).map((q,i)=>`
@@ -550,7 +566,7 @@ function startBriefing(){
       <div class="kicker"><span class="dot"></span>${quiz ? 'What was the word?' : 'Picture words'} &middot; ${i+1} of ${KP.length}</div>
       <figure class="kp-fig"><img src="${esc(w.img)}" alt=""></figure>
       <div class="kp-word kr">${esc(w.ko)}</div>
-      <div class="kp-en">${quiz ? `<span class="kp-ans">${esc(w.en)}</span><span class="kp-ask">Say it, then tap</span>` : ''}</div>
+      <div class="kp-en">${quiz ? `<span class="kp-ans">${w.r?esc(w.r)+' &middot; ':''}${esc(w.en)}</span><span class="kp-ask">Say it, then tap</span>` : ''}</div>
       <div class="kp-credit">Image: ${esc(w.credit)}, via <a href="${esc(w.src)}" target="_blank" rel="noopener">Wikimedia Commons</a></div>`;
   if (K && K.sentences && K.sentences.length){
     KP.forEach((w,i) => add(kpSlide(w,i,false), 'kpic'));
@@ -648,6 +664,7 @@ function startBriefing(){
       kEl.querySelectorAll('.kw.on').forEach(x => x.classList.remove('on'));
       b.classList.add('on');
       gloss.innerHTML = `<span class="gk kr">${esc(t.t)}</span>`
+        + (t.r && t.r !== t.t ? `<span class="gl kr">${esc(t.r)}</span>` : '')
         + (t.lemma && t.lemma !== t.t ? `<span class="gl kr">${esc(t.lemma.replace(/\+/g,' + '))}</span>` : '')
         + `<span class="ge">${esc(t.en)}</span>`
         + (t.note ? `<span class="gn">${esc(t.note)}</span>` : '')
@@ -693,8 +710,8 @@ function startBriefing(){
       e.stopPropagation();
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(K.sentences.map(s => s.ko).join(' '));
-      u.lang = 'ko-KR'; u.rate = 0.85;
-      const v = speechSynthesis.getVoices().find(v => /^ko/i.test(v.lang));
+      u.lang = K.voice || 'ko-KR'; u.rate = 0.85;
+      const v = speechSynthesis.getVoices().find(v => v.lang.slice(0,2).toLowerCase() === u.lang.slice(0,2).toLowerCase());
       if (v) u.voice = v;
       speechSynthesis.speak(u);
     });

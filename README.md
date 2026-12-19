@@ -37,6 +37,12 @@ roster (`~/Dropbox/KRAMOS/people/<course>/`), and anything health, money, privac
 (`SENSITIVE_RE`), and turns backticked paths into plain words ("the file", "the README").
 Slide ids `p1` and `p2` in `ORDER`; `#p1` opens straight on it.
 
+## Weekly language rotation (2026-12-19)
+
+The daily reading now rotates by weekday: Mon Korean, Tue Mandarin (A1-A2), Wed Korean, Thu Japanese (A2), Fri Korean, Sat French (C1), Sun Portuguese (C1). `LANG_BY_WEEKDAY` in `build_briefing.py`. Korean uses the bank below. The other four read `scripts/build-tools/language_reading/<zh|ja|fr|pt>/bank.json` (same shape as the Korean bank, sentence text in `text`, challenge word in `challenge.word`; optional `images.json` beside it for picture slides). Until a bank exists, that day shows Korean with a "bank not built yet" note. All four banks were built 2026-12-19 (12 passages each, ten picture words each; README in `language_reading/`). The page places each word by finding it in the sentence text, so punctuation stays as written and Chinese and Japanese have no gaps; a tapped word shows its pinyin or kana (`r`). Portuguese is Brazilian (`pt-BR` voice). Each language steps one passage per day it is scheduled.
+
+Word log: every build appends the day's words to `~/Dropbox/KRAMOS/language-reading-log.csv` (date, lang, passage_id, role target or seen, word, lemma, meaning), once per date and language. This is the record for repetition: target rows are the new words, seen rows everything else in the passage.
+
 ## Daily Korean reading (2026-12-18)
 
 One 3-sentence Korean passage a day: at least 19 of 20 words he knows, one new word (rust underline). Tap any word for its meaning and grammar note, answer three true/false questions in English (saved per day in localStorage), Show translation, Listen (browser ko-KR voice). `build_briefing.py` picks `bank[(date - 2026-12-19) % 30]` from `scripts/build-tools/korean_reading/bank.json`; no model call. How the bank is written and checked: README in that folder.

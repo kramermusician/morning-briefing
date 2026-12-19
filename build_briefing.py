@@ -318,25 +318,97 @@ def shorten(text, n=150):
     return text if len(text) <= n else text[:n - 1].rstrip() + "…"
 
 
-def load_korean(today):
-    """Today's passage: day N since KOREAN_START picks bank[N % len]. Missing bank -> None."""
+# Weekly language rotation (Kramer, voice memo 2026-12-19): Mon ko, Tue zh, Wed ko, Thu ja, Fri ko,
+# Sat fr, Sun pt. Korean uses the original bank; other languages read
+# scripts/build-tools/language_reading/<lang>/bank.json (same passage shape, sentence text in "text").
+# A language with no bank yet falls back to Korean so the briefing never loses its slot.
+LANG_BY_WEEKDAY = {0: "ko", 1: "zh", 2: "ko", 3: "ja", 4: "ko", 5: "fr", 6: "pt"}   # Monday = 0
+LANG_INFO = {
+    "ko": ("Korean", "ko-KR", "A1-A2"), "zh": ("Mandarin", "zh-CN", "A1-A2"),
+    "ja": ("Japanese", "ja-JP", "A2"), "fr": ("French", "fr-FR", "C1"), "pt": ("Portuguese", "pt-BR", "C1"),
+}
+LANG_BANKS = REPO / "scripts" / "build-tools" / "language_reading"
+WORD_LOG = Path.home() / "Dropbox" / "KRAMOS" / "language-reading-log.csv"
+
+
+def _bank_path(lang):
+    return KOREAN_BANK if lang == "ko" else LANG_BANKS / lang / "bank.json"
+
+
+def log_words(today, p):
+    """Append the words targeted today to the CSV (one row per word, once per date+language).
+    Columns: date, lang, passage_id, role (target = the new word, seen = every other word), word, lemma, meaning."""
+    import csv
     try:
-        bank = json.loads(KOREAN_BANK.read_text(encoding="utf-8"))["passages"]
+        WORD_LOG.parent.mkdir(parents=True, exist_ok=True)
+        iso = today.isoformat()
+        if WORD_LOG.exists():
+            with WORD_LOG.open(encoding="utf-8", newline="") as f:
+                if any(r[:2] == [iso, p["lang"]] for r in csv.reader(f)):
+                    return
+        ch = p["challenge"]
+        rows = [[iso, p["lang"], p.get("id", ""), "target", ch["ko"], ch["ko"], ch["en"]]]
+        seen = set()
+        for s in p["sentences"]:
+            for t in s.get("tokens", []):
+                if t.get("challenge") or t.get("lemma") in seen:
+                    continue
+                seen.add(t.get("lemma"))
+                rows.append([iso, p["lang"], p.get("id", ""), "seen", t["t"], t.get("lemma", t["t"]), t.get("en", "")])
+        new = not WORD_LOG.exists()
+        with WORD_LOG.open("a", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(["date", "lang", "passage_id", "role", "word", "lemma", "meaning"])
+            w.writerows(rows)
+    except Exception as e:
+        print(f"  word log failed: {e}")
+
+
+def load_korean(today):
+    """Today's reading (name kept for the feed key). Language comes from the weekday; day N since
+    KOREAN_START picks bank[N % len]. Missing bank -> falls back to Korean; no Korean bank -> None."""
+    want = LANG_BY_WEEKDAY[today.weekday()]
+    lang = want
+    try:
+        bank = json.loads(_bank_path(lang).read_text(encoding="utf-8"))["passages"]
     except Exception:
-        return None
+        bank = []
+    if not bank:
+        lang = "ko"
+        try:
+            bank = json.loads(KOREAN_BANK.read_text(encoding="utf-8"))["passages"]
+        except Exception:
+            return None
     if not bank:
         return None
-    i = (today - KOREAN_START).days % len(bank)
+    # each language steps one passage per day it is scheduled, not per calendar day
+    nth = sum(1 for k in range((today - KOREAN_START).days + 1)
+              if LANG_BY_WEEKDAY[(KOREAN_START + timedelta(days=k)).weekday()] == lang) - 1
+    i = max(nth, 0) % len(bank)
     p = dict(bank[i])
     p.pop("_stats", None)
     p["day"] = i + 1
     p["of"] = len(bank)
+    name, voice, level = LANG_INFO[lang]
+    p.update(lang=lang, lang_name=name, voice=voice, level=level, wanted=want)
+    for s in p.get("sentences", []):
+        if "ko" not in s and "text" in s:
+            s["ko"] = s["text"]
+    ch = p.get("challenge", {})
+    if "ko" not in ch and "word" in ch:
+        ch["ko"] = ch["word"]
     # ten picture words per passage (Wikipedia images, fetch_images.py); none -> no picture slides
     try:
-        pics = json.loads((KOREAN_BANK.parent / "images.json").read_text(encoding="utf-8")).get(str(p.get("n")), [])
+        img = KOREAN_BANK.parent / "images.json" if lang == "ko" else _bank_path(lang).parent / "images.json"
+        pics = json.loads(img.read_text(encoding="utf-8")).get(str(p.get("n")), [])
+        for w in pics:
+            if "ko" not in w and "word" in w:
+                w["ko"] = w["word"]
         p["pictures"] = [w for w in pics if (HERE / w["img"]).exists()]
     except Exception:
         p["pictures"] = []
+    log_words(today, p)
     return p
 
 

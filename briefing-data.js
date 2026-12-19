@@ -3,28 +3,28 @@ window.BRIEFING = {
   "builtAt": "2026-12-19",
   "dayName": "Saturday",
   "dateLong": "December 19, 2026",
-  "coverLine": "8 things shipped this week. 5 P1s on the board. Fire test backup has gone quiet.",
+  "coverLine": "12 things shipped this week. 4 P1s on the board. Fire test backup has gone quiet.",
   "yesterdayLabel": "Friday",
   "yesterday": [],
-  "weekWinCount": 8,
+  "weekWinCount": 12,
   "weekHighlights": [
+    {
+      "text": "LHUM400 Spring 2027 syllabus rebuilt: every assignment (900 points) and in-class activity listed week by week, sequence…"
+    },
+    {
+      "text": "LHUM400 Canvas helper tab: paste-ready text, due date for each section's class day and an In Canvas tick for all 39 ass…"
+    },
+    {
+      "text": "LHUM400 companion files synced to the syllabus (Teaching Dashboard weeks, points CSV, Timeline Maker file, review tool…"
+    },
+    {
+      "text": "Kramer's calls applied: March predicted-versus-real budget, website due week 14, essay week 15, approval paragraph week…"
+    },
     {
       "text": "LHUM400 assignment review got a Semester map tab: every assignment by week, color coded by domain, with an Add assignme…"
     },
     {
       "text": "Semester map drag and drop: move a card to another week, or drag its bottom edge to stretch it over several weeks (poin…"
-    },
-    {
-      "text": "Kramer ran the finance move on the mini: raw statements now sit outside the repo, 15 files and 660 transactions read fr…"
-    },
-    {
-      "text": "Fixed my own bug in the dashboard builder (a leftover variable after the move) that made the rebuild fail; rebuilt and…"
-    },
-    {
-      "text": "Looked at SimpleFIN (bank-data API through MX, $15/yr) and passed: two outside parties with standing access, no stateme…"
-    },
-    {
-      "text": "Probed the finance wall with made-up tool calls and found a repo-wide grep, a cd plus short filename, and three unliste…"
     }
   ],
   "priorities": {
@@ -48,12 +48,6 @@ window.BRIEFING = {
         "stale": true
       },
       {
-        "title": "TEDxBerklee Boston 2027 proposal",
-        "next": "Confirm the facts (seven languages), then record from script v3 and the cue card (the file) in the folder; save as…",
-        "age": 9,
-        "stale": false
-      },
-      {
         "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
         "next": "Done when a test audit lands in the Sheet from the live page",
         "age": 3,
@@ -62,14 +56,26 @@ window.BRIEFING = {
     ],
     "p2": [
       {
-        "title": "Word Juggler classroom mode",
-        "next": "Kramer answers the four questions in the README (v2 backlog) and tries hand tracking in the real room",
-        "age": 8,
+        "title": "LHUM400 Spring 2027 syllabus",
+        "next": "His read, then per-section PDFs and the Canvas entry (Canvas tab on port 8723); the Private Client Work video and week…",
+        "age": 0,
         "stale": false
       },
       {
-        "title": "LHUM400 Spring 2027 syllabus",
-        "next": "Kramer reviews the CSV, then update the file (still the summer 6-absence rule)",
+        "title": "Log Claude back in on the mini",
+        "next": "Done when a briefing run on the mini loads the calendar",
+        "age": 0,
+        "stale": false
+      },
+      {
+        "title": "Interview Leo Blanco about his first month with the system",
+        "next": "Ask Leo for a time",
+        "age": 0,
+        "stale": false
+      },
+      {
+        "title": "Word Juggler classroom mode",
+        "next": "Kramer answers the four questions in the README (v2 backlog) and tries hand tracking in the real room",
         "age": 8,
         "stale": false
       },
@@ -84,21 +90,9 @@ window.BRIEFING = {
         "next": "Kramer reads them and picks the other 9 themes from the file",
         "age": 10,
         "stale": false
-      },
-      {
-        "title": "Blender on kramos-mini will not launch",
-        "next": "Kramer double-clicks Blender in Applications at the mini and clicks Open (optionally install 5.3.1 first; mini has…",
-        "age": 10,
-        "stale": false
-      },
-      {
-        "title": "Torch whiteboards",
-        "next": "Done when Kramer, Kyle and Zach edit the same board and Larry can add a box when asked",
-        "age": 10,
-        "stale": false
       }
     ],
-    "p2Total": 105
+    "p2Total": 107
   },
   "today": [
     {
@@ -349,243 +343,410 @@ window.BRIEFING = {
     "link": "https://openai.com/index/human-oversight-of-ai-research"
   },
   "korean": {
-    "id": "ko-read-01",
+    "id": "fr-read-01",
     "n": 1,
-    "title": "A small cafe",
+    "title": "The Saturday market",
     "challenge": {
-      "ko": "분위기",
-      "en": "atmosphere; mood (of a place)",
-      "rank": 404
+      "word": "alléchant",
+      "en": "tempting, mouth-watering",
+      "ko": "alléchant"
     },
     "sentences": [
       {
-        "ko": "오늘 아침에 친구하고 작은 카페에 갔어요.",
-        "en": "This morning I went to a small cafe with a friend.",
+        "text": "Le samedi matin, je descends au marché de mon quartier, où l'odeur du pain chaud se mêle à celle des oranges.",
+        "en": "On Saturday mornings I go down to my neighbourhood market, where the smell of warm bread mixes with that of oranges.",
         "tokens": [
           {
-            "t": "오늘",
-            "lemma": "오늘",
-            "en": "today"
+            "t": "Le",
+            "lemma": "le",
+            "en": "the"
           },
           {
-            "t": "아침에",
-            "lemma": "아침",
-            "en": "in the morning",
-            "note": "에 marks time"
+            "t": "samedi",
+            "lemma": "samedi",
+            "en": "Saturday"
           },
           {
-            "t": "친구하고",
-            "lemma": "친구",
-            "en": "with a friend",
-            "note": "하고 = with"
+            "t": "matin,",
+            "lemma": "matin",
+            "en": "morning"
           },
           {
-            "t": "작은",
-            "lemma": "작다",
-            "en": "small",
-            "note": "-은 turns an adjective into 'small ...'"
+            "t": "je",
+            "lemma": "je",
+            "en": "I"
           },
           {
-            "t": "카페에",
-            "lemma": "카페",
-            "en": "to the cafe",
-            "note": "에 marks where you go"
+            "t": "descends",
+            "lemma": "descendre",
+            "en": "go down"
           },
           {
-            "t": "갔어요",
-            "lemma": "가다",
-            "en": "went",
-            "note": "past tense -았어요"
+            "t": "au",
+            "lemma": "à",
+            "en": "to the"
+          },
+          {
+            "t": "marché",
+            "lemma": "marché",
+            "en": "market"
+          },
+          {
+            "t": "de",
+            "lemma": "de",
+            "en": "of"
+          },
+          {
+            "t": "mon",
+            "lemma": "mon",
+            "en": "my"
+          },
+          {
+            "t": "quartier,",
+            "lemma": "quartier",
+            "en": "neighbourhood"
+          },
+          {
+            "t": "où",
+            "lemma": "où",
+            "en": "where"
+          },
+          {
+            "t": "l'odeur",
+            "lemma": "odeur",
+            "en": "the smell"
+          },
+          {
+            "t": "du",
+            "lemma": "de",
+            "en": "of the"
+          },
+          {
+            "t": "pain",
+            "lemma": "pain",
+            "en": "bread"
+          },
+          {
+            "t": "chaud",
+            "lemma": "chaud",
+            "en": "warm"
+          },
+          {
+            "t": "se",
+            "lemma": "se",
+            "en": "(reflexive)"
+          },
+          {
+            "t": "mêle",
+            "lemma": "mêler",
+            "en": "mixes"
+          },
+          {
+            "t": "à",
+            "lemma": "à",
+            "en": "with"
+          },
+          {
+            "t": "celle",
+            "lemma": "celui",
+            "en": "that"
+          },
+          {
+            "t": "des",
+            "lemma": "de",
+            "en": "of the"
+          },
+          {
+            "t": "oranges",
+            "lemma": "orange",
+            "en": "oranges"
           }
-        ]
+        ],
+        "ko": "Le samedi matin, je descends au marché de mon quartier, où l'odeur du pain chaud se mêle à celle des oranges."
       },
       {
-        "ko": "카페 안은 조용하고 음악이 좋아서 분위기가 아주 따뜻했어요.",
-        "en": "Inside the cafe it was quiet and the music was good, so the atmosphere was very warm.",
+        "text": "Le fromager me tend toujours un morceau de comté sans que je lui aie rien demandé.",
+        "en": "The cheesemonger always hands me a piece of Comté without my having asked him for anything.",
         "tokens": [
           {
-            "t": "카페",
-            "lemma": "카페",
-            "en": "cafe"
+            "t": "Le",
+            "lemma": "le",
+            "en": "the"
           },
           {
-            "t": "안은",
-            "lemma": "안",
-            "en": "inside",
-            "note": "은 = topic: as for inside"
+            "t": "fromager",
+            "lemma": "fromager",
+            "en": "cheesemonger"
           },
           {
-            "t": "조용하고",
-            "lemma": "조용하다",
-            "en": "quiet and",
-            "note": "-고 = and"
+            "t": "me",
+            "lemma": "me",
+            "en": "me"
           },
           {
-            "t": "음악이",
-            "lemma": "음악",
-            "en": "the music",
-            "note": "이 = subject"
+            "t": "tend",
+            "lemma": "tendre",
+            "en": "hands"
           },
           {
-            "t": "좋아서",
-            "lemma": "좋다",
-            "en": "was good, so",
-            "note": "-아서 = so / because"
+            "t": "toujours",
+            "lemma": "toujours",
+            "en": "always"
           },
           {
-            "t": "분위기가",
-            "lemma": "분위기",
-            "en": "the atmosphere",
+            "t": "un",
+            "lemma": "un",
+            "en": "a"
+          },
+          {
+            "t": "morceau",
+            "lemma": "morceau",
+            "en": "piece"
+          },
+          {
+            "t": "de",
+            "lemma": "de",
+            "en": "of"
+          },
+          {
+            "t": "comté",
+            "lemma": "comté",
+            "en": "Comté cheese"
+          },
+          {
+            "t": "sans",
+            "lemma": "sans",
+            "en": "without"
+          },
+          {
+            "t": "que",
+            "lemma": "que",
+            "en": "that"
+          },
+          {
+            "t": "je",
+            "lemma": "je",
+            "en": "I"
+          },
+          {
+            "t": "lui",
+            "lemma": "lui",
+            "en": "him"
+          },
+          {
+            "t": "aie",
+            "lemma": "avoir",
+            "en": "have"
+          },
+          {
+            "t": "rien",
+            "lemma": "rien",
+            "en": "anything"
+          },
+          {
+            "t": "demandé",
+            "lemma": "demander",
+            "en": "asked",
+            "note": "subjunctive after sans que"
+          }
+        ],
+        "ko": "Le fromager me tend toujours un morceau de comté sans que je lui aie rien demandé."
+      },
+      {
+        "text": "Les étals de fruits sont si alléchants que je repars toujours avec un sac trop lourd.",
+        "en": "The fruit stalls are so tempting that I always leave with a bag that is too heavy.",
+        "tokens": [
+          {
+            "t": "Les",
+            "lemma": "le",
+            "en": "the"
+          },
+          {
+            "t": "étals",
+            "lemma": "étal",
+            "en": "stalls"
+          },
+          {
+            "t": "de",
+            "lemma": "de",
+            "en": "of"
+          },
+          {
+            "t": "fruits",
+            "lemma": "fruit",
+            "en": "fruit"
+          },
+          {
+            "t": "sont",
+            "lemma": "être",
+            "en": "are"
+          },
+          {
+            "t": "si",
+            "lemma": "si",
+            "en": "so"
+          },
+          {
+            "t": "alléchants",
+            "lemma": "alléchant",
+            "en": "tempting",
             "challenge": true
           },
           {
-            "t": "아주",
-            "lemma": "아주",
-            "en": "very"
+            "t": "que",
+            "lemma": "que",
+            "en": "that"
           },
           {
-            "t": "따뜻했어요",
-            "lemma": "따뜻하다",
-            "en": "was warm",
-            "note": "past tense"
+            "t": "je",
+            "lemma": "je",
+            "en": "I"
+          },
+          {
+            "t": "repars",
+            "lemma": "repartir",
+            "en": "leave"
+          },
+          {
+            "t": "toujours",
+            "lemma": "toujours",
+            "en": "always"
+          },
+          {
+            "t": "avec",
+            "lemma": "avec",
+            "en": "with"
+          },
+          {
+            "t": "un",
+            "lemma": "un",
+            "en": "a"
+          },
+          {
+            "t": "sac",
+            "lemma": "sac",
+            "en": "bag"
+          },
+          {
+            "t": "trop",
+            "lemma": "trop",
+            "en": "too"
+          },
+          {
+            "t": "lourd",
+            "lemma": "lourd",
+            "en": "heavy",
+            "note": "si + adjective + que: result clause"
           }
-        ]
-      },
-      {
-        "ko": "우리는 커피를 마시면서 두 시간 동안 얘기했어요.",
-        "en": "We talked for two hours while drinking coffee.",
-        "tokens": [
-          {
-            "t": "우리는",
-            "lemma": "우리",
-            "en": "we"
-          },
-          {
-            "t": "커피를",
-            "lemma": "커피",
-            "en": "coffee",
-            "note": "를 = object"
-          },
-          {
-            "t": "마시면서",
-            "lemma": "마시다",
-            "en": "while drinking",
-            "note": "-면서 = while"
-          },
-          {
-            "t": "두",
-            "lemma": "두",
-            "en": "two"
-          },
-          {
-            "t": "시간",
-            "lemma": "시간",
-            "en": "hours"
-          },
-          {
-            "t": "동안",
-            "lemma": "동안",
-            "en": "for (a length of time)"
-          },
-          {
-            "t": "얘기했어요",
-            "lemma": "얘기하다",
-            "en": "talked",
-            "note": "past tense"
-          }
-        ]
+        ],
+        "ko": "Les étals de fruits sont si alléchants que je repars toujours avec un sac trop lourd."
       }
     ],
-    "translation": "This morning I went to a small cafe with a friend. Inside the cafe it was quiet and the music was good, so the atmosphere was very warm. We talked for two hours while drinking coffee.",
+    "translation": "On Saturday mornings I go down to my neighbourhood market, where the smell of warm bread mixes with that of oranges. The cheesemonger always hands me a piece of Comté without my having asked him for anything. The fruit stalls are so tempting that I always leave with a bag that is too heavy.",
     "questions": [
       {
-        "q": "The writer went to the cafe alone.",
-        "answer": false,
-        "why": "친구하고 means with a friend."
-      },
-      {
-        "q": "The cafe was noisy.",
-        "answer": false,
-        "why": "조용하고 means it was quiet."
-      },
-      {
-        "q": "They talked for about two hours.",
+        "q": "The narrator goes to the market on Saturday morning.",
         "answer": true,
-        "why": "두 시간 동안 얘기했어요: they talked for two hours."
+        "why": "Le samedi matin, je descends au marché."
+      },
+      {
+        "q": "The cheesemonger waits for the narrator to ask for a sample.",
+        "answer": false,
+        "why": "sans que je lui aie rien demandé."
+      },
+      {
+        "q": "The fruit stalls are so tempting that the narrator carries home a heavy bag.",
+        "answer": true,
+        "why": "si alléchants que je repars toujours avec un sac trop lourd."
       }
     ],
     "day": 1,
-    "of": 30,
+    "of": 12,
+    "lang": "fr",
+    "lang_name": "French",
+    "voice": "fr-FR",
+    "level": "C1",
+    "wanted": "fr",
     "pictures": [
       {
-        "ko": "아침",
+        "word": "marché",
+        "en": "market",
+        "img": "korean-img/marketplace.jpg",
+        "credit": "Rudolf Ernst, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:The_Moorish_Bazaar.jpg",
+        "ko": "marché"
+      },
+      {
+        "word": "pain",
+        "en": "bread",
+        "img": "korean-img/bread.jpg",
+        "credit": "3268zauber, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+        "ko": "pain"
+      },
+      {
+        "word": "orange",
+        "en": "orange",
+        "img": "korean-img/orange-fruit.jpg",
+        "credit": "Ivar Leidus, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+        "ko": "orange"
+      },
+      {
+        "word": "fromager",
+        "en": "cheesemonger",
+        "img": "korean-img/cheesemonger.jpg",
+        "credit": "Tim Reckmann, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+        "ko": "fromager"
+      },
+      {
+        "word": "comté",
+        "en": "Comté cheese",
+        "img": "korean-img/comt-cheese.jpg",
+        "credit": "Myrabella, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Comte_AOP.jpg",
+        "ko": "comté"
+      },
+      {
+        "word": "étal",
+        "en": "stall",
+        "img": "korean-img/market-stall.jpg",
+        "credit": "The original uploader was KF at English Wikipedia., Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Greek_sponges.JPG",
+        "ko": "étal"
+      },
+      {
+        "word": "fruit",
+        "en": "fruit",
+        "img": "korean-img/fruit.jpg",
+        "credit": "روتانا, CC BY 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
+        "ko": "fruit"
+      },
+      {
+        "word": "sac",
+        "en": "bag",
+        "img": "korean-img/bag.jpg",
+        "credit": "Bolsapubli, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Bolsas-de-asa-plana-interior-bolsapubli.jpg",
+        "ko": "sac"
+      },
+      {
+        "word": "matin",
         "en": "morning",
         "img": "korean-img/morning.jpg",
         "credit": "Olga Ernst, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg"
+        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg",
+        "ko": "matin"
       },
       {
-        "ko": "친구",
-        "en": "friend",
-        "img": "korean-img/friendship.jpg",
-        "credit": "Romualdo Locatelli, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg"
-      },
-      {
-        "ko": "카페",
-        "en": "cafe",
-        "img": "korean-img/coffeehouse.jpg",
-        "credit": "Arnaud 25, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg"
-      },
-      {
-        "ko": "음악",
-        "en": "music",
-        "img": "korean-img/orchestra.jpg",
-        "credit": "Սէրուժ Ուրիշեան (Serouj Ourishian), CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg"
-      },
-      {
-        "ko": "분위기",
-        "en": "atmosphere, mood",
-        "img": "korean-img/candle.jpg",
-        "credit": "LA2, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg"
-      },
-      {
-        "ko": "따뜻하다",
-        "en": "to be warm",
-        "img": "korean-img/fireplace.jpg",
-        "credit": "Klaus Mueller, CC BY-SA 2.0 de",
-        "src": "https://commons.wikimedia.org/wiki/File:Open_fireplace_with_icon.jpg"
-      },
-      {
-        "ko": "커피",
-        "en": "coffee",
-        "img": "korean-img/coffee.jpg",
-        "credit": "Bex Walton, CC BY 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg"
-      },
-      {
-        "ko": "마시다",
-        "en": "to drink",
-        "img": "korean-img/drink.jpg",
-        "credit": "Crisco 1492, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Glass_of_tea%2C_Yogyakarta.jpg"
-      },
-      {
-        "ko": "시간",
-        "en": "time, hour",
-        "img": "korean-img/clock.jpg",
-        "credit": "Christoph Braun, CC0",
-        "src": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg"
-      },
-      {
-        "ko": "얘기하다",
-        "en": "to talk, chat",
-        "img": "korean-img/conversation.jpg",
-        "credit": "Ananian, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg"
+        "word": "samedi",
+        "en": "Saturday",
+        "img": "korean-img/saturday.jpg",
+        "credit": "Polidoro da Caravaggio / Hendrik Goltzius, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Polidoro_da_Caravaggio_-_Saturnus-thumb.jpg",
+        "ko": "samedi"
       }
     ]
   },
