@@ -15,7 +15,11 @@ An auto-playing daily briefing for Kramer, modeled on the welcome-splash aesthet
 
 ## Reading order (2026-11-13)
 
-Content first, logistics after: cover with a hook, the story (one item read properly, with the case against), graph of the day (guess, then the reveal), AI frontier, the world (linked, with why it matters), argue with this, from your feeds, then calendar, wins, projects, ideas, word cloud, close. Order lives in `ORDER` in `index.html`. Goal behind it: a brief good enough to replace YouTube, The Economist, Reddit and Instagram. `hook`, `lead`, `graph`, `argue` show only when `_updated` is today.
+Content first, logistics after: cover with a hook, the daily Korean reading, the story (one item read properly, with the case against), AI frontier, the world (linked, with why it matters), argue with this, from your feeds, then calendar, wins, projects, ideas, word cloud, close. Order lives in `ORDER` in `index.html`. Goal behind it: a brief good enough to replace YouTube, The Economist, Reddit and Instagram. `hook`, `lead`, `argue` show only when `_updated` is today. The graph of the day (guess, then reveal) was removed 2026-12-18 at Kramer's request.
+
+## Daily Korean reading (2026-12-18)
+
+One 3-sentence Korean passage a day: at least 19 of 20 words he knows, one new word (rust underline). Tap any word for its meaning and grammar note, answer three true/false questions in English (saved per day in localStorage), Show translation, Listen (browser ko-KR voice). `build_briefing.py` picks `bank[(date - 2026-12-19) % 30]` from `scripts/build-tools/korean_reading/bank.json`; no model call. How the bank is written and checked: README in that folder.
 
 ## How it updates daily
 

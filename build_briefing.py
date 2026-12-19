@@ -38,6 +38,10 @@ PRIORITIES = REPO / "priorities.md"
 ARCHIVE    = REPO / "pastWork" / "priorities-archive-2026.md"   # wins live here since the Oct 2026 split
 TIMELINE   = REPO / "project-timeline.json"
 SERENDIPITY= REPO / "serendipity.json"
+# Daily Korean reading (Kramer, 2026-12-18): a fixed bank of 3-sentence passages, 19 of 20
+# words known plus one new word, built and checked in scripts/build-tools/korean_reading/.
+KOREAN_BANK = REPO / "scripts" / "build-tools" / "korean_reading" / "bank.json"
+KOREAN_START = date(2026, 12, 19)   # passage 1 runs this day, then one a day, cycling
 FEED       = HERE / "briefing-feed.json"
 OUT        = HERE / "briefing-data.js"
 SCHEDULES  = REPO / "knowledge" / "Berklee Courses" / "course-schedules"
@@ -226,6 +230,22 @@ def shorten(text, n=150):
     return text if len(text) <= n else text[:n - 1].rstrip() + "…"
 
 
+def load_korean(today):
+    """Today's passage: day N since KOREAN_START picks bank[N % len]. Missing bank -> None."""
+    try:
+        bank = json.loads(KOREAN_BANK.read_text(encoding="utf-8"))["passages"]
+    except Exception:
+        return None
+    if not bank:
+        return None
+    i = (today - KOREAN_START).days % len(bank)
+    p = dict(bank[i])
+    p.pop("_stats", None)
+    p["day"] = i + 1
+    p["of"] = len(bank)
+    return p
+
+
 def build(today):
     y_wins, wk_wins = load_wins(today)
     projects = load_projects(today)
@@ -270,7 +290,8 @@ def build(today):
         # the daily pieces only show on the day they were written, never a day late
         "hook": feed.get("hook") if fresh else None,
         "lead": feed.get("lead") if fresh else None,
-        "graph": feed.get("graph") if fresh else None,
+        # graph of the day removed 2026-12-18 (Kramer: the guess-and-click slide was useless)
+        "korean": load_korean(today),
         "argue": feed.get("argue") if fresh else None,
         "closeLine": feed.get("closeLine", "Open something. The drop is data."),
         "closeSub": feed.get("closeSub",
@@ -297,6 +318,7 @@ if __name__ == "__main__":
     print(f"  work-on picks  : {len(d['workOn'])}")
     print(f"  headlines      : {len(d['headlines'])}")
     print(f"  feed news      : {len(d['feedNews'])}")
+    print(f"  korean reading : {('#%d %s' % (d['korean']['n'], d['korean']['challenge']['ko'])) if d.get('korean') else 'none'}")
     print(f"  frontier items : {len((d.get('frontier') or {}).get('items', []))}")
     print(f"  channel videos : {len((d.get('channels') or {}).get('items', []))}")
     print(f"  word cloud     : {len(d['wordCloud'])}")

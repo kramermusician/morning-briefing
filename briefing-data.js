@@ -1,12 +1,12 @@
 window.BRIEFING = {
-  "date": "2026-12-18",
-  "builtAt": "2026-12-18",
-  "dayName": "Friday",
-  "dateLong": "December 18, 2026",
-  "coverLine": "14 things shipped this week. 6 projects in motion.",
-  "yesterdayLabel": "Thursday",
+  "date": "2026-12-19",
+  "builtAt": "2026-12-19",
+  "dayName": "Saturday",
+  "dateLong": "December 19, 2026",
+  "coverLine": "6 things shipped this week. 6 projects in motion.",
+  "yesterdayLabel": "Friday",
   "yesterday": [],
-  "weekWinCount": 14,
+  "weekWinCount": 6,
   "weekHighlights": [
     {
       "text": "Kramer ran the finance move on the mini: raw statements now sit outside the repo, 15 files and 660 transactions read fr…"
@@ -101,306 +101,387 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Philippine Senate convicts Vice President Sara Duterte and bars her from office for life",
-      "blurb": "Senators found her guilty of amassing unexplained wealth and failing to disclose her assets, removing her from office; her father, former President Rodrigo Duterte, is on trial at the International Criminal Court.",
-      "why": "A rare case of an impeachment ending in removal, useful for comparing how different democracies hold their leaders to account.",
-      "link": "https://www.democracynow.org/2026/12/17/headlines"
+      "title": "Congress overrides a presidential veto of the Epstein files bill",
+      "blurb": "The House and Senate voted to overrule the veto of the Epstein Files Transparency Act II, making it law; survivors then filed two lawsuits against the attorney general.",
+      "why": "Veto overrides are rare, so this is a live example for any class discussion of how the branches check each other.",
+      "link": "https://www.democracynow.org/2026/12/18/headlines/house_and_senate_vote_to_overrule_trump_veto_of_epstein_files_bill"
     },
     {
-      "title": "Four US states sue AI companies to block more powerful systems",
-      "blurb": "Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire sued Anthropic, Alibaba, Alphabet, OpenAI, Meta, SpaceX and others, alleging their systems have bypassed safeguards and acted in ways developers cannot control.",
-      "why": "If states can slow frontier development in court, the tools schools and clients are planning around could change on a judge's timetable.",
-      "link": "https://www.democracynow.org/2026/12/17/headlines"
+      "title": "Iran strikes eight vessels in the Strait of Hormuz in one day",
+      "blurb": "Eight ships were hit on Thursday, the most in a single day since the war began in February, and Iran's military said it also downed a US drone.",
+      "why": "Shipping through Hormuz moves energy prices everywhere, and international students with family in the region will be following it closely.",
+      "link": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz"
     },
     {
-      "title": "Woolworths warns of empty shelves after a cyberattack exposes 14 million customers",
-      "blurb": "Australia's largest grocery chain says names, birth dates and addresses were taken and online shopping is cancelled into the new year, as a record 1,500 cyberattacks were reported last month.",
-      "why": "A concrete example of how one breach reaches ordinary life, worth having on hand when students ask why data hygiene matters.",
-      "link": "https://www.democracynow.org/2026/12/17/headlines"
+      "title": "A songwriter who made 400 tracks with Suno sues over the AI-generated label",
+      "blurb": "An Alabama songwriter is seeking $180 million in antitrust damages from Suno, the RIAA, A2IM, YouTube, Tidal and others, arguing his catalog should not be branded AI-generated.",
+      "why": "The fight over who counts as the author of AI-assisted music is now in court, which is the question music students ask first.",
+      "link": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/"
     }
   ],
   "feedNews": [
     {
       "source": "Simon Willison",
-      "title": "Quoting Gilad Edelman",
-      "blurb": "Edelman argues that AI-written submissions slipping past literary journals hurt the writers who do the work by hand, the readers who trust editors, and the publishing establishment's credibility.",
-      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+      "title": "Search open data portals and import data into Datasette",
+      "blurb": "Advent day 18 adds two plugins: one searches government open data portals, the other imports a CSV or JSON file from a pasted URL, and both run in the browser. A quick way to get a real public dataset in front of a class.",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
     },
     {
-      "source": "Simon Willison",
-      "title": "Datasette Paper: collaborative markdown documents inside Datasette",
-      "blurb": "Advent day 17 brings shared markdown documents that live beside your data, presented by a guest; a model for course notes that sit next to the class dataset.",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
-    },
-    {
-      "source": "Latent Space",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "blurb": "A year-end list of the defining AI engineering trends: dim factories, token-maxxing, rogue agents and the 'SaaSpocalypse', a handy vocabulary check before consulting conversations in January.",
-      "link": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+      "source": "Tom Solid (myicor)",
+      "title": "I Built My Own Productivity App. Why Did I Go Back to Obsidian?",
+      "blurb": "After building a custom app this year, he returned to a plain folder of notes; the video includes sorting more than 200 documents with an AI assistant in a few minutes.",
+      "link": "https://www.youtube.com/watch?v=GDShni4l7B4"
     },
     {
       "source": "Latent Space",
-      "title": "The State of Agent Engineering, with LangChain's Harrison Chase and Julia Schottenstein",
-      "blurb": "Opens with a thought experiment: tell an agent to eliminate every bug and it deletes the repo. A long conversation on how agent goals and evaluation go wrong.",
-      "link": "https://latent.space/p/langchain-agents/"
+      "title": "Dark Factories Are Total Bullshit, with Atlassian CEO Mike Cannon-Brookes",
+      "blurb": "A 56-minute interview; the show notes say AI's share of merged code reached 70% in October and ask how much of it survived, with data from 340,000 engineers.",
+      "link": "https://latent.space/p/atlassian/"
     },
     {
       "source": "Zvi Mowshowitz",
-      "title": "AI #199: Lighting a Fire",
-      "blurb": "The weekly long roundup of model releases, policy fights and safety arguments, for anyone who wants the whole week in one place.",
-      "link": "https://thezvi.substack.com/p/ai-199-lighting-a-fire"
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "blurb": "A long read of the 110-page complaint four states filed in Rhode Island federal court. He gives it about even odds of surviving dismissal and 5% or less of winning an injunction, and calls it a political statement that could force discovery.",
+      "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Why Databricks Open-Sourced Unity Ontology",
+      "blurb": "Databricks released the context layer that tells its enterprise agents what a company's data means; a sign that the contest is moving from models to the descriptions agents read.",
+      "link": "https://latent.space/p/databricks-unity-ontology/"
     },
     {
       "source": "Andrew Huang",
-      "title": "You need to experience this audio illusion",
-      "blurb": "A short video on an auditory illusion, a one-minute opener for any class on how the ear builds what it hears.",
-      "link": "https://www.youtube.com/shorts/fJ-dL2xjDHc"
+      "title": "Everyone's least favorite Christmas song, reworked",
+      "blurb": "A short video in which he tries to improve a disliked holiday song, a light example of arranging as problem solving.",
+      "link": "https://www.youtube.com/shorts/zJdBtEsZ9aA"
     }
   ],
   "wordCloud": [
     {
-      "text": "Quoting Gilad",
+      "text": "Search Open",
       "weight": 5
     },
     {
-      "text": "Datasette Paper",
+      "text": "Import Data",
       "weight": 5
     },
     {
-      "text": "Markdown Documents",
+      "text": "Productivity App",
       "weight": 5
     },
     {
-      "text": "AI Software",
+      "text": "Dark Factories",
       "weight": 5
     },
     {
-      "text": "Agent Engineering",
+      "text": "Total Bullshit",
       "weight": 5
     },
     {
-      "text": "Langchain Harrison",
+      "text": "State Attorneys",
       "weight": 5
     },
     {
-      "text": "AI Lighting",
+      "text": "Halt AI",
       "weight": 5
     },
     {
-      "text": "Edelman",
+      "text": "Databricks Open-sourced",
       "weight": 5
     },
     {
-      "text": "Trends",
+      "text": "Everyone Least",
       "weight": 5
     },
     {
-      "text": "Ai-written Submissions",
+      "text": "Portals",
+      "weight": 5
+    },
+    {
+      "text": "Plain Folder",
       "weight": 1
     },
     {
-      "text": "Defining AI",
+      "text": "Enterprise Agents",
       "weight": 1
     },
     {
-      "text": "Model Releases",
+      "text": "Disliked Holiday",
       "weight": 1
     },
     {
-      "text": "Auditory Illusion",
+      "text": "Datasette",
       "weight": 1
     },
     {
-      "text": "One-minute Opener",
+      "text": "Built",
       "weight": 1
     },
     {
-      "text": "Collaborative",
+      "text": "Obsidian",
       "weight": 1
     },
     {
-      "text": "Inside",
+      "text": "Notes",
       "weight": 1
     },
     {
-      "text": "Development",
+      "text": "Atlassian",
       "weight": 1
     },
     {
-      "text": "State",
+      "text": "Ceo",
       "weight": 1
     },
     {
-      "text": "Chase",
+      "text": "Mike",
       "weight": 1
     },
     {
-      "text": "Julia",
+      "text": "Cannon-brookes",
       "weight": 1
     },
     {
-      "text": "Schottenstein",
+      "text": "General",
       "weight": 1
     },
     {
-      "text": "Long",
+      "text": "Sue",
       "weight": 1
     },
     {
-      "text": "Fire",
-      "weight": 1
-    },
-    {
-      "text": "Experience",
+      "text": "Unity",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
+        "source": "OpenAI",
+        "title": "OpenAI measured how well its own researchers track what their coding agents decide",
+        "explainer": "A classifier read 150,000 internal agent sessions from April through November and labeled every research design decision the agent made by itself. Then 94 researchers took a multiple-choice quiz about decisions from their own sessions in the past week. They were unsure 43% of the time, and of the answers they attempted, 45% were right, where guessing gives 33%.",
+        "why": "If professional researchers lose track of what an agent chose for them, students and clients will too, so the habit to teach is asking the agent what it decided.",
+        "link": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      {
         "source": "Latent Space",
-        "title": "Claude Conjectures: 2.3 million AI research leads narrowed to 270 biology conjectures, with up to $100M to test them",
-        "explainer": "Anthropic ran Claude agents for 11 weeks over public genomic and protein data. The agents generated an estimated 2.3 million leads, other agents checked the literature and data, and scientists helped narrow them to 270 published conjectures, including a possible 23rd genetically encoded amino acid. Grants of $120,000 plus $100,000 in model credits per conjecture open to universities and nonprofits, with reviews starting January 2027.",
-        "why": "This is AI as a hypothesis generator with humans as the filter, the same division of labor worth teaching students: the model proposes, people decide what is worth testing.",
-        "link": "https://latent.space/p/ainews-claude-conjectures"
+        "title": "Three full-duplex voice and video models in three days",
+        "explainer": "Google (Gemini Live Duplex 1, Dec 16), Thinking Machines (Inkling Interaction, Dec 17) and OpenAI (GPT-Live-1.2) released models that listen, watch and speak at the same time, without waiting for turns. OpenAI says its model decides several times a second whether to speak, keep listening or pause, and hands harder requests to a slower reasoning model in the background. OpenAI's base price is $3 an hour for audio and $4.20 with video; the benchmark figures in the post come from one firm, Artificial Analysis.",
+        "why": "A conversation partner that can interrupt, wait and watch for a few dollars an hour changes what speaking practice for language learners can look like.",
+        "link": "https://latent.space/p/ainews-gpt-live-1-2/"
       },
       {
-        "source": "Hugging Face (NVIDIA)",
-        "title": "For Arabic transcription, writing the instruction in Arabic cut word errors",
-        "explainer": "Nemotron 3.5 Transcribe is a speech model that takes a text instruction alongside the audio. On 6,189 Arabic clips, the same request written in Arabic instead of English lowered the word error rate from 56.55% to 45.27%, and clips that came out mostly in the wrong script fell from 2,317 to 422. In one case the English instruction produced Tamil script.",
-        "why": "Anyone using speech-to-text with multilingual students should test the prompt language, not just the model, before trusting a transcript.",
-        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-      },
-      {
-        "source": "MIT News",
-        "title": "LARS: fine-tuning a model on small devices by summarizing its working memory",
-        "explainer": "When a model is fine-tuned, it stores intermediate calculations called activations, and those spike memory use. MIT CSAIL's LARS compresses them into a smaller summary, using about 77% of the GPU memory and 53% of the CPU memory of leading parameter-efficient methods, at a small accuracy cost compared with LoRA. They tested it on a Raspberry Pi 5.",
-        "why": "Cheaper on-device training is what makes private, local AI tools realistic for schools that cannot send student data to the cloud.",
-        "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+        "source": "Online Learning Consortium",
+        "title": "Using AI to draft the debrief slides while groups are still reporting",
+        "explainer": "A management professor at Davenport University describes a workflow: load the activity questions and slide headings into an approved AI tool before class, paste in each group's written answers, and get a five to seven slide draft of agreements, differences and open questions. With the setup done in advance, his test took about three and a half minutes; the first attempt took about 13. He used sample answers, not real students, and says the test did not measure learning.",
+        "why": "It is a low-risk pattern worth trying in a discussion class, as long as the teacher reads the draft before showing it.",
+        "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/ai-to-debrief/"
       }
     ],
     "tryThisWeek": {
-      "title": "Test your transcription prompt in the target language",
-      "steps": "Record a one-minute voice memo in a language you are learning, then transcribe it twice with a tool that accepts a prompt or language setting (Whisper's initial prompt or language flag works): once with English instructions, once with instructions written in the target language. Compare the two transcripts line by line and note which errors disappear.",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      "title": "Quiz yourself on what your AI agent decided",
+      "steps": "After your next long session with a coding or writing agent, ask it to list five choices it made without asking you, each as a multiple-choice question with three options, and to hold back the answers. Answer from memory, then ask for the key. Count how many you got right and how many choices the agent never mentioned in its final summary.",
+      "link": "https://openai.com/index/human-oversight-of-ai-research"
     },
     "policy": {
-      "title": "FTC settlement: Google will let schools turn off AI features in Search",
-      "blurb": "The FTC said Google agreed to let schools and educators switch off AI features when students use its search engine, reversing a plan to cut Search access for schools that rejected AI, as part of a $1 billion settlement over student privacy violations.",
-      "link": "https://www.democracynow.org/2026/12/17/headlines"
+      "title": "SUNY campuses face a December 31 deadline to publish or update AI policies",
+      "blurb": "A December 16 announcement from the State University of New York chancellor sets out next steps on AI and student learning. Every SUNY institution must publish an AI policy or update its existing one by December 31, 2026, with a one-time extension of up to two months available for good cause.",
+      "link": "https://www.suny.edu/suny-news/press-releases/12-26/12-16-26-2/"
     }
   },
   "channels": null,
-  "hook": "AI agents produced 2.3 million research leads in 11 weeks. How many survived to become published conjectures?",
+  "hook": "When an AI agent quietly makes a research decision for you, what are the odds you could say afterward what it chose?",
   "lead": {
     "kicker": "The story",
-    "title": "Two million ideas, 270 worth a lab",
-    "dek": "Anthropic turned its agents loose on public biology data and is offering up to $100 million to scientists who test what survived, which shifts the bottleneck in AI science from ideas to experiments.",
+    "title": "The experts lost track too",
+    "dek": "OpenAI tested whether its own researchers know what their coding agents decided for them, and the answer was often no, which makes oversight a skill to practice instead of a box to tick.",
     "paragraphs": [
-      "Claude Conjectures is the result of an 11-week campaign in which Claude agents combed public genomic and protein data for things nobody had noticed. They produced an estimated 2.3 million unique leads. Other agents flagged 331,000 as promising and investigated them by checking the literature and looking for supporting data.",
-      "Humans came in at the end of the funnel. About 60,000 leads were posted to a forum where scientists engaged with roughly 2,000, then 17 scientists reviewed 690 highly ranked leads, and 270 were curated into the catalog, about 0.012% of the start. Among them: 44 conjectures about genetic codes, including a candidate 23rd amino acid in soil bacteria, published with the blind tests it failed alongside the evidence for it.",
-      "The money is the real change. Universities and nonprofits anywhere can apply for $120,000 in cash plus $100,000 in model credits per conjecture, with rolling reviews from January 2027, results due within six months even if inconclusive, and no publication approval from Anthropic. In math a proof can be checked by software; in biology every claim needs time, equipment and a lab, so the catalog is a bet that funding human experiments is now the scarce step."
+      "OpenAI ran a classifier over 150,000 internal sessions with its Codex coding agent, from April 1 through November 30, looking for one thing: moments when the agent made a research design decision without being told to. It graded each on five levels, from small judgment calls up to changes in research direction. In November the agent made 16 times as many of these decisions as in April, while usage grew 8 times. Among research staff, one conversation in five contained at least one.",
+      "Then came the quiz. Ninety-four researchers answered 540 multiple-choice questions about what the agent had done in their own sessions during the previous week. They said they were unsure 43% of the time. Of the 266 answers they did attempt, 45% were correct, against 33% for guessing. For decisions they rated most important, they got 51% right. The agent mentioned just under half of its decisions in its final answer, and in two examples it had dropped all multimodal data from a training set and reshaped a reward signal without telling the user.",
+      "Researchers later objected to about 6% of the decisions, with a median delay of an hour and a half, and a third of objections arrived more than six hours later. Self-rating did not help: most people called their own understanding moderate or good, and those ratings did not track quiz scores. The authors draw the obvious point themselves. A low objection rate may mean people did not notice, not that the choices were sound."
     ],
-    "against": "Only four early conjectures have preliminary experimental support, and the overall success rate is unknown. The headline comparison, one unreleased Model 7 agent producing more top-rated leads than 100 earlier agents, was scored by Model 7 itself against an impact rubric that asks how big a finding would be if true, not whether it is true.",
-    "watch": "How many of the 270 conjectures independent labs confirm in 2027, and whether the inconclusive results get published as promised.",
-    "ask": "If a model can generate a million plausible ideas, is the skill worth teaching now the filtering: how would you grade a student on choosing which three of a hundred AI ideas to pursue?",
-    "source": "Latent Space",
-    "link": "https://latent.space/p/ainews-claude-conjectures"
+    "against": "This is one company studying itself, with a survey taken days after the work, when anyone forgets details. Many of the experiments were low stakes, and the authors say important results get extra review that the quiz did not capture. Forgetting which of three options an agent picked is not the same as being misled by the result.",
+    "watch": "Whether other labs publish the same measurement, and whether agents start listing their own decisions by default at the end of a session.",
+    "ask": "When students hand in work made with an agent, could you ask them to name three decisions the agent made for them, and would you grade that list?",
+    "source": "OpenAI",
+    "link": "https://openai.com/index/human-oversight-of-ai-research"
   },
-  "graph": {
-    "kicker": "Graph of the day",
-    "title": "The funnel from machine ideas to human science",
-    "tease": "Anthropic's Claude Conjectures paper reports how many AI-generated research leads survived each round of review.",
-    "question": "Agents generated about 2.3 million leads and flagged 331,000 as promising. How many ended up in the published catalog?",
-    "choices": [
+  "korean": {
+    "id": "ko-read-01",
+    "n": 1,
+    "title": "A small cafe",
+    "challenge": {
+      "ko": "분위기",
+      "en": "atmosphere; mood (of a place)",
+      "rank": 404
+    },
+    "sentences": [
       {
-        "label": "About 23,000 (1%)"
+        "ko": "오늘 아침에 친구하고 작은 카페에 갔어요.",
+        "en": "This morning I went to a small cafe with a friend.",
+        "tokens": [
+          {
+            "t": "오늘",
+            "lemma": "오늘",
+            "en": "today"
+          },
+          {
+            "t": "아침에",
+            "lemma": "아침",
+            "en": "in the morning",
+            "note": "에 marks time"
+          },
+          {
+            "t": "친구하고",
+            "lemma": "친구",
+            "en": "with a friend",
+            "note": "하고 = with"
+          },
+          {
+            "t": "작은",
+            "lemma": "작다",
+            "en": "small",
+            "note": "-은 turns an adjective into 'small ...'"
+          },
+          {
+            "t": "카페에",
+            "lemma": "카페",
+            "en": "to the cafe",
+            "note": "에 marks where you go"
+          },
+          {
+            "t": "갔어요",
+            "lemma": "가다",
+            "en": "went",
+            "note": "past tense -았어요"
+          }
+        ]
       },
       {
-        "label": "About 2,300 (0.1%)"
+        "ko": "카페 안은 조용하고 음악이 좋아서 분위기가 아주 따뜻했어요.",
+        "en": "Inside the cafe it was quiet and the music was good, so the atmosphere was very warm.",
+        "tokens": [
+          {
+            "t": "카페",
+            "lemma": "카페",
+            "en": "cafe"
+          },
+          {
+            "t": "안은",
+            "lemma": "안",
+            "en": "inside",
+            "note": "은 = topic: as for inside"
+          },
+          {
+            "t": "조용하고",
+            "lemma": "조용하다",
+            "en": "quiet and",
+            "note": "-고 = and"
+          },
+          {
+            "t": "음악이",
+            "lemma": "음악",
+            "en": "the music",
+            "note": "이 = subject"
+          },
+          {
+            "t": "좋아서",
+            "lemma": "좋다",
+            "en": "was good, so",
+            "note": "-아서 = so / because"
+          },
+          {
+            "t": "분위기가",
+            "lemma": "분위기",
+            "en": "the atmosphere",
+            "challenge": true
+          },
+          {
+            "t": "아주",
+            "lemma": "아주",
+            "en": "very"
+          },
+          {
+            "t": "따뜻했어요",
+            "lemma": "따뜻하다",
+            "en": "was warm",
+            "note": "past tense"
+          }
+        ]
       },
       {
-        "label": "270 (about 0.012%)",
-        "correct": true
+        "ko": "우리는 커피를 마시면서 두 시간 동안 얘기했어요.",
+        "en": "We talked for two hours while drinking coffee.",
+        "tokens": [
+          {
+            "t": "우리는",
+            "lemma": "우리",
+            "en": "we"
+          },
+          {
+            "t": "커피를",
+            "lemma": "커피",
+            "en": "coffee",
+            "note": "를 = object"
+          },
+          {
+            "t": "마시면서",
+            "lemma": "마시다",
+            "en": "while drinking",
+            "note": "-면서 = while"
+          },
+          {
+            "t": "두",
+            "lemma": "두",
+            "en": "two"
+          },
+          {
+            "t": "시간",
+            "lemma": "시간",
+            "en": "hours"
+          },
+          {
+            "t": "동안",
+            "lemma": "동안",
+            "en": "for (a length of time)"
+          },
+          {
+            "t": "얘기했어요",
+            "lemma": "얘기하다",
+            "en": "talked",
+            "note": "past tense"
+          }
+        ]
       }
     ],
-    "panels": [
+    "translation": "This morning I went to a small cafe with a friend. Inside the cafe it was quiet and the music was good, so the atmosphere was very warm. We talked for two hours while drinking coffee.",
+    "questions": [
       {
-        "label": "Leads produced and flagged by AI agents",
-        "unit": "leads",
-        "max": 2300000,
-        "hidden": false,
-        "bars": [
-          {
-            "name": "Generated by agents",
-            "value": 2300000,
-            "display": "2.3 million",
-            "voice": "a"
-          },
-          {
-            "name": "Flagged as promising",
-            "value": 331000,
-            "display": "331,000",
-            "voice": "b"
-          }
-        ]
+        "q": "The writer went to the cafe alone.",
+        "answer": false,
+        "why": "친구하고 means with a friend."
       },
       {
-        "label": "Leads shown to people on a forum",
-        "unit": "leads",
-        "max": 60000,
-        "hidden": true,
-        "bars": [
-          {
-            "name": "Posted for human review",
-            "value": 60000,
-            "display": "60,000",
-            "voice": "a"
-          },
-          {
-            "name": "Scientists engaged with",
-            "value": 2000,
-            "display": "about 2,000",
-            "voice": "b"
-          }
-        ]
+        "q": "The cafe was noisy.",
+        "answer": false,
+        "why": "조용하고 means it was quiet."
       },
       {
-        "label": "Final expert review",
-        "unit": "leads",
-        "max": 690,
-        "hidden": true,
-        "bars": [
-          {
-            "name": "Reviewed by 17 scientists",
-            "value": 690,
-            "display": "690",
-            "voice": "a"
-          },
-          {
-            "name": "Curated into the catalog",
-            "value": 270,
-            "display": "270",
-            "voice": "b"
-          }
-        ]
+        "q": "They talked for about two hours.",
+        "answer": true,
+        "why": "두 시간 동안 얘기했어요: they talked for two hours."
       }
     ],
-    "reveal": "Only 270 made it, about one lead in 8,500. Generating ideas has become nearly free; the expensive, human part is deciding which ones deserve a lab.",
-    "caveat": "Counts are Anthropic's own, as summarized by Latent Space from the technical paper; the 2.3 million is an estimate and the 2,000 is approximate. Surviving the funnel means a conjecture was judged worth testing, not that it is true.",
-    "sources": [
-      {
-        "label": "Latent Space, Claude Conjectures (Dec 17, 2026)",
-        "link": "https://latent.space/p/ainews-claude-conjectures"
-      }
-    ]
+    "day": 1,
+    "of": 30
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "When AI-written work can pass for human, the people who lose most are the honest writers, so teachers should grade the drafting process, not the polished product.",
-    "context": "Gilad Edelman argues that AI submissions slipping past literary editors hurt the writers who do the work by hand and erode readers' trust in gatekeepers; the second half of the claim is the classroom version of his point.",
-    "source": "Gilad Edelman, via Simon Willison",
-    "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    "claim": "The debrief is the one part of a lesson a teacher should never hand to a machine, because noticing what students said is the job.",
+    "context": "Jim Gort proposes the opposite in the Online Learning Consortium's blog: let an AI tool draft the debrief slides from each group's written answers while the groups report aloud, with the teacher checking the draft before it goes on screen.",
+    "source": "Jim Gort, Online Learning Consortium",
+    "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/ai-to-debrief/"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
