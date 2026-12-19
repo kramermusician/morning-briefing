@@ -91,7 +91,7 @@
   }
   .card .pname{font-family:Georgia,serif;font-size:clamp(17px,1.8vw,22px);color:var(--ink);display:flex;align-items:center;gap:.55em;}
   .card .pstat{font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin:.45rem 0 .55rem;}
-  .card .pnext{font-size:clamp(13px,1.4vw,15.5px);color:var(--slate);line-height:1.4;}
+  .card .pnext{font-size:clamp(13px,1.4vw,15.5px);color:var(--slate);line-height:1.4;overflow-wrap:anywhere;}
   .sdot{width:11px;height:11px;border-radius:50%;flex:none;}
 
   /* agenda / calendar rows */
@@ -187,6 +187,20 @@
   .kr-trans{display:none;max-width:60ch;font-family:Georgia,serif;font-size:clamp(16px,1.8vw,21px);line-height:1.5;color:var(--ink);border-left:3px solid var(--sage);padding-left:1rem;margin-top:.9rem;}
   .kr-trans.on{display:block;animation:rise .6s ease forwards;}
 
+  /* picture words (2026-12-19): ten Wikipedia images, word shown before the passage, held back after it */
+  .kp{align-items:center;text-align:center;}
+  .kp .kicker{align-self:flex-start;}
+  .kp-fig{margin:0;flex:0 1 auto;min-height:0;display:flex;justify-content:center;}
+  .kp-fig img{display:block;max-width:min(82vw,1100px);max-height:56vh;width:auto;height:auto;border-radius:10px;box-shadow:0 10px 34px rgba(40,50,56,.22);background:#fff;}
+  .kp-word{font-size:clamp(40px,7vw,92px);line-height:1.15;color:var(--ink);margin:.35em 0 0;}
+  .kp-en{font-family:Georgia,serif;font-style:italic;font-size:clamp(16px,2vw,24px);color:var(--ocean);margin-top:.1em;min-height:1.4em;}
+  .kp-credit{margin-top:.7rem;font-size:10px;letter-spacing:.06em;color:var(--slate);opacity:.75;max-width:80vw;}
+  .kp-credit a{color:inherit;}
+  /* held-back state keeps the word's space, so the picture does not jump on the reveal */
+  .kp-hide .kp-word{visibility:hidden;}
+  .kp-ask{display:none;font-family:inherit;font-style:normal;font-size:clamp(12px,1.3vw,15px);letter-spacing:.2em;text-transform:uppercase;color:var(--rust);}
+  .kp-hide .kp-ask{display:inline;} .kp-hide .kp-ans{display:none;}
+
   /* argue with this */
   .claim{font-family:Georgia,serif;font-size:clamp(26px,3.8vw,50px);line-height:1.15;color:var(--ink);max-width:28ch;}
   .sides{display:flex;gap:.8rem;margin-top:1.4rem;}
@@ -229,7 +243,19 @@
 
 <script src="briefing-data.js" onerror="document.body.classList.add('nodata')"></script>
 <script>
+/* Private slides (2026-12-19): health, career and the daily podcast live on the mini, never in this
+   public repo. On Kramer's tailnet the script below loads them; anywhere else it fails or times out
+   and the page builds with the public slides only. */
 (function(){
+  let started = false;
+  const go = () => { if (!started){ started = true; startBriefing(); } };
+  const s = document.createElement('script');
+  s.src = 'https://kramos-mini.tailb33b8c.ts.net:8726/private-data.js?d=' + Date.now();
+  s.onload = go; s.onerror = go;
+  setTimeout(go, 2500);
+  document.head.appendChild(s);
+})();
+function startBriefing(){
   const B = window.BRIEFING;
   if (!B){ document.body.classList.add('nodata'); return; }
 
@@ -308,22 +334,27 @@
     </div>
   `, 'week');
 
-  // 4. projects
-  if (B.projects && B.projects.length){
+  // 4. priorities (2026-12-19: P1s and the freshest P2s from priorities.md replace the project board)
+  const PR = B.priorities;
+  const prCard = (p,i,col,base) => `<div class="card reveal" style="animation-delay:${base+i*.09}s">
+      <div class="pname"><span class="sdot" style="background:${p.stale?RUST:col}"></span>${esc(p.title)}</div>
+      ${p.stale?`<div class="pstat" style="color:${RUST}">quiet ${esc(p.age)} days</div>`:''}
+      ${p.next?`<div class="pnext"${p.stale?'':' style="margin-top:.45rem"'}>${esc(p.next)}</div>`:''}
+    </div>`;
+  if (PR && PR.p1 && PR.p1.length){
     add(`
-      <div class="kicker"><span class="dot"></span>The big rocks</div>
-      <h1>Where the projects stand.</h1>
-      <div class="board">
-        ${B.projects.map((p,i)=>{
-          const col = statusColor[p.status] || SLATE;
-          return `<div class="card reveal" style="animation-delay:${.2+i*.09}s">
-            <div class="pname"><span class="sdot" style="background:${col}"></span>${esc(p.name)}</div>
-            <div class="pstat" style="color:${col}">${esc((p.status||'').replace('-',' '))}</div>
-            <div class="pnext"><strong style="color:var(--ink);font-weight:600">Next:</strong> ${esc(p.next)}</div>
-          </div>`;
-        }).join('')}
-      </div>
-    `, 'projects');
+      <div class="kicker"><span class="dot"></span>P1 &middot; this week</div>
+      <h1>What has to move.</h1>
+      <div class="board">${PR.p1.map((p,i)=>prCard(p,i,OCEAN,.2)).join('')}</div>
+    `, 'p1');
+  }
+  if (PR && PR.p2 && PR.p2.length){
+    add(`
+      <div class="kicker"><span class="dot"></span>P2 &middot; this month</div>
+      <h1>On deck.</h1>
+      <div class="board">${PR.p2.map((p,i)=>prCard(p,i,SAGE,.2)).join('')}</div>
+      <div class="nsource reveal" style="animation-delay:1s;margin-top:1.2rem">The ${esc(PR.p2.length)} touched most recently, of ${esc(PR.p2Total)} open P2s.</div>
+    `, 'p2');
   }
 
   // 5. today
@@ -512,6 +543,20 @@
     `, 'korean');
   }
 
+  // picture words: ten words from today's passage, each with a Wikipedia image. Before the
+  // passage the word sits under its picture; after it the picture comes first and a tap shows the word.
+  const KP = (K && K.pictures) || [];
+  const kpSlide = (w, i, quiz) => `
+      <div class="kicker"><span class="dot"></span>${quiz ? 'What was the word?' : 'Picture words'} &middot; ${i+1} of ${KP.length}</div>
+      <figure class="kp-fig"><img src="${esc(w.img)}" alt=""></figure>
+      <div class="kp-word kr">${esc(w.ko)}</div>
+      <div class="kp-en">${quiz ? `<span class="kp-ans">${esc(w.en)}</span><span class="kp-ask">Say it, then tap</span>` : ''}</div>
+      <div class="kp-credit">Image: ${esc(w.credit)}, via <a href="${esc(w.src)}" target="_blank" rel="noopener">Wikimedia Commons</a></div>`;
+  if (K && K.sentences && K.sentences.length){
+    KP.forEach((w,i) => add(kpSlide(w,i,false), 'kpic'));
+    KP.forEach((w,i) => add(kpSlide(w,i,true), 'krev'));
+  }
+
   // argue with this: take a side before you read the piece
   const A = B.argue;
   if (A && A.claim){
@@ -524,8 +569,49 @@
     `, 'argue');
   }
 
+  // private slides: only when the tailnet answered with today's date
+  const P = window.BRIEFING_PRIVATE;
+  if (P && P.date === B.date){
+    const src = (h)=> h.link?`<div class="srcline reveal" style="animation-delay:.9s"><a href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.source||'Read the source')} &rarr;</a></div>`:'';
+    if (P.podcast && P.podcast.url){
+      add(`
+        <div class="kicker"><span class="dot"></span>Listen &middot; ${esc(Math.round(P.podcast.minutes||10))} minutes</div>
+        <h1>${esc(P.podcast.title||'Today, out loud.')}</h1>
+        <p class="fr-ex reveal" style="animation-delay:.2s;max-width:760px">The whole briefing as a short show: the story, the world, your health finding and your career finding.</p>
+        <audio class="reveal" style="animation-delay:.35s;width:min(640px,100%);margin-top:1.4rem" controls preload="none" src="${esc(P.podcast.url)}"></audio>
+      `, 'listen');
+    }
+    const H = P.health;
+    if (H && H.title){
+      add(`
+        <div class="kicker"><span class="dot"></span>Health &middot; ${esc(H.track||'research')}</div>
+        <h1>${esc(H.title)}</h1>
+        <div class="news">
+          <div class="nrow reveal" style="animation-delay:.2s"><div class="nsource">What they found</div><div class="fr-ex">${esc(H.finding)}</div>${H.study?`<div class="nblurb" style="margin-top:.3rem">${esc(H.study)}</div>`:''}</div>
+          ${H.forYou?`<div class="nrow reveal" style="animation-delay:.35s"><div class="nsource">For you</div><div class="fr-ex">${esc(H.forYou)}</div></div>`:''}
+          ${H.caveat?`<div class="nrow reveal" style="animation-delay:.5s"><div class="nsource">The limit</div><div class="fr-why">${esc(H.caveat)}</div></div>`:''}
+        </div>
+        ${H.tryToday?`<div class="fr-try reveal" style="animation-delay:.65s"><div class="pverb">Try today</div><div class="nblurb">${esc(H.tryToday)}</div></div>`:''}
+        ${src(H)}
+      `, 'health');
+    }
+    const C = P.career;
+    if (C && C.title){
+      add(`
+        <div class="kicker"><span class="dot"></span>Career &middot; ${esc(C.track||'research')}</div>
+        <h1>${esc(C.title)}</h1>
+        <div class="news">
+          <div class="nrow reveal" style="animation-delay:.2s"><div class="nsource">What the research says</div><div class="fr-ex">${esc(C.finding)}</div></div>
+          ${C.forYou?`<div class="nrow reveal" style="animation-delay:.35s"><div class="nsource">For you</div><div class="fr-ex">${esc(C.forYou)}</div></div>`:''}
+        </div>
+        ${C.move?`<div class="fr-try reveal" style="animation-delay:.5s"><div class="pverb">One move this week</div><div class="nblurb">${esc(C.move)}</div></div>`:''}
+        ${src(C)}
+      `, 'career');
+    }
+  }
+
   // reading order: the things worth your attention first, your own logistics after
-  const ORDER = ['cover','korean','lead','frontier','channels','world','argue','feeds','today','twoWeeks','yesterday','week','projects','workOn','cloud','close'];
+  const ORDER = ['cover','listen','kpic','korean','krev','lead','frontier','channels','world','argue','health','career','feeds','today','twoWeeks','yesterday','week','p1','p2','workOn','cloud','close'];
   {
     const idx = slides.map((_,i)=>i).sort((a,b)=>{
       const ra = ORDER.indexOf(slideIds[a]), rb = ORDER.indexOf(slideIds[b]);
@@ -540,7 +626,9 @@
   const dotsBar = document.getElementById('dots');
   const els = slides.map((html,i)=>{
     const d = document.createElement('section');
-    d.className = 'slide' + (['frontier','channels','lead','korean'].includes(slideIds[i]) ? ' scroll' : ''); d.innerHTML = html;
+    d.className = 'slide' + (['frontier','channels','lead','korean','health','career'].includes(slideIds[i]) ? ' scroll' : '') + (/^k(pic|rev)$/.test(slideIds[i]) ? ' kp' : ''); d.innerHTML = html;
+    // a reveal slide starts with its word held back every time you land on it
+    if (slideIds[i] === 'krev') d._enter = () => d.classList.add('kp-hide');
     deck.appendChild(d);
     const pd = document.createElement('span'); pd.className='pd'; dotsBar.appendChild(pd);
     return d;
@@ -637,7 +725,11 @@
     prog.style.width = ((n+1)/els.length*100) + '%';
     cur = n;
   }
-  function next(){ if (cur < els.length-1) show(cur+1); }
+  function next(){
+    const el = els[cur];
+    if (el && el.classList.contains('kp-hide')){ el.classList.remove('kp-hide'); return; }  // first tap shows the word
+    if (cur < els.length-1) show(cur+1);
+  }
   function prev(){ if (cur > 0) show(cur-1); }
   function restart(){ show(0); }
 
@@ -649,7 +741,7 @@
 
   // tap right two-thirds = next, left third = back (mobile-friendly).
   // Ignore taps on links/buttons so they open instead of advancing.
-  const isInteractive = t => t && t.closest && t.closest('a,button,input,textarea,select');
+  const isInteractive = t => t && t.closest && t.closest('a,button,input,textarea,select,audio');
   // click, not pointerdown: a scroll on the long slides must not count as a tap
   addEventListener('click', e=>{
     if (isInteractive(e.target)) return;
@@ -673,7 +765,7 @@
   const jump = () => { const k = slideIds.indexOf(location.hash.slice(1)); show(k >= 0 ? k : 0); };
   addEventListener('hashchange', jump);
   jump();
-})();
+}
 </script>
 </body>
 </html>

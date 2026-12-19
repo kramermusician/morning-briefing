@@ -6,7 +6,7 @@ An auto-playing daily briefing for Kramer, modeled on the welcome-splash aesthet
 1. **Good morning** — date, day, one-line state of things
 2. **Yesterday's wins** — what got done while you were away
 3. **This week** — big count + top highlights
-4. **The big rocks** — project status board (color-coded, with the next step on each)
+4. **P1 and On deck** — every P1 and the six most recently touched P2s from `priorities.md` (replaced the project board 2026-12-19)
 5. **Today** — today's calendar
 6. **Next two weeks** — upcoming appointments (daily language-habit blocks filtered out)
 7. **What to work on** — two ideas pulled from the dashboard's Serendipity engine
@@ -17,9 +17,38 @@ An auto-playing daily briefing for Kramer, modeled on the welcome-splash aesthet
 
 Content first, logistics after: cover with a hook, the daily Korean reading, the story (one item read properly, with the case against), AI frontier, the world (linked, with why it matters), argue with this, from your feeds, then calendar, wins, projects, ideas, word cloud, close. Order lives in `ORDER` in `index.html`. Goal behind it: a brief good enough to replace YouTube, The Economist, Reddit and Instagram. `hook`, `lead`, `argue` show only when `_updated` is today. The graph of the day (guess, then reveal) was removed 2026-12-18 at Kramer's request.
 
+## Private slides: health, career, podcast (2026-12-19)
+
+On Kramer's tailnet the page also shows a Listen slide (10-minute podcast), a Health research slide and a
+Career research slide. They are never in this repo: `index.html` loads them from the mini
+(`https://kramos-mini.tailb33b8c.ts.net:8726/private-data.js`, tailnet only) and waits 2.5 s; anywhere
+else they are simply absent. Built by `scripts/utilities/briefing_private/` (README there). Never put
+private content in this folder: `deploy.sh` runs `git add -A` into a public repo.
+
+## P1 and P2 slides (2026-12-19)
+
+Kramer stopped using `project-timeline.json`, so the project board is gone. `load_priorities()` in
+`build_briefing.py` reads `## P1` and `## Open Items` of `priorities.md`: every P1, and the six P2s with
+the newest `touched` (else `added`) stamp, with a count of the rest. Each card is a short title and the
+next step (else the done-when). A P1 untouched 14 days, or a P2 untouched 45, shows "quiet N days" in rust.
+
+This repo is public, so the loader drops the Finance subsection, any item naming someone on a course
+roster (`~/Dropbox/KRAMOS/people/<course>/`), and anything health, money, privacy or journal shaped
+(`SENSITIVE_RE`), and turns backticked paths into plain words ("the file", "the README").
+Slide ids `p1` and `p2` in `ORDER`; `#p1` opens straight on it.
+
 ## Daily Korean reading (2026-12-18)
 
 One 3-sentence Korean passage a day: at least 19 of 20 words he knows, one new word (rust underline). Tap any word for its meaning and grammar note, answer three true/false questions in English (saved per day in localStorage), Show translation, Listen (browser ko-KR voice). `build_briefing.py` picks `bank[(date - 2026-12-19) % 30]` from `scripts/build-tools/korean_reading/bank.json`; no model call. How the bank is written and checked: README in that folder.
+
+## Picture words (2026-12-19)
+
+Ten words from the day's passage, each with a Wikipedia image. Ten slides before the passage show the
+picture with its Korean word; ten slides after it show the same pictures with the word held back
+(first tap shows the word and its English, second tap moves on). Slide ids `kpic` and `krev` in `ORDER`.
+Words and images come from `scripts/build-tools/korean_reading/images.json`; the image files live here in
+`korean-img/` (178 JPEGs, 19 MB, all freely licensed, credit line on every slide) and are published with the site.
+No pictures for a passage means no picture slides; the passage still shows.
 
 ## How it updates daily
 
@@ -29,7 +58,7 @@ which `index.html` reads. Sources:
 | Slide | Source | Auto? |
 |-------|--------|-------|
 | Wins (yesterday + week) | `priorities.md` → "Recently Accomplished" | yes |
-| Project board | `project-timeline.json` | yes |
+| P1 / P2 | `priorities.md` (P1 and Open Items only) | yes |
 | What to work on | `serendipity.json` | yes |
 | Today's calendar | `briefing-feed.json` → `today` | needs a session |
 | Next two weeks | `briefing-feed.json` → `twoWeeks` | needs a session |
@@ -78,5 +107,5 @@ Pipeline:
 Run **`/briefing`** (or ask Larry to "refresh my morning briefing"). It pulls the
 curated feeds (Nellie), today's calendar (Cadence), and three headlines (Pax),
 rewrites `briefing-feed.json`, reruns the builder, and opens the page. This is the
-single, manual path — there is no unattended job. If you want it on your phone
-afterward, run `deploy.sh`.
+manual path. Since 2026-11-13 `scripts/utilities/daily_briefing.sh` also runs it unattended every
+morning on the mini (live by about 5:30, then the private side, then one Slack ping).

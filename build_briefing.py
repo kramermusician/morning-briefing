@@ -6,7 +6,7 @@ Re-derives briefing-data.js every run from Kramer's live KRAMOS files so the
 auto-playing slideshow (index.html) shows fresh info each morning:
 
   - wins (yesterday + this week)  <-  priorities.md  "Recently Accomplished"
-  - project status board          <-  project-timeline.json
+  - P1s + top P2s                   <-  priorities.md (filtered for the public site)
   - two "what to work on" picks    <-  serendipity.json
   - today's calendar + 3 headlines <-  briefing-feed.json (the live external bits)
 
@@ -36,7 +36,7 @@ REPO = _find_repo(HERE)
 
 PRIORITIES = REPO / "priorities.md"
 ARCHIVE    = REPO / "pastWork" / "priorities-archive-2026.md"   # wins live here since the Oct 2026 split
-TIMELINE   = REPO / "project-timeline.json"
+PEOPLE_DIR = Path.home() / "Dropbox" / "KRAMOS" / "people"
 SERENDIPITY= REPO / "serendipity.json"
 # Daily Korean reading (Kramer, 2026-12-18): a fixed bank of 3-sentence passages, 19 of 20
 # words known plus one new word, built and checked in scripts/build-tools/korean_reading/.
@@ -133,27 +133,115 @@ def load_wins(today):
     return y, wk
 
 
-def load_projects(today):
-    if not TIMELINE.exists():
-        return []
-    data = json.loads(TIMELINE.read_text(encoding="utf-8"))
-    out = []
-    for p in data.get("projects", []):
-        if p.get("status") == "done":
+# P1s and P2s (Kramer, 2026-12-19: replaces the project-timeline board, which went stale).
+# The site is a PUBLIC repo, so this reads only "## P1" and "## Open Items" of priorities.md,
+# skips the Finance subsection, any item naming a student on a course roster, and anything
+# health or money shaped; it shows a short title and the next step, never paths.
+SKIP_SUBSECTIONS = {"finance"}
+SENSITIVE_RE = re.compile(r"dental|diabet|dexcom|glucose|blood sugar|insulin|doctor|health|weight|"
+                          r"finance|fidelity|bofa|venmo|apple card|403\(b\)|portfolio|liabilit|loan|"
+                          r"tax|bank|keel|ledger|privacy|filevault|password|secret|journal", re.I)
+P2_SHOWN = 6
+
+
+def _roster_names():
+    names = set()
+    if PEOPLE_DIR.exists():
+        for d in PEOPLE_DIR.iterdir():
+            if d.is_dir() and d.name != "attachments":
+                for f in d.glob("*.md"):
+                    for part in f.stem.split("-"):
+                        if len(part) > 2:
+                            names.add(part.lower())
+    return names
+
+
+def _span_word(m):
+    """A backticked path or command becomes a plain word: the README, the script, the file."""
+    t = m.group(1).strip()
+    last = t.rstrip("/").split("/")[-1].split(" ")[-1]
+    if "readme" in last.lower(): return "the README"
+    if t.endswith("/"): return "the folder"
+    if re.search(r"\.(sh|py|js|gs)$", last): return "the script"
+    if "." in last: return "the file"
+    return last
+
+
+def _clean(text):
+    text = re.sub(r"<!--.*?-->", "", text)
+    text = re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]", r"\1", text)
+    text = re.sub(r"\[\[([^\]]*)\]\]", r"\1", text)
+    # paths and commands stay off the site: a backticked span shrinks to its last path piece
+    text = re.sub(r"`([^`]*)`", _span_word, text)
+    text = text.replace("**", "")
+    text = re.sub(r"\(\s*[,;]?\s*\)", "", text)
+    text = re.sub(r"\s+([,.;:])", r"\1", text)
+    return re.sub(r"\s{2,}", " ", text).strip()
+
+
+def _title(text):
+    m = re.match(r"(.+?)(?::\s|\.\s|$)", text)
+    t = (m.group(1) if m else text).strip()
+    if len(t) <= 12:                                           # "LENS 101: 12 more ..." needs the rest
+        m = re.match(r"(.+?)(?:\.\s|$)", text); t = m.group(1).strip()
+    # drop asides like "(Theo)" or "(macOS security policy ...)"; keep short ones like "(Thu Jan 21)"
+    t = re.sub(r"\s*\(([^)]*)\)", lambda m: m.group(0) if len(m.group(1)) <= 14 and re.search(r"\d", m.group(1)) else "", t)
+    t = re.sub(r"\s*\([^)]*$", "", t)                          # an aside cut open by the colon
+    return trim(t, 60)
+
+
+def _next(text):
+    m = re.search(r"\bNext(?: step)?s?:\s*(.+?)(?:\.\s|\.$|$)", text)
+    if not m:
+        m = re.search(r"\bDone when\s+(.+?)(?:\.\s|\.$|$)", text)
+        return ("Done when " + trim(m.group(1), 120)) if m else ""
+    return trim(m.group(1)[0].upper() + m.group(1)[1:], 120)
+
+
+def trim(t, n):
+    t = t.strip().rstrip(",;:")
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def _stamp(line, key):
+    m = re.search(r"<!--%s:(\d{4}-\d{2}-\d{2})-->" % key, line)
+    return datetime.strptime(m.group(1), "%Y-%m-%d").date() if m else None
+
+
+def load_priorities(today):
+    if not PRIORITIES.exists():
+        return {"p1": [], "p2": [], "p2Total": 0}
+    roster = _roster_names()
+    section = sub = ""
+    p1, p2 = [], []
+    for line in PRIORITIES.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = line[3:].lower(); sub = ""; continue
+        if line.startswith("### "):
+            sub = line[4:].strip().lower(); continue
+        if not line.startswith("- [ ]"):
             continue
-        if p.get("archived"):
+        if not (section.startswith("p1") or section.startswith("open items")):
             continue
-        if is_term_over(p.get("name", ""), today):
+        tier = "p1" if "<!--p1-->" in line else "p2" if "<!--p2-->" in line else None
+        if not tier or sub in SKIP_SUBSECTIONS:
             continue
-        todo = [t for t in p.get("tasks", []) if not t.get("done")]
-        nxt = todo[0]["label"] if todo else "Define the next step"
-        out.append({"name": p.get("name", "?"),
-                    "status": p.get("status", "on-track"),
-                    "next": nxt})
-    # surface at-risk first, then on-track, paused last
-    order = {"blocked": 0, "at-risk": 1, "on-track": 2, "paused": 3}
-    out.sort(key=lambda p: order.get(p["status"], 2))
-    return out
+        raw = line[5:]
+        words = set(re.findall(r"[a-z]+", re.sub(r"<!--.*?-->", "", raw).lower()))
+        if words & roster or SENSITIVE_RE.search(raw):
+            continue
+        text = _clean(raw)
+        touched = _stamp(line, "touched") or _stamp(line, "added")
+        item = {"title": _title(text), "next": _next(text),
+                "age": (today - touched).days if touched else None, "_t": touched or date.min}
+        (p1 if tier == "p1" else p2).append(item)
+    # P2s: the most recently touched few; the rest are counted, not shown
+    p2.sort(key=lambda i: i["_t"], reverse=True)
+    total = len(p2)
+    for i in p1 + p2:
+        i["stale"] = i["age"] is not None and i["age"] > (14 if i in p1 else 45)
+        del i["_t"]
+    return {"p1": p1, "p2": p2[:P2_SHOWN], "p2Total": total}
 
 
 def load_workon():
@@ -243,30 +331,36 @@ def load_korean(today):
     p.pop("_stats", None)
     p["day"] = i + 1
     p["of"] = len(bank)
+    # ten picture words per passage (Wikipedia images, fetch_images.py); none -> no picture slides
+    try:
+        pics = json.loads((KOREAN_BANK.parent / "images.json").read_text(encoding="utf-8")).get(str(p.get("n")), [])
+        p["pictures"] = [w for w in pics if (HERE / w["img"]).exists()]
+    except Exception:
+        p["pictures"] = []
     return p
 
 
 def build(today):
     y_wins, wk_wins = load_wins(today)
-    projects = load_projects(today)
+    prio = load_priorities(today)
     workon = load_workon()
     feed = load_feed()
     fresh = str(feed.get("_updated", "")) == today.isoformat()
 
     # cover line: a warm one-liner summarizing the state of things
     n_week = len(wk_wins)
-    n_proj = len(projects)
-    at_risk = [p["name"] for p in projects if p["status"] == "at-risk"]
+    n_p1 = len(prio["p1"])
+    stale_p1 = [p["title"] for p in prio["p1"] if p["stale"]]
     bits = []
     if n_week:
         bits.append(f"{n_week} thing{'s' if n_week != 1 else ''} shipped this week")
-    if n_proj:
-        bits.append(f"{n_proj} project{'s' if n_proj != 1 else ''} in motion")
+    if n_p1:
+        bits.append(f"{n_p1} P1{'s' if n_p1 != 1 else ''} on the board")
     cover = ". ".join(b.capitalize() if i == 0 else b for i, b in enumerate(bits)) or \
         "A fresh page. Let's see what today wants to be."
     cover += "."
-    if at_risk:
-        cover += f" Keep an eye on {at_risk[0]}."
+    if stale_p1:
+        cover += f" {stale_p1[0]} has gone quiet."
 
     data = {
         "date": today.isoformat(),
@@ -278,7 +372,7 @@ def build(today):
         "yesterday": [{"text": shorten(w["text"]), "team": w["team"]} for w in y_wins[:6]],
         "weekWinCount": n_week,
         "weekHighlights": [{"text": shorten(w["text"], 120)} for w in wk_wins[:6]],
-        "projects": projects,
+        "priorities": prio,
         "today": feed.get("today", []),
         "twoWeeks": feed.get("twoWeeks", []),
         "workOn": workon,
@@ -312,7 +406,7 @@ if __name__ == "__main__":
     print(f"Built briefing for {d['dateLong']}:")
     print(f"  yesterday wins : {len(d['yesterday'])}")
     print(f"  week wins      : {d['weekWinCount']}")
-    print(f"  projects       : {len(d['projects'])}")
+    print(f"  P1 / P2 shown  : {len(d['priorities']['p1'])} / {len(d['priorities']['p2'])} of {d['priorities']['p2Total']}")
     print(f"  today events   : {len(d['today'])}")
     print(f"  two-week items : {len(d['twoWeeks'])}")
     print(f"  work-on picks  : {len(d['workOn'])}")

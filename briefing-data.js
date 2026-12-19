@@ -3,11 +3,17 @@ window.BRIEFING = {
   "builtAt": "2026-12-19",
   "dayName": "Saturday",
   "dateLong": "December 19, 2026",
-  "coverLine": "6 things shipped this week. 6 projects in motion.",
+  "coverLine": "8 things shipped this week. 5 P1s on the board. Fire test backup has gone quiet.",
   "yesterdayLabel": "Friday",
   "yesterday": [],
-  "weekWinCount": 6,
+  "weekWinCount": 8,
   "weekHighlights": [
+    {
+      "text": "LHUM400 assignment review got a Semester map tab: every assignment by week, color coded by domain, with an Add assignme…"
+    },
+    {
+      "text": "Semester map drag and drop: move a card to another week, or drag its bottom edge to stretch it over several weeks (poin…"
+    },
     {
       "text": "Kramer ran the finance move on the mini: raw statements now sit outside the repo, 15 files and 660 transactions read fr…"
     },
@@ -19,46 +25,81 @@ window.BRIEFING = {
     },
     {
       "text": "Probed the finance wall with made-up tool calls and found a repo-wide grep, a cd plus short filename, and three unliste…"
-    },
-    {
-      "text": "Moved raw finance storage out of the repo to ~/.kramos-finance/ in code (finance_paths.py), tightened the guard, made n…"
-    },
-    {
-      "text": "Updated Ledger, Keel, Rook and Sentry profiles plus both finance CLAUDE.md files; saved the guard probe as scripts/hook…"
     }
   ],
-  "projects": [
-    {
-      "name": "Korean Learning System",
-      "status": "on-track",
-      "next": "Build dashboard SRS reader (v2)"
-    },
-    {
-      "name": "Name That Nature!",
-      "status": "on-track",
-      "next": "Inbox sync polish"
-    },
-    {
-      "name": "Priorities Dashboard",
-      "status": "on-track",
-      "next": "Projects tab redesign (portfolio view)"
-    },
-    {
-      "name": "KRAMOS workshop (Jandro and Leo, Tue Nov 17)",
-      "status": "on-track",
-      "next": "Define the next step"
-    },
-    {
-      "name": "Juggle Words",
-      "status": "on-track",
-      "next": "Define the next step"
-    },
-    {
-      "name": "Solo Looping / Live Performance",
-      "status": "paused",
-      "next": "Lock setlist (4-6 loop-friendly tunes)"
-    }
-  ],
+  "priorities": {
+    "p1": [
+      {
+        "title": "Torch go-live",
+        "next": "Done when all three are in the rooms and each AI has posted once",
+        "age": 13,
+        "stale": false
+      },
+      {
+        "title": "Fire test backup",
+        "next": "List what else lives only on the mini (Owner's Inbox, root JSON files), confirm Time Machine has a real backup, then a…",
+        "age": 24,
+        "stale": true
+      },
+      {
+        "title": "KRAMOS under git",
+        "next": "Laptop branch over SSH, laptop Time Machine drive, Rook's Firebase rules check",
+        "age": 34,
+        "stale": true
+      },
+      {
+        "title": "TEDxBerklee Boston 2027 proposal",
+        "next": "Confirm the facts (seven languages), then record from script v3 and the cue card (the file) in the folder; save as…",
+        "age": 9,
+        "stale": false
+      },
+      {
+        "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
+        "next": "Done when a test audit lands in the Sheet from the live page",
+        "age": 3,
+        "stale": false
+      }
+    ],
+    "p2": [
+      {
+        "title": "Word Juggler classroom mode",
+        "next": "Kramer answers the four questions in the README (v2 backlog) and tries hand tracking in the real room",
+        "age": 8,
+        "stale": false
+      },
+      {
+        "title": "LHUM400 Spring 2027 syllabus",
+        "next": "Kramer reviews the CSV, then update the file (still the summer 6-absence rule)",
+        "age": 8,
+        "stale": false
+      },
+      {
+        "title": "Spring 2027 calendar",
+        "next": "Kramer says yes to the calendar edit; skip dates in the file; also decide LHUM400 week 9 (now recess)",
+        "age": 9,
+        "stale": false
+      },
+      {
+        "title": "LENS 101: 12 more themed reading packets for Spring 2027…",
+        "next": "Kramer reads them and picks the other 9 themes from the file",
+        "age": 10,
+        "stale": false
+      },
+      {
+        "title": "Blender on kramos-mini will not launch",
+        "next": "Kramer double-clicks Blender in Applications at the mini and clicks Open (optionally install 5.3.1 first; mini has…",
+        "age": 10,
+        "stale": false
+      },
+      {
+        "title": "Torch whiteboards",
+        "next": "Done when Kramer, Kyle and Zach edit the same board and Larry can add a box when asked",
+        "age": 10,
+        "stale": false
+      }
+    ],
+    "p2Total": 105
+  },
   "today": [
     {
       "time": "Open day",
@@ -90,13 +131,13 @@ window.BRIEFING = {
   "workOn": [
     {
       "verb": "Reuse",
-      "title": "Art Essay Rubric for LHUM400",
-      "action": "Adapt this 8-criteria Canvas rubric for a Spring LHUM400 assignment."
+      "title": "Hidden Theme Podcast Guide",
+      "action": "Adapt this podcast project guide for a Spring 2027 assignment."
     },
     {
-      "verb": "Revisit",
-      "title": "Spring Readiness Audit",
-      "action": "Run the 20-question audit yourself before week 1 goes live."
+      "verb": "Connect",
+      "title": "Blender Orientation Template",
+      "action": "Pair this Blender template with the LHUM400 intro film workflow."
     }
   ],
   "headlines": [
@@ -145,10 +186,10 @@ window.BRIEFING = {
       "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"
     },
     {
-      "source": "Latent Space",
-      "title": "Why Databricks Open-Sourced Unity Ontology",
-      "blurb": "Databricks released the context layer that tells its enterprise agents what a company's data means; a sign that the contest is moving from models to the descriptions agents read.",
-      "link": "https://latent.space/p/databricks-unity-ontology/"
+      "source": "Zvi Mowshowitz",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "blurb": "OpenAI's head of alignment says the company is not pursuing full recursive self-improvement, is renaming its RSI team Research Intelligence, and wants a human research owner to present the evidence before any AI-proposed method goes into large-scale training. Zvi welcomes it and asks how it holds under competitive pressure; a companion to today's lead story on tracking what agents decide.",
+      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment"
     },
     {
       "source": "Andrew Huang",
@@ -187,7 +228,7 @@ window.BRIEFING = {
       "weight": 5
     },
     {
-      "text": "Databricks Open-sourced",
+      "text": "Avoid Rsi",
       "weight": 5
     },
     {
@@ -203,7 +244,7 @@ window.BRIEFING = {
       "weight": 1
     },
     {
-      "text": "Enterprise Agents",
+      "text": "Recursive Self-improvement",
       "weight": 1
     },
     {
@@ -251,7 +292,7 @@ window.BRIEFING = {
       "weight": 1
     },
     {
-      "text": "Unity",
+      "text": "Misalignment",
       "weight": 1
     }
   ],
@@ -474,7 +515,79 @@ window.BRIEFING = {
       }
     ],
     "day": 1,
-    "of": 30
+    "of": 30,
+    "pictures": [
+      {
+        "ko": "아침",
+        "en": "morning",
+        "img": "korean-img/morning.jpg",
+        "credit": "Olga Ernst, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg"
+      },
+      {
+        "ko": "친구",
+        "en": "friend",
+        "img": "korean-img/friendship.jpg",
+        "credit": "Romualdo Locatelli, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg"
+      },
+      {
+        "ko": "카페",
+        "en": "cafe",
+        "img": "korean-img/coffeehouse.jpg",
+        "credit": "Arnaud 25, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg"
+      },
+      {
+        "ko": "음악",
+        "en": "music",
+        "img": "korean-img/orchestra.jpg",
+        "credit": "Սէրուժ Ուրիշեան (Serouj Ourishian), CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg"
+      },
+      {
+        "ko": "분위기",
+        "en": "atmosphere, mood",
+        "img": "korean-img/candle.jpg",
+        "credit": "LA2, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg"
+      },
+      {
+        "ko": "따뜻하다",
+        "en": "to be warm",
+        "img": "korean-img/fireplace.jpg",
+        "credit": "Klaus Mueller, CC BY-SA 2.0 de",
+        "src": "https://commons.wikimedia.org/wiki/File:Open_fireplace_with_icon.jpg"
+      },
+      {
+        "ko": "커피",
+        "en": "coffee",
+        "img": "korean-img/coffee.jpg",
+        "credit": "Bex Walton, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg"
+      },
+      {
+        "ko": "마시다",
+        "en": "to drink",
+        "img": "korean-img/drink.jpg",
+        "credit": "Crisco 1492, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Glass_of_tea%2C_Yogyakarta.jpg"
+      },
+      {
+        "ko": "시간",
+        "en": "time, hour",
+        "img": "korean-img/clock.jpg",
+        "credit": "Christoph Braun, CC0",
+        "src": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg"
+      },
+      {
+        "ko": "얘기하다",
+        "en": "to talk, chat",
+        "img": "korean-img/conversation.jpg",
+        "credit": "Ananian, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg"
+      }
+    ]
   },
   "argue": {
     "kicker": "Argue with this",

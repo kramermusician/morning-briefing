@@ -75,10 +75,10 @@
       "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"
     },
     {
-      "source": "Latent Space",
-      "title": "Why Databricks Open-Sourced Unity Ontology",
-      "blurb": "Databricks released the context layer that tells its enterprise agents what a company's data means; a sign that the contest is moving from models to the descriptions agents read.",
-      "link": "https://latent.space/p/databricks-unity-ontology/"
+      "source": "Zvi Mowshowitz",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "blurb": "OpenAI's head of alignment says the company is not pursuing full recursive self-improvement, is renaming its RSI team Research Intelligence, and wants a human research owner to present the evidence before any AI-proposed method goes into large-scale training. Zvi welcomes it and asks how it holds under competitive pressure; a companion to today's lead story on tracking what agents decide.",
+      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment"
     },
     {
       "source": "Andrew Huang",
@@ -119,7 +119,7 @@
       "weight": 5
     },
     {
-      "text": "Databricks Open-sourced",
+      "text": "Avoid Rsi",
       "weight": 5
     },
     {
@@ -135,7 +135,7 @@
       "weight": 1
     },
     {
-      "text": "Enterprise Agents",
+      "text": "Recursive Self-improvement",
       "weight": 1
     },
     {
@@ -183,7 +183,7 @@
       "weight": 1
     },
     {
-      "text": "Unity",
+      "text": "Misalignment",
       "weight": 1
     }
   ],
