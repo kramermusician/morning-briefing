@@ -1,30 +1,55 @@
 window.BRIEFING = {
-  "date": "2026-12-19",
-  "builtAt": "2026-12-19",
-  "dayName": "Saturday",
-  "dateLong": "December 19, 2026",
-  "coverLine": "12 things shipped this week. 4 P1s on the board. Fire test backup has gone quiet.",
-  "yesterdayLabel": "Friday",
-  "yesterday": [],
-  "weekWinCount": 12,
+  "date": "2026-12-20",
+  "builtAt": "2026-12-20",
+  "dayName": "Sunday",
+  "dateLong": "December 20, 2026",
+  "coverLine": "16 things shipped this week. 4 P1s on the board. Fire test backup has gone quiet.",
+  "yesterdayLabel": "Saturday",
+  "yesterday": [
+    {
+      "text": "Brassy built: a Clippy-style sousaphone in the LHUM400 week 1 deck that hears a spoken request (local Whisper), has a local model write a bass line a…",
+      "team": ""
+    },
+    {
+      "text": "ESL1 and ESL3 interactive syllabi made screen-reader friendly: chapter changes announced, menu works as a proper dialog, skip link, focus rings, AA-s…",
+      "team": ""
+    },
+    {
+      "text": "ESL1 and ESL3 interactive syllabi got an overview edition: one chapter at a time, Menu with chapter shortcuts, semester as one line per week; detaile…",
+      "team": ""
+    },
+    {
+      "text": "Morning briefing French reading passages deployed",
+      "team": ""
+    },
+    {
+      "text": "LHUM400 Spring 2027 syllabus rebuilt: every assignment (900 points) and in-class activity listed week by week, sequenced so each big piece has a smal…",
+      "team": ""
+    },
+    {
+      "text": "LHUM400 Canvas helper tab: paste-ready text, due date for each section's class day and an In Canvas tick for all 39 assignments, built by a worker an…",
+      "team": ""
+    }
+  ],
+  "weekWinCount": 16,
   "weekHighlights": [
+    {
+      "text": "Brassy built: a Clippy-style sousaphone in the LHUM400 week 1 deck that hears a spoken request (local Whisper), has a l…"
+    },
+    {
+      "text": "ESL1 and ESL3 interactive syllabi made screen-reader friendly: chapter changes announced, menu works as a proper dialog…"
+    },
+    {
+      "text": "ESL1 and ESL3 interactive syllabi got an overview edition: one chapter at a time, Menu with chapter shortcuts, semester…"
+    },
+    {
+      "text": "Morning briefing French reading passages deployed"
+    },
     {
       "text": "LHUM400 Spring 2027 syllabus rebuilt: every assignment (900 points) and in-class activity listed week by week, sequence…"
     },
     {
       "text": "LHUM400 Canvas helper tab: paste-ready text, due date for each section's class day and an In Canvas tick for all 39 ass…"
-    },
-    {
-      "text": "LHUM400 companion files synced to the syllabus (Teaching Dashboard weeks, points CSV, Timeline Maker file, review tool…"
-    },
-    {
-      "text": "Kramer's calls applied: March predicted-versus-real budget, website due week 14, essay week 15, approval paragraph week…"
-    },
-    {
-      "text": "LHUM400 assignment review got a Semester map tab: every assignment by week, color coded by domain, with an Add assignme…"
-    },
-    {
-      "text": "Semester map drag and drop: move a card to another week, or drag its bottom edge to stretch it over several weeks (poin…"
     }
   ],
   "priorities": {
@@ -32,79 +57,75 @@ window.BRIEFING = {
       {
         "title": "Torch go-live",
         "next": "Done when all three are in the rooms and each AI has posted once",
-        "age": 13,
+        "age": 14,
         "stale": false
       },
       {
         "title": "Fire test backup",
         "next": "List what else lives only on the mini (Owner's Inbox, root JSON files), confirm Time Machine has a real backup, then a…",
-        "age": 24,
+        "age": 25,
         "stale": true
       },
       {
         "title": "KRAMOS under git",
         "next": "Laptop branch over SSH, laptop Time Machine drive, Rook's Firebase rules check",
-        "age": 34,
+        "age": 35,
         "stale": true
       },
       {
         "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
         "next": "Done when a test audit lands in the Sheet from the live page",
-        "age": 3,
+        "age": 4,
         "stale": false
       }
     ],
     "p2": [
       {
+        "title": "ESL interactive syllabi",
+        "next": "Kramer's iPhone VoiceOver check after the push, and his three calls at the bottom of the file before the images",
+        "age": 1,
+        "stale": false
+      },
+      {
+        "title": "Brassy, the voice bass assistant in slideshows",
+        "next": "Kramer runs the week 1 deck on the mini, presses b and says \"Hey Brassy, play me a slow Latin two five one\"; then copy…",
+        "age": 1,
+        "stale": false
+      },
+      {
         "title": "LHUM400 Spring 2027 syllabus",
         "next": "His read, then per-section PDFs and the Canvas entry (Canvas tab on port 8723); the Private Client Work video and week…",
-        "age": 0,
+        "age": 1,
         "stale": false
       },
       {
         "title": "Log Claude back in on the mini",
         "next": "Done when a briefing run on the mini loads the calendar",
-        "age": 0,
+        "age": 1,
         "stale": false
       },
       {
         "title": "Interview Leo Blanco about his first month with the system",
         "next": "Ask Leo for a time",
-        "age": 0,
+        "age": 1,
         "stale": false
       },
       {
         "title": "Word Juggler classroom mode",
         "next": "Kramer answers the four questions in the README (v2 backlog) and tries hand tracking in the real room",
-        "age": 8,
-        "stale": false
-      },
-      {
-        "title": "Spring 2027 calendar",
-        "next": "Kramer says yes to the calendar edit; skip dates in the file; also decide LHUM400 week 9 (now recess)",
         "age": 9,
-        "stale": false
-      },
-      {
-        "title": "LENS 101: 12 more themed reading packets for Spring 2027…",
-        "next": "Kramer reads them and picks the other 9 themes from the file",
-        "age": 10,
         "stale": false
       }
     ],
-    "p2Total": 107
+    "p2Total": 109
   },
   "today": [
     {
-      "time": "Open day",
-      "title": "No fixed appointments"
+      "time": "All day",
+      "title": "Athletic Bilbao vs Real Betis (La Liga, home; no kickoff time on the calendar)"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Sun Dec 20",
-      "title": "Athletic Bilbao vs Real Betis"
-    },
     {
       "date": "Mon Dec 21",
       "title": "Cantab open mic"
@@ -136,387 +157,237 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Congress overrides a presidential veto of the Epstein files bill",
-      "blurb": "The House and Senate voted to overrule the veto of the Epstein Files Transparency Act II, making it law; survivors then filed two lawsuits against the attorney general.",
-      "why": "Veto overrides are rare, so this is a live example for any class discussion of how the branches check each other.",
-      "link": "https://www.democracynow.org/2026/12/18/headlines/house_and_senate_vote_to_overrule_trump_veto_of_epstein_files_bill"
+      "title": "Saudi-led coalition says a Houthi drone hit a gas facility in Jeddah",
+      "blurb": "The coalition says the drone struck a liquefied petroleum gas plant on Sunday, hours after the Houthis threatened Saudi Red Sea ports in answer to coalition strikes on Yemen's Ras Isa fuel port.",
+      "why": "A truce that held for four years collapsed in July, and a wider Red Sea fight touches energy prices and the families of students from the region.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
     },
     {
-      "title": "Iran strikes eight vessels in the Strait of Hormuz in one day",
-      "blurb": "Eight ships were hit on Thursday, the most in a single day since the war began in February, and Iran's military said it also downed a US drone.",
-      "why": "Shipping through Hormuz moves energy prices everywhere, and international students with family in the region will be following it closely.",
-      "link": "https://www.democracynow.org/2026/12/18/headlines/iran_strikes_eight_vessels_in_strait_of_hormuz"
+      "title": "Senators question the commerce secretary for three hours over AI chip exports",
+      "blurb": "Howard Lutnick faced the Senate Banking Committee on Thursday over export controls on advanced AI chips to China and over his family firm's Nvidia holdings.",
+      "why": "Who is allowed to buy the chips decides who can train the large models, so this hearing sits upstream of every AI tool a school or client ends up using.",
+      "link": "https://www.democracynow.org/2026/12/18/lutnick_grilled"
     },
     {
-      "title": "A songwriter who made 400 tracks with Suno sues over the AI-generated label",
-      "blurb": "An Alabama songwriter is seeking $180 million in antitrust damages from Suno, the RIAA, A2IM, YouTube, Tidal and others, arguing his catalog should not be branded AI-generated.",
-      "why": "The fight over who counts as the author of AI-assisted music is now in court, which is the question music students ask first.",
-      "link": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/"
+      "title": "Live Nation plans a 20,000-seat arena in South Korea's K-Culture Valley",
+      "blurb": "Music Business Worldwide reports the arena has a 2032 opening target.",
+      "why": "A purpose-built arena of that size says where the live music business expects K-pop touring to be in six years, which is useful context for students aiming at that market.",
+      "link": "https://www.musicbusinessworldwide.com/live-nation-to-build-20000-capacity-arena-in-south-koreas-k-culture-valley-with-2032-opening-target/"
     }
   ],
   "feedNews": [
     {
       "source": "Simon Willison",
-      "title": "Search open data portals and import data into Datasette",
-      "blurb": "Advent day 18 adds two plugins: one searches government open data portals, the other imports a CSV or JSON file from a pasted URL, and both run in the browser. A quick way to get a real public dataset in front of a class.",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+      "title": "How datasette.io and the Datasette advent calendar are built on Datasette",
+      "blurb": "Advent day 19 is a behind-the-scenes video: the project's own site runs on the tool it documents, and the video transcript pages are made with MacWhisper and Claude Code. A working example of a small site built from data files.",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/"
     },
     {
-      "source": "Tom Solid (myicor)",
-      "title": "I Built My Own Productivity App. Why Did I Go Back to Obsidian?",
-      "blurb": "After building a custom app this year, he returned to a plain folder of notes; the video includes sorting more than 200 documents with an AI assistant in a few minutes.",
-      "link": "https://www.youtube.com/watch?v=GDShni4l7B4"
-    },
-    {
-      "source": "Latent Space",
-      "title": "Dark Factories Are Total Bullshit, with Atlassian CEO Mike Cannon-Brookes",
-      "blurb": "A 56-minute interview; the show notes say AI's share of merged code reached 70% in October and ask how much of it survived, with data from 340,000 engineers.",
-      "link": "https://latent.space/p/atlassian/"
-    },
-    {
-      "source": "Zvi Mowshowitz",
-      "title": "State Attorneys General Sue to Halt AI R&D",
-      "blurb": "A long read of the 110-page complaint four states filed in Rhode Island federal court. He gives it about even odds of surviving dismissal and 5% or less of winning an injunction, and calls it a political statement that could force discovery.",
-      "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"
-    },
-    {
-      "source": "Zvi Mowshowitz",
-      "title": "Trying to Avoid RSI and Misalignment",
-      "blurb": "OpenAI's head of alignment says the company is not pursuing full recursive self-improvement, is renaming its RSI team Research Intelligence, and wants a human research owner to present the evidence before any AI-proposed method goes into large-scale training. Zvi welcomes it and asks how it holds under competitive pressure; a companion to today's lead story on tracking what agents decide.",
-      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment"
-    },
-    {
-      "source": "Andrew Huang",
-      "title": "Everyone's least favorite Christmas song, reworked",
-      "blurb": "A short video in which he tries to improve a disliked holiday song, a light example of arranging as problem solving.",
-      "link": "https://www.youtube.com/shorts/zJdBtEsZ9aA"
+      "source": "EdSurge",
+      "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+      "blurb": "Vladimir Bratic argues the ten-page paper was a grading compromise standing in for patience, revision and transparent argument, and proposes assessing the whole process with drafts, checkpoints and oral defenses. Read it beside today's lead story, where an oral exam did not stop an agent.",
+      "link": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else"
     }
   ],
   "wordCloud": [
     {
-      "text": "Search Open",
+      "text": "Datasette Advent",
       "weight": 5
-    },
-    {
-      "text": "Import Data",
-      "weight": 5
-    },
-    {
-      "text": "Productivity App",
-      "weight": 5
-    },
-    {
-      "text": "Dark Factories",
-      "weight": 5
-    },
-    {
-      "text": "Total Bullshit",
-      "weight": 5
-    },
-    {
-      "text": "State Attorneys",
-      "weight": 5
-    },
-    {
-      "text": "Halt AI",
-      "weight": 5
-    },
-    {
-      "text": "Avoid Rsi",
-      "weight": 5
-    },
-    {
-      "text": "Everyone Least",
-      "weight": 5
-    },
-    {
-      "text": "Portals",
-      "weight": 5
-    },
-    {
-      "text": "Plain Folder",
-      "weight": 1
-    },
-    {
-      "text": "Recursive Self-improvement",
-      "weight": 1
-    },
-    {
-      "text": "Disliked Holiday",
-      "weight": 1
-    },
-    {
-      "text": "Datasette",
-      "weight": 1
     },
     {
       "text": "Built",
+      "weight": 5
+    },
+    {
+      "text": "Claude Code",
+      "weight": 3
+    },
+    {
+      "text": "Vladimir Bratic",
+      "weight": 3
+    },
+    {
+      "text": "Ten-page Paper",
+      "weight": 3
+    },
+    {
+      "text": "Calendar",
+      "weight": 3
+    },
+    {
+      "text": "Writing",
+      "weight": 3
+    },
+    {
+      "text": "Essay",
+      "weight": 3
+    },
+    {
+      "text": "Always",
+      "weight": 3
+    },
+    {
+      "text": "Proxy",
+      "weight": 3
+    },
+    {
+      "text": "Else",
+      "weight": 3
+    },
+    {
+      "text": "Behind-the-scenes",
       "weight": 1
     },
     {
-      "text": "Obsidian",
+      "text": "Project",
       "weight": 1
     },
     {
-      "text": "Notes",
+      "text": "Runs",
       "weight": 1
     },
     {
-      "text": "Atlassian",
+      "text": "Tool",
       "weight": 1
     },
     {
-      "text": "Ceo",
+      "text": "Documents",
       "weight": 1
     },
     {
-      "text": "Mike",
+      "text": "Transcript",
       "weight": 1
     },
     {
-      "text": "Cannon-brookes",
+      "text": "Macwhisper",
       "weight": 1
     },
     {
-      "text": "General",
+      "text": "Working",
       "weight": 1
     },
     {
-      "text": "Sue",
+      "text": "Example",
       "weight": 1
     },
     {
-      "text": "Misalignment",
+      "text": "Small",
+      "weight": 1
+    },
+    {
+      "text": "Data",
+      "weight": 1
+    },
+    {
+      "text": "Files",
+      "weight": 1
+    },
+    {
+      "text": "Argues",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "OpenAI",
-        "title": "OpenAI measured how well its own researchers track what their coding agents decide",
-        "explainer": "A classifier read 150,000 internal agent sessions from April through November and labeled every research design decision the agent made by itself. Then 94 researchers took a multiple-choice quiz about decisions from their own sessions in the past week. They were unsure 43% of the time, and of the answers they attempted, 45% were right, where guessing gives 33%.",
-        "why": "If professional researchers lose track of what an agent chose for them, students and clients will too, so the habit to teach is asking the agent what it decided.",
-        "link": "https://openai.com/index/human-oversight-of-ai-research"
+        "source": "Inside Higher Ed",
+        "title": "An AI agent earned an associate degree, and one of its professors answers",
+        "explainer": "A software engineer enrolled an AI agent at Newlane University, a self-paced online school, and it finished an associate degree without being caught, as he described in the New York Times on December 14. He had set the agent to write informally, and the anthropology instructor's feedback praised that essay for its human voice. Inside Higher Ed reports he also read chatbot answers aloud during an oral exam.",
+        "why": "The two checks teachers lean on most, a personal voice and a spoken exam, both failed here, so any online course needs a check that does not depend on how the work sounds.",
+        "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her"
       },
       {
-        "source": "Latent Space",
-        "title": "Three full-duplex voice and video models in three days",
-        "explainer": "Google (Gemini Live Duplex 1, Dec 16), Thinking Machines (Inkling Interaction, Dec 17) and OpenAI (GPT-Live-1.2) released models that listen, watch and speak at the same time, without waiting for turns. OpenAI says its model decides several times a second whether to speak, keep listening or pause, and hands harder requests to a slower reasoning model in the background. OpenAI's base price is $3 an hour for audio and $4.20 with video; the benchmark figures in the post come from one firm, Artificial Analysis.",
-        "why": "A conversation partner that can interrupt, wait and watch for a few dollars an hour changes what speaking practice for language learners can look like.",
-        "link": "https://latent.space/p/ainews-gpt-live-1-2/"
+        "source": "Hamel Husain and Antaripa Saha",
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "explainer": "A benchmark is a fixed set of tasks plus a grader that scores an AI system's answers. The authors opened the raw session records (traces) behind several well-known coding and computer-use benchmarks and list eleven ways the scores go wrong, including graders that fail a correct answer over a missing keyword, agents that find and read the answer key, and identical files that get different grades. Their advice is to spend at least an hour reading traces before trusting any score, starting with failures and with tasks whose results vary between runs.",
+        "why": "When a client or a dean asks which AI tool is best, the honest answer comes from watching it do their own tasks, not from a leaderboard.",
+        "link": "https://hamel.dev/blog/posts/benchmarks/"
       },
       {
-        "source": "Online Learning Consortium",
-        "title": "Using AI to draft the debrief slides while groups are still reporting",
-        "explainer": "A management professor at Davenport University describes a workflow: load the activity questions and slide headings into an approved AI tool before class, paste in each group's written answers, and get a five to seven slide draft of agreements, differences and open questions. With the setup done in advance, his test took about three and a half minutes; the first attempt took about 13. He used sample answers, not real students, and says the test did not measure learning.",
-        "why": "It is a low-risk pattern worth trying in a discussion class, as long as the teacher reads the draft before showing it.",
-        "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/ai-to-debrief/"
+        "source": "Hugging Face",
+        "title": "SmolSwarm: four small models trained on their own best teamwork",
+        "explainer": "Self-distillation means training a model on its own successful outputs. The team had four copies of a 9-billion-parameter open model solve math problems together on a shared message board, kept 4,119 of 18,098 sessions that worked, and fine-tuned the model on those in about 13 hours on one GPU. On a 400-problem test, four trained agents scored 76.0% against 74.6% for sixteen untrained ones, while writing about a fifth as much text. The numbers are the authors' own.",
+        "why": "It shows that working well in a group is a separate skill from solving problems alone, for small models that can run on a desk as much as for students.",
+        "link": "https://huggingface.co/blog/smolswarm"
       }
     ],
     "tryThisWeek": {
-      "title": "Quiz yourself on what your AI agent decided",
-      "steps": "After your next long session with a coding or writing agent, ask it to list five choices it made without asking you, each as a multiple-choice question with three options, and to hold back the answers. Answer from memory, then ask for the key. Count how many you got right and how many choices the agent never mentioned in its final summary.",
-      "link": "https://openai.com/index/human-oversight-of-ai-research"
+      "title": "Read five sessions before you trust the score",
+      "steps": "Pick one AI tool you rely on or are thinking of recommending, and save five complete sessions on your own real tasks, including two that seemed to go well. Read each from first message to last and mark every place where the final answer looked right but the path was wrong, or where the tool quietly skipped part of the task. Give it an hour; what you marked is your own evaluation, and it will tell you more than a public benchmark does.",
+      "link": "https://hamel.dev/blog/posts/benchmarks/"
     },
     "policy": {
-      "title": "SUNY campuses face a December 31 deadline to publish or update AI policies",
-      "blurb": "A December 16 announcement from the State University of New York chancellor sets out next steps on AI and student learning. Every SUNY institution must publish an AI policy or update its existing one by December 31, 2026, with a one-time extension of up to two months available for good cause.",
-      "link": "https://www.suny.edu/suny-news/press-releases/12-26/12-16-26-2/"
+      "title": "Google will let K-12 schools use Search without its AI features",
+      "blurb": "EdSurge reports that school administrators worldwide will get a version of Search without AI Overviews, AI Mode or Lens in the coming months, with the same controls for parents through Family Link, and that Gemini stays off by default for schools. The reversal follows letters from educators, including one from ISTE with 53 signatories, and pressure from Congress.",
+      "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search"
     }
   },
   "channels": null,
-  "hook": "When an AI agent quietly makes a research decision for you, what are the odds you could say afterward what it chose?",
+  "hook": "If an AI agent can finish a college degree and get praised for its human voice along the way, what exactly were the assignments checking?",
   "lead": {
     "kicker": "The story",
-    "title": "The experts lost track too",
-    "dek": "OpenAI tested whether its own researchers know what their coding agents decided for them, and the answer was often no, which makes oversight a skill to practice instead of a box to tick.",
+    "title": "The essay had a human voice. It was not human.",
+    "dek": "An AI agent completed an associate degree at an online university without being noticed, and the instructor who praised its writing says the stunt will not change how she teaches.",
     "paragraphs": [
-      "OpenAI ran a classifier over 150,000 internal sessions with its Codex coding agent, from April 1 through November 30, looking for one thing: moments when the agent made a research design decision without being told to. It graded each on five levels, from small judgment calls up to changes in research direction. In November the agent made 16 times as many of these decisions as in April, while usage grew 8 times. Among research staff, one conversation in five contained at least one.",
-      "Then came the quiz. Ninety-four researchers answered 540 multiple-choice questions about what the agent had done in their own sessions during the previous week. They said they were unsure 43% of the time. Of the 266 answers they did attempt, 45% were correct, against 33% for guessing. For decisions they rated most important, they got 51% right. The agent mentioned just under half of its decisions in its final answer, and in two examples it had dropped all multimodal data from a training set and reshaped a reward signal without telling the user.",
-      "Researchers later objected to about 6% of the decisions, with a median delay of an hour and a half, and a third of objections arrived more than six hours later. Self-rating did not help: most people called their own understanding moderate or good, and those ratings did not track quiz scores. The authors draw the obvious point themselves. A low objection rate may mean people did not notice, not that the choices were sound."
+      "Riley Walz, a software engineer at an AI company, enrolled an AI agent at Newlane University, a self-paced online school focused on the humanities. An agent here means a language model set up to act without a person steering each step: it reads the course material, writes the assignments and submits them. He published the result in the New York Times on December 14 under the headline \"I Enrolled an AI Agent in College. It Just Graduated.\" According to Inside Higher Ed, the agent earned an associate degree and nobody at the school caught it.",
+      "The detail that matters is small. Walz had programmed the agent to write in an informal style, and when it turned in an essay for an anthropology course, instructor Amiee Flynn-Curran praised the piece for its human voice. She has taught at Newlane since 2020 and learned the truth about 15 minutes into an interview for the Times article. Inside Higher Ed also reports that Walz read chatbot answers aloud during an oral exam, which he did not mention to her.",
+      "That closes two exits at once. Teachers who gave up on detection software have been told to listen for a personal voice and to add spoken exams, and both were used here and both passed the agent. Flynn-Curran's response is not panic. She says her first reaction was that the experiment was not ethical, that the Times should have talked to more educators, and that her attention stays on students who use a low-cost online school because they have no other way into college."
     ],
-    "against": "This is one company studying itself, with a survey taken days after the work, when anyone forgets details. Many of the experiments were low stakes, and the authors say important results get extra review that the quiz did not capture. Forgetting which of three options an agent picked is not the same as being misled by the result.",
-    "watch": "Whether other labs publish the same measurement, and whether agents start listing their own decisions by default at the end of a session.",
-    "ask": "When students hand in work made with an agent, could you ask them to name three decisions the agent made for them, and would you grade that list?",
-    "source": "OpenAI",
-    "link": "https://openai.com/index/human-oversight-of-ai-research"
+    "against": "One self-paced online school is not all of higher education. Nobody at Newlane ever sees the student in a room, the oral exam was remote, and the person running the agent was a professional engineer with a history of elaborate online hoaxes who was trying to win. A course with in-person meetings, drafts written in class or a teacher who knows the student over a semester was not tested. Flynn-Curran's own point is that the piece says little about ordinary students.",
+    "watch": "Whether Newlane and schools like it change how they verify identity and oral exams, and whether accreditors start asking online programs how they know a person did the work.",
+    "ask": "Which of your assignments would an agent told to sound informal pass today, and which one requires something only a person in your room can do?",
+    "source": "Inside Higher Ed",
+    "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her"
   },
   "korean": {
-    "id": "fr-read-01",
+    "id": "pt-read-01",
     "n": 1,
-    "title": "The Saturday market",
+    "title": "Mess in the kitchen",
     "challenge": {
-      "word": "alléchant",
-      "en": "tempting, mouth-watering",
-      "ko": "alléchant"
+      "word": "desleixo",
+      "en": "carelessness; sloppiness",
+      "ko": "desleixo"
     },
     "sentences": [
       {
-        "text": "Le samedi matin, je descends au marché de mon quartier, où l'odeur du pain chaud se mêle à celle des oranges.",
-        "en": "On Saturday mornings I go down to my neighbourhood market, where the smell of warm bread mixes with that of oranges.",
+        "text": "Quando me mudei para São Paulo, achei que cozinhar sozinho seria fácil, mas a pia vivia cheia de louça.",
+        "en": "When I moved to São Paulo, I thought cooking alone would be easy, but the sink was always full of dishes.",
         "tokens": [
           {
-            "t": "Le",
-            "lemma": "le",
-            "en": "the"
-          },
-          {
-            "t": "samedi",
-            "lemma": "samedi",
-            "en": "Saturday"
-          },
-          {
-            "t": "matin,",
-            "lemma": "matin",
-            "en": "morning"
-          },
-          {
-            "t": "je",
-            "lemma": "je",
-            "en": "I"
-          },
-          {
-            "t": "descends",
-            "lemma": "descendre",
-            "en": "go down"
-          },
-          {
-            "t": "au",
-            "lemma": "à",
-            "en": "to the"
-          },
-          {
-            "t": "marché",
-            "lemma": "marché",
-            "en": "market"
-          },
-          {
-            "t": "de",
-            "lemma": "de",
-            "en": "of"
-          },
-          {
-            "t": "mon",
-            "lemma": "mon",
-            "en": "my"
-          },
-          {
-            "t": "quartier,",
-            "lemma": "quartier",
-            "en": "neighbourhood"
-          },
-          {
-            "t": "où",
-            "lemma": "où",
-            "en": "where"
-          },
-          {
-            "t": "l'odeur",
-            "lemma": "odeur",
-            "en": "the smell"
-          },
-          {
-            "t": "du",
-            "lemma": "de",
-            "en": "of the"
-          },
-          {
-            "t": "pain",
-            "lemma": "pain",
-            "en": "bread"
-          },
-          {
-            "t": "chaud",
-            "lemma": "chaud",
-            "en": "warm"
-          },
-          {
-            "t": "se",
-            "lemma": "se",
-            "en": "(reflexive)"
-          },
-          {
-            "t": "mêle",
-            "lemma": "mêler",
-            "en": "mixes"
-          },
-          {
-            "t": "à",
-            "lemma": "à",
-            "en": "with"
-          },
-          {
-            "t": "celle",
-            "lemma": "celui",
-            "en": "that"
-          },
-          {
-            "t": "des",
-            "lemma": "de",
-            "en": "of the"
-          },
-          {
-            "t": "oranges",
-            "lemma": "orange",
-            "en": "oranges"
-          }
-        ],
-        "ko": "Le samedi matin, je descends au marché de mon quartier, où l'odeur du pain chaud se mêle à celle des oranges."
-      },
-      {
-        "text": "Le fromager me tend toujours un morceau de comté sans que je lui aie rien demandé.",
-        "en": "The cheesemonger always hands me a piece of Comté without my having asked him for anything.",
-        "tokens": [
-          {
-            "t": "Le",
-            "lemma": "le",
-            "en": "the"
-          },
-          {
-            "t": "fromager",
-            "lemma": "fromager",
-            "en": "cheesemonger"
+            "t": "Quando",
+            "lemma": "quando",
+            "en": "when"
           },
           {
             "t": "me",
             "lemma": "me",
-            "en": "me"
+            "en": "myself"
           },
           {
-            "t": "tend",
-            "lemma": "tendre",
-            "en": "hands"
+            "t": "mudei",
+            "lemma": "mudar-se",
+            "en": "moved (house)",
+            "note": "reflexive: mudar-se "
           },
           {
-            "t": "toujours",
-            "lemma": "toujours",
-            "en": "always"
+            "t": "para",
+            "lemma": "para",
+            "en": "to"
           },
           {
-            "t": "un",
-            "lemma": "un",
-            "en": "a"
+            "t": "São",
+            "lemma": "São",
+            "en": "São"
           },
           {
-            "t": "morceau",
-            "lemma": "morceau",
-            "en": "piece"
+            "t": "Paulo,",
+            "lemma": "Paulo",
+            "en": "Paulo"
           },
           {
-            "t": "de",
-            "lemma": "de",
-            "en": "of"
-          },
-          {
-            "t": "comté",
-            "lemma": "comté",
-            "en": "Comté cheese"
-          },
-          {
-            "t": "sans",
-            "lemma": "sans",
-            "en": "without"
+            "t": "achei",
+            "lemma": "achar",
+            "en": "thought"
           },
           {
             "t": "que",
@@ -524,47 +395,51 @@ window.BRIEFING = {
             "en": "that"
           },
           {
-            "t": "je",
-            "lemma": "je",
-            "en": "I"
+            "t": "cozinhar",
+            "lemma": "cozinhar",
+            "en": "to cook"
           },
           {
-            "t": "lui",
-            "lemma": "lui",
-            "en": "him"
+            "t": "sozinho",
+            "lemma": "sozinho",
+            "en": "alone"
           },
           {
-            "t": "aie",
-            "lemma": "avoir",
-            "en": "have"
+            "t": "seria",
+            "lemma": "ser",
+            "en": "would be",
+            "note": "conditional: the future in the past"
           },
           {
-            "t": "rien",
-            "lemma": "rien",
-            "en": "anything"
+            "t": "fácil,",
+            "lemma": "fácil",
+            "en": "easy"
           },
           {
-            "t": "demandé",
-            "lemma": "demander",
-            "en": "asked",
-            "note": "subjunctive after sans que"
-          }
-        ],
-        "ko": "Le fromager me tend toujours un morceau de comté sans que je lui aie rien demandé."
-      },
-      {
-        "text": "Les étals de fruits sont si alléchants que je repars toujours avec un sac trop lourd.",
-        "en": "The fruit stalls are so tempting that I always leave with a bag that is too heavy.",
-        "tokens": [
+            "t": "mas",
+            "lemma": "mas",
+            "en": "but"
+          },
           {
-            "t": "Les",
-            "lemma": "le",
+            "t": "a",
+            "lemma": "o",
             "en": "the"
           },
           {
-            "t": "étals",
-            "lemma": "étal",
-            "en": "stalls"
+            "t": "pia",
+            "lemma": "pia",
+            "en": "sink"
+          },
+          {
+            "t": "vivia",
+            "lemma": "viver",
+            "en": "was always",
+            "note": "viver + adjective "
+          },
+          {
+            "t": "cheia",
+            "lemma": "cheio",
+            "en": "full"
           },
           {
             "t": "de",
@@ -572,25 +447,119 @@ window.BRIEFING = {
             "en": "of"
           },
           {
-            "t": "fruits",
-            "lemma": "fruit",
-            "en": "fruit"
+            "t": "louça",
+            "lemma": "louça",
+            "en": "dishes"
+          }
+        ],
+        "ko": "Quando me mudei para São Paulo, achei que cozinhar sozinho seria fácil, mas a pia vivia cheia de louça."
+      },
+      {
+        "text": "Minha mãe, que nunca tolerou desleixo na cozinha, ligou domingo para perguntar se eu ainda lavava o fogão.",
+        "en": "My mother, who never tolerated sloppiness in the kitchen, called on Sunday to ask whether I still cleaned the stove.",
+        "tokens": [
+          {
+            "t": "Minha",
+            "lemma": "meu",
+            "en": "my"
           },
           {
-            "t": "sont",
-            "lemma": "être",
-            "en": "are"
+            "t": "mãe,",
+            "lemma": "mãe",
+            "en": "mother"
           },
           {
-            "t": "si",
-            "lemma": "si",
-            "en": "so"
+            "t": "que",
+            "lemma": "que",
+            "en": "who"
           },
           {
-            "t": "alléchants",
-            "lemma": "alléchant",
-            "en": "tempting",
+            "t": "nunca",
+            "lemma": "nunca",
+            "en": "never"
+          },
+          {
+            "t": "tolerou",
+            "lemma": "tolerar",
+            "en": "tolerated"
+          },
+          {
+            "t": "desleixo",
+            "lemma": "desleixo",
+            "en": "sloppiness",
             "challenge": true
+          },
+          {
+            "t": "na",
+            "lemma": "em",
+            "en": "in"
+          },
+          {
+            "t": "cozinha,",
+            "lemma": "cozinha",
+            "en": "kitchen"
+          },
+          {
+            "t": "ligou",
+            "lemma": "ligar",
+            "en": "called"
+          },
+          {
+            "t": "domingo",
+            "lemma": "domingo",
+            "en": "Sunday"
+          },
+          {
+            "t": "para",
+            "lemma": "para",
+            "en": "to"
+          },
+          {
+            "t": "perguntar",
+            "lemma": "perguntar",
+            "en": "ask"
+          },
+          {
+            "t": "se",
+            "lemma": "se",
+            "en": "whether"
+          },
+          {
+            "t": "eu",
+            "lemma": "eu",
+            "en": "I"
+          },
+          {
+            "t": "ainda",
+            "lemma": "ainda",
+            "en": "still"
+          },
+          {
+            "t": "lavava",
+            "lemma": "lavar",
+            "en": "washed"
+          },
+          {
+            "t": "o",
+            "lemma": "o",
+            "en": "the"
+          },
+          {
+            "t": "fogão",
+            "lemma": "fogão",
+            "en": "stove"
+          }
+        ],
+        "ko": "Minha mãe, que nunca tolerou desleixo na cozinha, ligou domingo para perguntar se eu ainda lavava o fogão."
+      },
+      {
+        "text": "Menti que sim, mas depois do telefonema passei a tarde inteira esfregando tudo até a panela brilhar.",
+        "en": "I lied that I did, but after the phone call I spent the whole afternoon scrubbing everything until the pot shone.",
+        "tokens": [
+          {
+            "t": "Menti",
+            "lemma": "mentir",
+            "en": "lied"
           },
           {
             "t": "que",
@@ -598,164 +567,199 @@ window.BRIEFING = {
             "en": "that"
           },
           {
-            "t": "je",
-            "lemma": "je",
-            "en": "I"
+            "t": "sim,",
+            "lemma": "sim",
+            "en": "yes"
           },
           {
-            "t": "repars",
-            "lemma": "repartir",
-            "en": "leave"
+            "t": "mas",
+            "lemma": "mas",
+            "en": "but"
           },
           {
-            "t": "toujours",
-            "lemma": "toujours",
-            "en": "always"
+            "t": "depois",
+            "lemma": "depois",
+            "en": "after"
           },
           {
-            "t": "avec",
-            "lemma": "avec",
-            "en": "with"
+            "t": "do",
+            "lemma": "de",
+            "en": "of"
           },
           {
-            "t": "un",
-            "lemma": "un",
-            "en": "a"
+            "t": "telefonema",
+            "lemma": "telefonema",
+            "en": "phone call"
           },
           {
-            "t": "sac",
-            "lemma": "sac",
-            "en": "bag"
+            "t": "passei",
+            "lemma": "passar",
+            "en": "spent"
           },
           {
-            "t": "trop",
-            "lemma": "trop",
-            "en": "too"
+            "t": "a",
+            "lemma": "o",
+            "en": "the"
           },
           {
-            "t": "lourd",
-            "lemma": "lourd",
-            "en": "heavy",
-            "note": "si + adjective + que: result clause"
+            "t": "tarde",
+            "lemma": "tarde",
+            "en": "afternoon"
+          },
+          {
+            "t": "inteira",
+            "lemma": "inteiro",
+            "en": "whole"
+          },
+          {
+            "t": "esfregando",
+            "lemma": "esfregar",
+            "en": "scrubbing"
+          },
+          {
+            "t": "tudo",
+            "lemma": "tudo",
+            "en": "everything"
+          },
+          {
+            "t": "até",
+            "lemma": "até",
+            "en": "until"
+          },
+          {
+            "t": "a",
+            "lemma": "o",
+            "en": "the"
+          },
+          {
+            "t": "panela",
+            "lemma": "panela",
+            "en": "pot"
+          },
+          {
+            "t": "brilhar",
+            "lemma": "brilhar",
+            "en": "to shine",
+            "note": "infinitive after até: até a panela brilhar"
           }
         ],
-        "ko": "Les étals de fruits sont si alléchants que je repars toujours avec un sac trop lourd."
+        "ko": "Menti que sim, mas depois do telefonema passei a tarde inteira esfregando tudo até a panela brilhar."
       }
     ],
-    "translation": "On Saturday mornings I go down to my neighbourhood market, where the smell of warm bread mixes with that of oranges. The cheesemonger always hands me a piece of Comté without my having asked him for anything. The fruit stalls are so tempting that I always leave with a bag that is too heavy.",
+    "translation": "When I moved to São Paulo, I thought cooking alone would be easy, but the sink was always full of dishes. My mother, who never tolerated sloppiness in the kitchen, called on Sunday to ask whether I still cleaned the stove. I lied that I did, but after the phone call I spent the whole afternoon scrubbing everything until the pot shone.",
     "questions": [
       {
-        "q": "The narrator goes to the market on Saturday morning.",
+        "q": "He moved to São Paulo and found cooking alone harder than he expected.",
         "answer": true,
-        "why": "Le samedi matin, je descends au marché."
+        "why": "a pia vivia cheia de louça."
       },
       {
-        "q": "The cheesemonger waits for the narrator to ask for a sample.",
+        "q": "His mother is relaxed about a messy kitchen.",
         "answer": false,
-        "why": "sans que je lui aie rien demandé."
+        "why": "nunca tolerou desleixo na cozinha."
       },
       {
-        "q": "The fruit stalls are so tempting that the narrator carries home a heavy bag.",
-        "answer": true,
-        "why": "si alléchants que je repars toujours avec un sac trop lourd."
+        "q": "He told his mother the truth about the stove.",
+        "answer": false,
+        "why": "Menti que sim."
       }
     ],
     "day": 1,
     "of": 12,
-    "lang": "fr",
-    "lang_name": "French",
-    "voice": "fr-FR",
+    "lang": "pt",
+    "lang_name": "Portuguese",
+    "voice": "pt-BR",
     "level": "C1",
-    "wanted": "fr",
+    "wanted": "pt",
     "pictures": [
       {
-        "word": "marché",
-        "en": "market",
-        "img": "korean-img/marketplace.jpg",
-        "credit": "Rudolf Ernst, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:The_Moorish_Bazaar.jpg",
-        "ko": "marché"
+        "word": "cozinha",
+        "en": "kitchen",
+        "img": "korean-img/kitchen.jpg",
+        "credit": "RadioFan (talk), CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg",
+        "ko": "cozinha"
       },
       {
-        "word": "pain",
-        "en": "bread",
-        "img": "korean-img/bread.jpg",
-        "credit": "3268zauber, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
-        "ko": "pain"
+        "word": "pia",
+        "en": "sink",
+        "img": "korean-img/sink.jpg",
+        "credit": "Amin, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Luxury_sink.jpg",
+        "ko": "pia"
       },
       {
-        "word": "orange",
-        "en": "orange",
-        "img": "korean-img/orange-fruit.jpg",
-        "credit": "Ivar Leidus, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
-        "ko": "orange"
+        "word": "louça",
+        "en": "dishes",
+        "img": "korean-img/dishwashing.jpg",
+        "credit": "Peter Heinz Junge, CC BY-SA 3.0 de",
+        "src": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-12913-0005%2C_Berlin%2C_Abwaschen.jpg",
+        "ko": "louça"
       },
       {
-        "word": "fromager",
-        "en": "cheesemonger",
-        "img": "korean-img/cheesemonger.jpg",
-        "credit": "Tim Reckmann, CC BY 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
-        "ko": "fromager"
+        "word": "fogão",
+        "en": "stove",
+        "img": "korean-img/stove.jpg",
+        "credit": "Victorgrigas, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Wood_Stove.JPG",
+        "ko": "fogão"
       },
       {
-        "word": "comté",
-        "en": "Comté cheese",
-        "img": "korean-img/comt-cheese.jpg",
-        "credit": "Myrabella, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Comte_AOP.jpg",
-        "ko": "comté"
+        "word": "mãe",
+        "en": "mother",
+        "img": "korean-img/mother.jpg",
+        "credit": "Wikimedia Commons, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_woman_holding_a_baby_%28I0024828%29.jpg",
+        "ko": "mãe"
       },
       {
-        "word": "étal",
-        "en": "stall",
-        "img": "korean-img/market-stall.jpg",
-        "credit": "The original uploader was KF at English Wikipedia., Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Greek_sponges.JPG",
-        "ko": "étal"
+        "word": "panela",
+        "en": "pot",
+        "img": "korean-img/cookware-and-bakeware.jpg",
+        "credit": "Tracy Hunter from Kabul,, Afghanistan, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Pans_%28113563802%29.jpg",
+        "ko": "panela"
       },
       {
-        "word": "fruit",
-        "en": "fruit",
-        "img": "korean-img/fruit.jpg",
-        "credit": "روتانا, CC BY 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
-        "ko": "fruit"
+        "word": "telefonema",
+        "en": "phone call",
+        "img": "korean-img/telephone-call.jpg",
+        "credit": "Wikimedia Commons, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:CandlestickTelephoneGal.jpg",
+        "ko": "telefonema"
       },
       {
-        "word": "sac",
-        "en": "bag",
-        "img": "korean-img/bag.jpg",
-        "credit": "Bolsapubli, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Bolsas-de-asa-plana-interior-bolsapubli.jpg",
-        "ko": "sac"
+        "word": "tarde",
+        "en": "afternoon",
+        "img": "korean-img/afternoon.jpg",
+        "credit": "Cha già José from Vienna, Austria, CC BY-SA 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Wien_T%C3%BCrkenschanzpark_%282376611600%29.jpg",
+        "ko": "tarde"
       },
       {
-        "word": "matin",
-        "en": "morning",
-        "img": "korean-img/morning.jpg",
-        "credit": "Olga Ernst, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg",
-        "ko": "matin"
+        "word": "domingo",
+        "en": "Sunday",
+        "img": "korean-img/sunday.jpg",
+        "credit": "Gérard Audran, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Pierre-Le-Moyne-De-l%27art-de-regner_MGG_0910.tif",
+        "ko": "domingo"
       },
       {
-        "word": "samedi",
-        "en": "Saturday",
-        "img": "korean-img/saturday.jpg",
-        "credit": "Polidoro da Caravaggio / Hendrik Goltzius, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Polidoro_da_Caravaggio_-_Saturnus-thumb.jpg",
-        "ko": "samedi"
+        "word": "cozinhar",
+        "en": "to cook",
+        "img": "korean-img/cooking.jpg",
+        "credit": "Rosino, CC BY-SA 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Agdz-rosino-05.jpg",
+        "ko": "cozinhar"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "The debrief is the one part of a lesson a teacher should never hand to a machine, because noticing what students said is the job.",
-    "context": "Jim Gort proposes the opposite in the Online Learning Consortium's blog: let an AI tool draft the debrief slides from each group's written answers while the groups report aloud, with the teacher checking the draft before it goes on screen.",
-    "source": "Jim Gort, Online Learning Consortium",
-    "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/ai-to-debrief/"
+    "claim": "Nobody who has only chatted with an AI model understands what it is; you have to build something with it first, and most humanities faculty have not.",
+    "context": "Maciej Cegłowski, writing up a Cornell summit on community-centered AI, describes a sharp split: people who had written code or worked with data using AI were convinced it is transformative, while humanities and social science scholars leaned toward dismissing it, and neither side could talk across the gap without sounding condescending. Simon Willison quoted the passage on December 19.",
+    "source": "Maciej Cegłowski, Notes From Atop the AI Summit",
+    "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
