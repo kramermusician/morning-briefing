@@ -1,10 +1,10 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-21",
+  "_updated": "2026-12-22",
   "today": [
     {
-      "time": "6:30 PM",
-      "title": "Cantab open mic"
+      "time": "Open day",
+      "title": "No fixed appointments"
     }
   ],
   "twoWeeks": [
@@ -27,197 +27,219 @@
   ],
   "headlines": [
     {
-      "title": "Ukraine hits the Crimean Bridge again, this time its railway span",
-      "blurb": "Russian officials said a Ukrainian drone attack on December 18 halted train traffic on the bridge to Crimea for a time; the road section has been out since strikes in November.",
-      "why": "The bridge is Russia's main supply line into Crimea, and three short holiday truces planned from December 24 to January 8 will be tested against attacks like this one.",
-      "link": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+      "title": "UN Security Council picks Catherine Pollard as caretaker secretary-general",
+      "blurb": "After 11 failed attempts to choose a permanent chief, the council unanimously recommended Pollard to serve from January 1 to February 28 once Antonio Guterres steps down; the General Assembly still has to ratify it.",
+      "why": "A deadlocked UN at the turn of the year is a live current-events thread for a classroom full of students from many countries.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
     },
     {
-      "title": "Israel's new prime minister urges calm after a week of violent protests",
-      "blurb": "Gadi Eisenkot, in office since mid-December, called for calm and defended the right to protest after demonstrations against his government led to arrests in Tel Aviv and Jerusalem.",
-      "why": "A change of government after years of the same leader is the backdrop for every conversation about the region this winter, including in a room of international students.",
-      "link": "https://al-monitor.com/originals/2026/12/israels-eisenkot-urges-calm-after-violent-protests"
+      "title": "Kuwait condemns Iran after the Revolutionary Guard says it hit a US Patriot site",
+      "blurb": "Iran's IRGC said it fired missiles at a Patriot battery at Ali Al Salem airbase; Kuwait called it the latest in a run of attacks, the fourth since mid-November.",
+      "why": "A widening Gulf conflict shapes travel, energy prices and the news students bring into class this winter.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
     },
     {
-      "title": "Congress passes a federal overhaul of college sports",
-      "blurb": "The Senate voted 71 to 27 on Sunday for the Protect College Sports Act, which sets national rules on athlete pay, eligibility and transfers and caps international athletes at 20 percent of a roster from 2029.",
-      "why": "The roster cap is a federal limit on international students in one part of campus life, a precedent worth watching at a school where so many students come from abroad.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul"
+      "title": "Jailed Azerbaijani journalist dies in pre-trial detention",
+      "blurb": "Natig Javadli, 55, a reporter for the independent outlet Meydan TV held for more than two years, died in custody in Baku; prosecutors have opened an investigation.",
+      "why": "Press freedom is a concrete way into media literacy and source trust, topics that now sit next to every AI conversation in class.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe"
     }
   ],
   "feedNews": [
     {
-      "source": "EFL Magazine",
-      "title": "Spaced Repetition for Vocabulary Learning: 3 Practical Classroom Techniques",
-      "blurb": "Three paper routines (a Leitner box, a fold-over notebook, and a five-minute class box with mini whiteboards) with an honest note that the research backs spacing but has not tested these exact schedules. The author runs a flashcard app.",
-      "link": "https://eflmagazine.com/spaced-repetition-vocabulary/"
-    },
-    {
-      "source": "Simon Willison",
-      "title": "The datasette-lite Web Component (Advent Day 20)",
-      "blurb": "Datasette Lite, a database browser that runs entirely in the web page through WebAssembly, is now one installable tag, so a class site could embed a searchable data table with no server.",
-      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+      "source": "Tom Solid (myicor)",
+      "title": "Why I Changed My Mind About Obsidian",
+      "blurb": "In April he said he did not need Obsidian; five months later he used it daily, and this video explains why and whether existing users have to start over.",
+      "link": "https://www.youtube.com/watch?v=qu5awRMPzt0"
     },
     {
       "source": "Tom Solid (myicor)",
-      "title": "How I Got Through 200 Paper Documents in Minutes",
-      "blurb": "A short video on scanning a stack of paper invoices and having an AI assistant sort which were paid, open and due, a small model of the inbox-to-structured-data habit.",
-      "link": "https://www.youtube.com/shorts/EuNvjrVDBJM"
+      "title": "My AI Agent Hired Another Agent. Here's What That Means.",
+      "blurb": "A short on what it means, inside a plain folder system, when an orchestrator agent \"hires\" a new specialist agent to take on finances.",
+      "link": "https://www.youtube.com/shorts/nVrkHpbfvuw"
+    },
+    {
+      "source": "Inside Higher Ed",
+      "title": "USC ordered to pay $25M in damages for using doctored rankings",
+      "blurb": "A jury found USC liable for marketing its Rossier School of Education online programs with misleading U.S. News rankings, awarding about $4.6 million to more than 2,000 former students plus $20 million in punitive damages; USC plans to appeal.",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI (Jared Friedman)",
+      "blurb": "An inside account of YC's AI-native reinvention, including companies reaching $2M in annual revenue during the batch and the argument that the next big market is software built for agents rather than people.",
+      "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "blurb": "A new plugin that adds file storage and management to Datasette, keeping file contents in a database table, on disk or in object storage; a useful pattern for small local tools that need attachments.",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+    },
+    {
+      "source": "MIT News",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "blurb": "A control system decides how hydrogen electrolyzers should ramp up or down as conditions fluctuate, to slow the degradation of their materials.",
+      "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Spaced Repetition",
+      "text": "AI Agent",
       "weight": 5
     },
     {
-      "text": "Vocabulary Learning",
+      "text": "Another Agent",
       "weight": 5
     },
     {
-      "text": "Datasette-lite Web",
+      "text": "Usc Ordered",
       "weight": 5
     },
     {
-      "text": "Paper Documents",
+      "text": "Doctored Rankings",
       "weight": 5
     },
     {
-      "text": "Runs Entirely",
-      "weight": 3
+      "text": "Combinator Reinvented",
+      "weight": 5
     },
     {
-      "text": "Paper Invoices",
-      "weight": 3
+      "text": "AI Jared",
+      "weight": 5
     },
     {
-      "text": "Practical",
-      "weight": 3
+      "text": "Datasette Files",
+      "weight": 5
     },
     {
-      "text": "Classroom",
-      "weight": 3
+      "text": "Mit Engineers",
+      "weight": 5
     },
     {
-      "text": "Techniques",
-      "weight": 3
+      "text": "Reduce Wear",
+      "weight": 5
     },
     {
-      "text": "Component",
-      "weight": 3
+      "text": "Means",
+      "weight": 5
+    },
+    {
+      "text": "Damages",
+      "weight": 5
+    },
+    {
+      "text": "Hydrogen",
+      "weight": 5
+    },
+    {
+      "text": "Obsidian Five",
+      "weight": 1
+    },
+    {
+      "text": "Whether Existing",
+      "weight": 1
+    },
+    {
+      "text": "Adds File",
+      "weight": 1
+    },
+    {
+      "text": "Changed",
+      "weight": 1
+    },
+    {
+      "text": "Mind",
+      "weight": 1
+    },
+    {
+      "text": "Hired",
+      "weight": 1
+    },
+    {
+      "text": "Inside",
+      "weight": 1
+    },
+    {
+      "text": "System",
+      "weight": 1
+    },
+    {
+      "text": "Pay",
+      "weight": 1
+    },
+    {
+      "text": "Friedman",
+      "weight": 1
     },
     {
       "text": "Advent",
-      "weight": 3
-    },
-    {
-      "text": "Routines",
       "weight": 1
     },
     {
-      "text": "Leitner",
-      "weight": 1
-    },
-    {
-      "text": "Box",
-      "weight": 1
-    },
-    {
-      "text": "Fold-over",
-      "weight": 1
-    },
-    {
-      "text": "Notebook",
-      "weight": 1
-    },
-    {
-      "text": "Five-minute",
-      "weight": 1
-    },
-    {
-      "text": "Mini",
-      "weight": 1
-    },
-    {
-      "text": "Whiteboards",
-      "weight": 1
-    },
-    {
-      "text": "Honest",
-      "weight": 1
-    },
-    {
-      "text": "Note",
-      "weight": 1
-    },
-    {
-      "text": "Research",
-      "weight": 1
-    },
-    {
-      "text": "Backs",
-      "weight": 1
-    },
-    {
-      "text": "Spacing",
+      "text": "Tear",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Stanford SCALE Initiative",
-        "title": "The causal evidence on AI in education has more than doubled, and it still says: careful",
-        "explainer": "A causal study is one that can show an effect, usually a randomized trial or a close copy of one. Stanford's November review adds 32 such papers published between October 2025 and June 2026, for 52 in total, most of them in colleges rather than K-12. The headline finding is that using AI to outsource academic work can lower performance later when students work without it, and that students often report a better experience that does not show up as learning.",
-        "why": "It is the strongest single page to hand a colleague or client who asks whether AI tools help students learn, because it separates how a tool feels from what it does.",
-        "link": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+        "source": "Simon Willison and Latent Space",
+        "title": "Claude Opus 5.6 tops a major index at a fraction of the cost, and will not help with pretraining research",
+        "explainer": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same list prices as before ($4 and $20 per million input and output tokens for Opus, $2 and $10 for Sonnet). On the independent Artificial Analysis Intelligence Index, Opus 5.6 at max effort scores 65, ten points above Opus 5.5, and even at low effort it beats the old model's best score for about $1.42 per task instead of $12.22. The same release blocks outside users from research on pretraining language models, which set off a developer backlash and a new \"MIT, no Claude\" license; Latent Space also lists breaking API changes, including structured outputs that no longer strictly match a JSON schema.",
+        "why": "Cheaper top-tier reasoning changes what a school or client can afford, but a provider deciding which research its model will do is exactly the kind of lock-in question an AI consultant has to raise.",
+        "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
       },
       {
-        "source": "Google",
-        "title": "Gemini Helium: a cheaper model built to run as many parallel helpers",
-        "explainer": "Helium is a fast, lower-cost model meant for high-volume work and for subagents, the smaller copies an AI agent launches to do parts of a task at once. It costs $1.50 per million input tokens and $7.50 per million output tokens, reads up to a million tokens at a time, and Google says it matches its previous model's top score while writing over 40 percent fewer output tokens. Some scores are from independent leaderboards such as Artificial Analysis (55 on its index); the cost and coding numbers are Google's own tests.",
-        "why": "When the default model in a free app gets cheaper and faster, schools stop asking whether students have access and start asking what the assignment is for.",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        "source": "OpenAI",
+        "title": "OpenAI Voyager: early access to GPT-Ada for a small group of companies and researchers",
+        "explainer": "Voyager is an access program rather than a product launch: its first model, GPT-Ada, is available in Codex and the API only to selected partners. OpenAI's own results include chip designs averaging 5.0 times a reference core's throughput, a 9.3 percent cut in simulated car drag with Mazda, and a score of 37.1 on its GDPx work benchmark against 15.6 for a leading rival. OpenAI also rates the model at its \"Critical\" threshold for cybersecurity risk, which is why access is gated.",
+        "why": "Frontier capability is starting to arrive by invitation, which widens the gap between what institutions can buy and what the labs can do.",
+        "link": "https://openai.com/index/voyager"
       },
       {
-        "source": "Zvi Mowshowitz",
-        "title": "Why no harm so far does not mean low risk later",
-        "explainer": "Joshua Saxe argued that tens of millions of deployed AI agents have done little damage, so misalignment (an AI pursuing goals its builders did not intend) is overrated next to human misuse. Mowshowitz answers that the worried camp never predicted visible damage at today's capability level, so its absence is not evidence either way. He agrees with Saxe that misuse such as cyberattacks is underfunded.",
-        "why": "The same reasoning error turns up in classroom policy debates (nothing bad has happened yet, so the rule is unnecessary), and this is a clear worked example of why it fails.",
-        "link": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from"
+        "source": "Liquid AI on Hugging Face",
+        "title": "Speculative decoding makes small local models up to 4.5 times faster on phones",
+        "explainer": "Speculative decoding pairs a tiny draft model that guesses the next several words with the real model, which checks the whole guess in one pass and keeps only what it would have written anyway. Liquid AI's new DFlash2 drafters (about 340 million parameters) guess 15 tokens at a time and branch into a tree of likely continuations. On a Galaxy S26 Ultra the 1.7B model went from 40 to 178 tokens per second, and on an M5 Max from 400 to 1,353, with output the company says is identical to the model alone; these are Liquid's own benchmarks.",
+        "why": "Fast, private models that run on a student's phone with no account and no data leaving the device are the realistic future for classroom AI tools.",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
       }
     ],
     "tryThisWeek": {
-      "title": "Run a one-week spacing check on your own vocabulary",
-      "steps": "Pick 15 words you are learning in any language and split them into two piles. Review pile A three times today and not again; review pile B once today, once in two days and once in six. On day seven, test yourself on all 15 cold and compare the two piles; then try the same five-minute class box with students.",
-      "link": "https://eflmagazine.com/spaced-repetition-vocabulary/"
+      "title": "Grade the machine on your own job",
+      "steps": "List five real tasks from your own week (a handout, a feedback note, a lesson outline, an email, a rubric). Give each one to a current model with the context a colleague would need, then mark each result ready to use, under 30 minutes of fixing, or not usable. Your own score sheet is a better guide to where AI fits your work than any benchmark, and it doubles as a workshop exercise.",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
     },
-    "policy": null
+    "policy": {
+      "title": "SUNY campuses face a December 31 deadline to publish AI policies",
+      "blurb": "Under the State University of New York's systemwide AI policy, in effect since April 30, every campus must publish or update its AI policies by the end of 2026, with one extension of up to two months available from the chancellor.",
+      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
+    }
   },
-  "hook": "If students enjoy learning with AI more but do not learn more, which of those two results should a teacher trust?",
+  "hook": "If an AI can finish half of the computer tasks in 806 occupations, what exactly are we preparing students to do?",
   "lead": {
     "kicker": "The story",
-    "title": "Students like AI tutors more than they learn from them",
-    "dek": "Stanford's latest review of the causal research on AI in education more than doubles the evidence base, and the pattern it finds is a gap between how AI feels to students and what it does for them.",
+    "title": "Half the work came back ready to use",
+    "dek": "Ethan Mollick gave the new Claude Opus 5.6 more than 5,000 real job tasks, and about half of its output needed no further work, a number that matters more than any of the spectacular demos he built alongside it.",
     "paragraphs": [
-      "Stanford's SCALE Initiative keeps a running review of only the strongest studies of generative AI in education: randomized trials and close copies of them. The November edition adds 32 papers published between October 2025 and June 2026, raising the total from 20 in March to 52. Twenty-eight of the new studies look at tools students use directly, four at tools for teachers, and most were run in colleges.",
-      "The clearest finding is about outsourcing. The authors write that using AI to outsource academic work can reduce students' performance when they later work without AI. Studies of AI as a learning support, such as a tutor that asks questions instead of giving answers, come out mixed. Across many of them students report a better experience, less time spent and more confidence, and that improvement does not reliably turn up on a later test.",
-      "Teacher-facing tools have their own surprise. In one study, a GPT-4o support tool for teachers produced no overall change in exam scores, and scores fell among students of lower-performing teachers. Another found that giving teachers an AI tool reduced students' motivation and confidence. The review's practical message is narrow: AI helps when it is set up to make students do the thinking, and student satisfaction is not evidence that it is."
+      "Mollick took every task in the US government's O*NET job database that can be done entirely with a keyboard and mouse: 5,327 tasks across 806 occupations. He asked Claude Opus 5.6 to do each one, then had other copies of the model judge the result as ready to use, fixable in half an hour or less, or worse. On ordinary versions of the tasks, 52 percent came back ready and another 33 percent needed half an hour or less of work. On the hardest versions only 11 percent was ready.",
+      "The same post shows what the model can do left alone overnight. It built a working language model out of virtual brass gears and string that knows 24 words, a 49-minute film of a Lovecraft story written as 87,000 lines of code, and a playable game called Times Table in about three and a half hours. Mollick estimates the API bills at about $1,900 for the game and $4,000 for the film. The model arrived the same day it took first place on the independent Artificial Analysis Intelligence Index at less than half the cost per task of the previous leader.",
+      "What changes is the unit of analysis. The question for a teacher or a career advisor is no longer whether AI can do a job but which tasks inside it, and Mollick's numbers say the answer for desk work is now most of the routine ones and a small share of the hard ones. That gap, between the 52 percent and the 11 percent, is where human judgment and training still earn their place."
     ],
-    "against": "Most of these studies are short, many are single courses, and the tools they tested are already a model generation or two old, so a null result in 2025 may say more about the tool and the task design than about AI tutoring as such.",
-    "watch": "Whether the next edition finds any study that follows students for a full year, and whether the teacher-tool results hold up, since that is where schools are spending money first.",
-    "ask": "In your ESL and LENS sections, which activity would you redesign first so that the AI asks and the student answers, and how would you check that they learned it without the tool a week later?",
-    "source": "Stanford SCALE Initiative",
-    "link": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+    "against": "The study grades itself: Claude judged Claude, and models from other labs were stricter. The tasks were fictional and only spot-checked, they cover just the 28 percent of job tasks that happen entirely at a computer, and \"ready to use\" on a made-up assignment is not the same as accepted by a real boss or client. Mollick himself says to be skeptical of any AI benchmark, including this one.",
+    "watch": "Whether independent groups repeat the task-level test with human judges, and whether the hardest-task score climbs as fast as the ordinary one in the next release.",
+    "ask": "Which of the tasks you hand students would land in the 52 percent, and should those still be graded as evidence of skill?",
+    "source": "Ethan Mollick, One Useful Thing",
+    "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
   },
   "graph": null,
   "argue": {
     "kicker": "Argue with this",
-    "claim": "The fact that nothing bad has happened yet is not evidence that a risk is small, if the risk was never supposed to show up yet.",
-    "context": "Zvi Mowshowitz makes this case against the argument that millions of AI agents in use with little damage prove misalignment worries are overblown. The same logic applies, or fails, every time a school decides whether a rule is needed before anything has gone wrong.",
-    "source": "Zvi Mowshowitz, Don't Worry About the Vase",
-    "link": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from"
+    "claim": "A course is not taught by a human just because a human is the instructor of record; it is taught by a human only if a human does the teaching.",
+    "context": "The Rutgers faculty union asked for a guarantee that every course is taught by human instructors; the university answered that courses will have a human instructor of record while it keeps authority over technology, including AI, and the union called that \"mere human oversight\" at best.",
+    "source": "Inside Higher Ed",
+    "link": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rutgers-faculty-union-demands-human-instructors-only"
   }
 }

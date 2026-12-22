@@ -1,12 +1,12 @@
 window.BRIEFING = {
-  "date": "2026-12-21",
-  "builtAt": "2026-12-21",
-  "dayName": "Monday",
-  "dateLong": "December 21, 2026",
-  "coverLine": "16 things shipped this week. 4 P1s on the board. Torch go-live has gone quiet.",
-  "yesterdayLabel": "Sunday",
+  "date": "2026-12-22",
+  "builtAt": "2026-12-22",
+  "dayName": "Tuesday",
+  "dateLong": "December 22, 2026",
+  "coverLine": "10 things shipped this week. 4 P1s on the board. Torch go-live has gone quiet.",
+  "yesterdayLabel": "Monday",
   "yesterday": [],
-  "weekWinCount": 16,
+  "weekWinCount": 10,
   "weekHighlights": [
     {
       "text": "Brassy built: a Clippy-style sousaphone in the LHUM400 week 1 deck that hears a spoken request (local Whisper), has a l…"
@@ -32,72 +32,72 @@ window.BRIEFING = {
       {
         "title": "Torch go-live",
         "next": "Done when all three are in the rooms and each AI has posted once",
-        "age": 15,
+        "age": 16,
         "stale": true
       },
       {
         "title": "Fire test backup",
         "next": "List what else lives only on the mini (Owner's Inbox, root JSON files), confirm Time Machine has a real backup, then a…",
-        "age": 26,
+        "age": 27,
         "stale": true
       },
       {
         "title": "KRAMOS under git",
         "next": "Laptop branch over SSH, laptop Time Machine drive, Rook's Firebase rules check",
-        "age": 36,
+        "age": 37,
         "stale": true
       },
       {
         "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
         "next": "Done when a test audit lands in the Sheet from the live page",
-        "age": 5,
+        "age": 6,
         "stale": false
       }
     ],
     "p2": [
       {
+        "title": "Field loop 1, Brassy and Bongo learn from class",
+        "next": "Kramer's yes, then add the request log before LHUM400 week 1 (Jan 21)",
+        "age": 1,
+        "stale": false
+      },
+      {
+        "title": "Field loop 2, Lens v2 drop-off report",
+        "next": "Kramer picks Firebase Analytics vs a small Firestore counter, then Mason writes the event list",
+        "age": 1,
+        "stale": false
+      },
+      {
+        "title": "Field loop 3, Tripwire on the public edges",
+        "next": "Rook reads current Worker logs for a baseline",
+        "age": 1,
+        "stale": false
+      },
+      {
         "title": "Brassy, the voice bass assistant in slideshows",
         "next": "Kramer listens in the week 1 deck (Play for me, \"Bongo, join in\", \"a 32 bar AABA in Bb\", \"big finish\") and voice gets…",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "ESL interactive syllabi",
         "next": "Kramer's iPhone VoiceOver check after the push, and his three calls at the bottom of the file before the images",
-        "age": 2,
+        "age": 3,
         "stale": false
       },
       {
         "title": "LHUM400 Spring 2027 syllabus",
         "next": "His read, then per-section PDFs and the Canvas entry (Canvas tab on port 8723); the Private Client Work video and week…",
-        "age": 2,
-        "stale": false
-      },
-      {
-        "title": "Log Claude back in on the mini",
-        "next": "Done when a briefing run on the mini loads the calendar",
-        "age": 2,
-        "stale": false
-      },
-      {
-        "title": "Interview Leo Blanco about his first month with the system",
-        "next": "Ask Leo for a time",
-        "age": 2,
-        "stale": false
-      },
-      {
-        "title": "Word Juggler classroom mode",
-        "next": "Kramer answers the four questions in the README (v2 backlog) and tries hand tracking in the real room",
-        "age": 10,
+        "age": 3,
         "stale": false
       }
     ],
-    "p2Total": 109
+    "p2Total": 112
   },
   "today": [
     {
-      "time": "6:30 PM",
-      "title": "Cantab open mic"
+      "time": "Open day",
+      "title": "No fixed appointments"
     }
   ],
   "twoWeeks": [
@@ -132,452 +132,508 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "Ukraine hits the Crimean Bridge again, this time its railway span",
-      "blurb": "Russian officials said a Ukrainian drone attack on December 18 halted train traffic on the bridge to Crimea for a time; the road section has been out since strikes in November.",
-      "why": "The bridge is Russia's main supply line into Crimea, and three short holiday truces planned from December 24 to January 8 will be tested against attacks like this one.",
-      "link": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+      "title": "UN Security Council picks Catherine Pollard as caretaker secretary-general",
+      "blurb": "After 11 failed attempts to choose a permanent chief, the council unanimously recommended Pollard to serve from January 1 to February 28 once Antonio Guterres steps down; the General Assembly still has to ratify it.",
+      "why": "A deadlocked UN at the turn of the year is a live current-events thread for a classroom full of students from many countries.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
     },
     {
-      "title": "Israel's new prime minister urges calm after a week of violent protests",
-      "blurb": "Gadi Eisenkot, in office since mid-December, called for calm and defended the right to protest after demonstrations against his government led to arrests in Tel Aviv and Jerusalem.",
-      "why": "A change of government after years of the same leader is the backdrop for every conversation about the region this winter, including in a room of international students.",
-      "link": "https://al-monitor.com/originals/2026/12/israels-eisenkot-urges-calm-after-violent-protests"
+      "title": "Kuwait condemns Iran after the Revolutionary Guard says it hit a US Patriot site",
+      "blurb": "Iran's IRGC said it fired missiles at a Patriot battery at Ali Al Salem airbase; Kuwait called it the latest in a run of attacks, the fourth since mid-November.",
+      "why": "A widening Gulf conflict shapes travel, energy prices and the news students bring into class this winter.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
     },
     {
-      "title": "Congress passes a federal overhaul of college sports",
-      "blurb": "The Senate voted 71 to 27 on Sunday for the Protect College Sports Act, which sets national rules on athlete pay, eligibility and transfers and caps international athletes at 20 percent of a roster from 2029.",
-      "why": "The roster cap is a federal limit on international students in one part of campus life, a precedent worth watching at a school where so many students come from abroad.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul"
+      "title": "Jailed Azerbaijani journalist dies in pre-trial detention",
+      "blurb": "Natig Javadli, 55, a reporter for the independent outlet Meydan TV held for more than two years, died in custody in Baku; prosecutors have opened an investigation.",
+      "why": "Press freedom is a concrete way into media literacy and source trust, topics that now sit next to every AI conversation in class.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe"
     }
   ],
   "feedNews": [
     {
-      "source": "EFL Magazine",
-      "title": "Spaced Repetition for Vocabulary Learning: 3 Practical Classroom Techniques",
-      "blurb": "Three paper routines (a Leitner box, a fold-over notebook, and a five-minute class box with mini whiteboards) with an honest note that the research backs spacing but has not tested these exact schedules. The author runs a flashcard app.",
-      "link": "https://eflmagazine.com/spaced-repetition-vocabulary/"
-    },
-    {
-      "source": "Simon Willison",
-      "title": "The datasette-lite Web Component (Advent Day 20)",
-      "blurb": "Datasette Lite, a database browser that runs entirely in the web page through WebAssembly, is now one installable tag, so a class site could embed a searchable data table with no server.",
-      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+      "source": "Tom Solid (myicor)",
+      "title": "Why I Changed My Mind About Obsidian",
+      "blurb": "In April he said he did not need Obsidian; five months later he used it daily, and this video explains why and whether existing users have to start over.",
+      "link": "https://www.youtube.com/watch?v=qu5awRMPzt0"
     },
     {
       "source": "Tom Solid (myicor)",
-      "title": "How I Got Through 200 Paper Documents in Minutes",
-      "blurb": "A short video on scanning a stack of paper invoices and having an AI assistant sort which were paid, open and due, a small model of the inbox-to-structured-data habit.",
-      "link": "https://www.youtube.com/shorts/EuNvjrVDBJM"
+      "title": "My AI Agent Hired Another Agent. Here's What That Means.",
+      "blurb": "A short on what it means, inside a plain folder system, when an orchestrator agent \"hires\" a new specialist agent to take on finances.",
+      "link": "https://www.youtube.com/shorts/nVrkHpbfvuw"
+    },
+    {
+      "source": "Inside Higher Ed",
+      "title": "USC ordered to pay $25M in damages for using doctored rankings",
+      "blurb": "A jury found USC liable for marketing its Rossier School of Education online programs with misleading U.S. News rankings, awarding about $4.6 million to more than 2,000 former students plus $20 million in punitive damages; USC plans to appeal.",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI (Jared Friedman)",
+      "blurb": "An inside account of YC's AI-native reinvention, including companies reaching $2M in annual revenue during the batch and the argument that the next big market is software built for agents rather than people.",
+      "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "blurb": "A new plugin that adds file storage and management to Datasette, keeping file contents in a database table, on disk or in object storage; a useful pattern for small local tools that need attachments.",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+    },
+    {
+      "source": "MIT News",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "blurb": "A control system decides how hydrogen electrolyzers should ramp up or down as conditions fluctuate, to slow the degradation of their materials.",
+      "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
     }
   ],
   "wordCloud": [
     {
-      "text": "Spaced Repetition",
+      "text": "AI Agent",
       "weight": 5
     },
     {
-      "text": "Vocabulary Learning",
+      "text": "Another Agent",
       "weight": 5
     },
     {
-      "text": "Datasette-lite Web",
+      "text": "Usc Ordered",
       "weight": 5
     },
     {
-      "text": "Paper Documents",
+      "text": "Doctored Rankings",
       "weight": 5
     },
     {
-      "text": "Runs Entirely",
-      "weight": 3
+      "text": "Combinator Reinvented",
+      "weight": 5
     },
     {
-      "text": "Paper Invoices",
-      "weight": 3
+      "text": "AI Jared",
+      "weight": 5
     },
     {
-      "text": "Practical",
-      "weight": 3
+      "text": "Datasette Files",
+      "weight": 5
     },
     {
-      "text": "Classroom",
-      "weight": 3
+      "text": "Mit Engineers",
+      "weight": 5
     },
     {
-      "text": "Techniques",
-      "weight": 3
+      "text": "Reduce Wear",
+      "weight": 5
     },
     {
-      "text": "Component",
-      "weight": 3
+      "text": "Means",
+      "weight": 5
+    },
+    {
+      "text": "Damages",
+      "weight": 5
+    },
+    {
+      "text": "Hydrogen",
+      "weight": 5
+    },
+    {
+      "text": "Obsidian Five",
+      "weight": 1
+    },
+    {
+      "text": "Whether Existing",
+      "weight": 1
+    },
+    {
+      "text": "Adds File",
+      "weight": 1
+    },
+    {
+      "text": "Changed",
+      "weight": 1
+    },
+    {
+      "text": "Mind",
+      "weight": 1
+    },
+    {
+      "text": "Hired",
+      "weight": 1
+    },
+    {
+      "text": "Inside",
+      "weight": 1
+    },
+    {
+      "text": "System",
+      "weight": 1
+    },
+    {
+      "text": "Pay",
+      "weight": 1
+    },
+    {
+      "text": "Friedman",
+      "weight": 1
     },
     {
       "text": "Advent",
-      "weight": 3
-    },
-    {
-      "text": "Routines",
       "weight": 1
     },
     {
-      "text": "Leitner",
-      "weight": 1
-    },
-    {
-      "text": "Box",
-      "weight": 1
-    },
-    {
-      "text": "Fold-over",
-      "weight": 1
-    },
-    {
-      "text": "Notebook",
-      "weight": 1
-    },
-    {
-      "text": "Five-minute",
-      "weight": 1
-    },
-    {
-      "text": "Mini",
-      "weight": 1
-    },
-    {
-      "text": "Whiteboards",
-      "weight": 1
-    },
-    {
-      "text": "Honest",
-      "weight": 1
-    },
-    {
-      "text": "Note",
-      "weight": 1
-    },
-    {
-      "text": "Research",
-      "weight": 1
-    },
-    {
-      "text": "Backs",
-      "weight": 1
-    },
-    {
-      "text": "Spacing",
+      "text": "Tear",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Stanford SCALE Initiative",
-        "title": "The causal evidence on AI in education has more than doubled, and it still says: careful",
-        "explainer": "A causal study is one that can show an effect, usually a randomized trial or a close copy of one. Stanford's November review adds 32 such papers published between October 2025 and June 2026, for 52 in total, most of them in colleges rather than K-12. The headline finding is that using AI to outsource academic work can lower performance later when students work without it, and that students often report a better experience that does not show up as learning.",
-        "why": "It is the strongest single page to hand a colleague or client who asks whether AI tools help students learn, because it separates how a tool feels from what it does.",
-        "link": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+        "source": "Simon Willison and Latent Space",
+        "title": "Claude Opus 5.6 tops a major index at a fraction of the cost, and will not help with pretraining research",
+        "explainer": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same list prices as before ($4 and $20 per million input and output tokens for Opus, $2 and $10 for Sonnet). On the independent Artificial Analysis Intelligence Index, Opus 5.6 at max effort scores 65, ten points above Opus 5.5, and even at low effort it beats the old model's best score for about $1.42 per task instead of $12.22. The same release blocks outside users from research on pretraining language models, which set off a developer backlash and a new \"MIT, no Claude\" license; Latent Space also lists breaking API changes, including structured outputs that no longer strictly match a JSON schema.",
+        "why": "Cheaper top-tier reasoning changes what a school or client can afford, but a provider deciding which research its model will do is exactly the kind of lock-in question an AI consultant has to raise.",
+        "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
       },
       {
-        "source": "Google",
-        "title": "Gemini Helium: a cheaper model built to run as many parallel helpers",
-        "explainer": "Helium is a fast, lower-cost model meant for high-volume work and for subagents, the smaller copies an AI agent launches to do parts of a task at once. It costs $1.50 per million input tokens and $7.50 per million output tokens, reads up to a million tokens at a time, and Google says it matches its previous model's top score while writing over 40 percent fewer output tokens. Some scores are from independent leaderboards such as Artificial Analysis (55 on its index); the cost and coding numbers are Google's own tests.",
-        "why": "When the default model in a free app gets cheaper and faster, schools stop asking whether students have access and start asking what the assignment is for.",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        "source": "OpenAI",
+        "title": "OpenAI Voyager: early access to GPT-Ada for a small group of companies and researchers",
+        "explainer": "Voyager is an access program rather than a product launch: its first model, GPT-Ada, is available in Codex and the API only to selected partners. OpenAI's own results include chip designs averaging 5.0 times a reference core's throughput, a 9.3 percent cut in simulated car drag with Mazda, and a score of 37.1 on its GDPx work benchmark against 15.6 for a leading rival. OpenAI also rates the model at its \"Critical\" threshold for cybersecurity risk, which is why access is gated.",
+        "why": "Frontier capability is starting to arrive by invitation, which widens the gap between what institutions can buy and what the labs can do.",
+        "link": "https://openai.com/index/voyager"
       },
       {
-        "source": "Zvi Mowshowitz",
-        "title": "Why no harm so far does not mean low risk later",
-        "explainer": "Joshua Saxe argued that tens of millions of deployed AI agents have done little damage, so misalignment (an AI pursuing goals its builders did not intend) is overrated next to human misuse. Mowshowitz answers that the worried camp never predicted visible damage at today's capability level, so its absence is not evidence either way. He agrees with Saxe that misuse such as cyberattacks is underfunded.",
-        "why": "The same reasoning error turns up in classroom policy debates (nothing bad has happened yet, so the rule is unnecessary), and this is a clear worked example of why it fails.",
-        "link": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from"
+        "source": "Liquid AI on Hugging Face",
+        "title": "Speculative decoding makes small local models up to 4.5 times faster on phones",
+        "explainer": "Speculative decoding pairs a tiny draft model that guesses the next several words with the real model, which checks the whole guess in one pass and keeps only what it would have written anyway. Liquid AI's new DFlash2 drafters (about 340 million parameters) guess 15 tokens at a time and branch into a tree of likely continuations. On a Galaxy S26 Ultra the 1.7B model went from 40 to 178 tokens per second, and on an M5 Max from 400 to 1,353, with output the company says is identical to the model alone; these are Liquid's own benchmarks.",
+        "why": "Fast, private models that run on a student's phone with no account and no data leaving the device are the realistic future for classroom AI tools.",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
       }
     ],
     "tryThisWeek": {
-      "title": "Run a one-week spacing check on your own vocabulary",
-      "steps": "Pick 15 words you are learning in any language and split them into two piles. Review pile A three times today and not again; review pile B once today, once in two days and once in six. On day seven, test yourself on all 15 cold and compare the two piles; then try the same five-minute class box with students.",
-      "link": "https://eflmagazine.com/spaced-repetition-vocabulary/"
+      "title": "Grade the machine on your own job",
+      "steps": "List five real tasks from your own week (a handout, a feedback note, a lesson outline, an email, a rubric). Give each one to a current model with the context a colleague would need, then mark each result ready to use, under 30 minutes of fixing, or not usable. Your own score sheet is a better guide to where AI fits your work than any benchmark, and it doubles as a workshop exercise.",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
     },
-    "policy": null
+    "policy": {
+      "title": "SUNY campuses face a December 31 deadline to publish AI policies",
+      "blurb": "Under the State University of New York's systemwide AI policy, in effect since April 30, every campus must publish or update its AI policies by the end of 2026, with one extension of up to two months available from the chancellor.",
+      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
+    }
   },
-  "channels": {
-    "items": [
-      {
-        "source": "Kaiexplainsyt",
-        "title": "China Just Made Your Cheap SSDs Beat RAM for AI Memory",
-        "date": "2026-12-19",
-        "take": "Reuse or save long-prompt state on the mini's local models (stable prefix first) instead of re-reading it; test with cold vs warm gemma4 timing.",
-        "link": "https://www.youtube.com/watch?v=Dy-Jf_v8HFU"
-      }
-    ]
-  },
-  "hook": "If students enjoy learning with AI more but do not learn more, which of those two results should a teacher trust?",
+  "channels": null,
+  "hook": "If an AI can finish half of the computer tasks in 806 occupations, what exactly are we preparing students to do?",
   "lead": {
     "kicker": "The story",
-    "title": "Students like AI tutors more than they learn from them",
-    "dek": "Stanford's latest review of the causal research on AI in education more than doubles the evidence base, and the pattern it finds is a gap between how AI feels to students and what it does for them.",
+    "title": "Half the work came back ready to use",
+    "dek": "Ethan Mollick gave the new Claude Opus 5.6 more than 5,000 real job tasks, and about half of its output needed no further work, a number that matters more than any of the spectacular demos he built alongside it.",
     "paragraphs": [
-      "Stanford's SCALE Initiative keeps a running review of only the strongest studies of generative AI in education: randomized trials and close copies of them. The November edition adds 32 papers published between October 2025 and June 2026, raising the total from 20 in March to 52. Twenty-eight of the new studies look at tools students use directly, four at tools for teachers, and most were run in colleges.",
-      "The clearest finding is about outsourcing. The authors write that using AI to outsource academic work can reduce students' performance when they later work without AI. Studies of AI as a learning support, such as a tutor that asks questions instead of giving answers, come out mixed. Across many of them students report a better experience, less time spent and more confidence, and that improvement does not reliably turn up on a later test.",
-      "Teacher-facing tools have their own surprise. In one study, a GPT-4o support tool for teachers produced no overall change in exam scores, and scores fell among students of lower-performing teachers. Another found that giving teachers an AI tool reduced students' motivation and confidence. The review's practical message is narrow: AI helps when it is set up to make students do the thinking, and student satisfaction is not evidence that it is."
+      "Mollick took every task in the US government's O*NET job database that can be done entirely with a keyboard and mouse: 5,327 tasks across 806 occupations. He asked Claude Opus 5.6 to do each one, then had other copies of the model judge the result as ready to use, fixable in half an hour or less, or worse. On ordinary versions of the tasks, 52 percent came back ready and another 33 percent needed half an hour or less of work. On the hardest versions only 11 percent was ready.",
+      "The same post shows what the model can do left alone overnight. It built a working language model out of virtual brass gears and string that knows 24 words, a 49-minute film of a Lovecraft story written as 87,000 lines of code, and a playable game called Times Table in about three and a half hours. Mollick estimates the API bills at about $1,900 for the game and $4,000 for the film. The model arrived the same day it took first place on the independent Artificial Analysis Intelligence Index at less than half the cost per task of the previous leader.",
+      "What changes is the unit of analysis. The question for a teacher or a career advisor is no longer whether AI can do a job but which tasks inside it, and Mollick's numbers say the answer for desk work is now most of the routine ones and a small share of the hard ones. That gap, between the 52 percent and the 11 percent, is where human judgment and training still earn their place."
     ],
-    "against": "Most of these studies are short, many are single courses, and the tools they tested are already a model generation or two old, so a null result in 2025 may say more about the tool and the task design than about AI tutoring as such.",
-    "watch": "Whether the next edition finds any study that follows students for a full year, and whether the teacher-tool results hold up, since that is where schools are spending money first.",
-    "ask": "In your ESL and LENS sections, which activity would you redesign first so that the AI asks and the student answers, and how would you check that they learned it without the tool a week later?",
-    "source": "Stanford SCALE Initiative",
-    "link": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+    "against": "The study grades itself: Claude judged Claude, and models from other labs were stricter. The tasks were fictional and only spot-checked, they cover just the 28 percent of job tasks that happen entirely at a computer, and \"ready to use\" on a made-up assignment is not the same as accepted by a real boss or client. Mollick himself says to be skeptical of any AI benchmark, including this one.",
+    "watch": "Whether independent groups repeat the task-level test with human judges, and whether the hardest-task score climbs as fast as the ordinary one in the next release.",
+    "ask": "Which of the tasks you hand students would land in the 52 percent, and should those still be graded as evidence of skill?",
+    "source": "Ethan Mollick, One Useful Thing",
+    "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
   },
   "korean": {
-    "id": "ko-read-01",
+    "id": "zh-read-01",
     "n": 1,
     "title": "A small cafe",
     "challenge": {
-      "ko": "분위기",
-      "en": "atmosphere; mood (of a place)",
-      "rank": 404
+      "word": "安静",
+      "r": "ānjìng",
+      "en": "quiet; peaceful",
+      "ko": "安静"
     },
     "sentences": [
       {
-        "ko": "오늘 아침에 친구하고 작은 카페에 갔어요.",
-        "en": "This morning I went to a small cafe with a friend.",
+        "text": "今天早上我和朋友去了一家小咖啡店。",
+        "en": "This morning I went to a small coffee shop with a friend.",
         "tokens": [
           {
-            "t": "오늘",
-            "lemma": "오늘",
+            "t": "今天",
+            "lemma": "今天",
+            "r": "jīntiān",
             "en": "today"
           },
           {
-            "t": "아침에",
-            "lemma": "아침",
-            "en": "in the morning",
-            "note": "에 marks time"
+            "t": "早上",
+            "lemma": "早上",
+            "r": "zǎoshang",
+            "en": "morning"
           },
           {
-            "t": "친구하고",
-            "lemma": "친구",
-            "en": "with a friend",
-            "note": "하고 = with"
+            "t": "我",
+            "lemma": "我",
+            "r": "wǒ",
+            "en": "I"
           },
           {
-            "t": "작은",
-            "lemma": "작다",
-            "en": "small",
-            "note": "-은 turns an adjective into 'small ...'"
+            "t": "和",
+            "lemma": "和",
+            "r": "hé",
+            "en": "with"
           },
           {
-            "t": "카페에",
-            "lemma": "카페",
-            "en": "to the cafe",
-            "note": "에 marks where you go"
+            "t": "朋友",
+            "lemma": "朋友",
+            "r": "péngyou",
+            "en": "friend"
           },
           {
-            "t": "갔어요",
-            "lemma": "가다",
+            "t": "去了",
+            "lemma": "去",
+            "r": "qù le",
             "en": "went",
-            "note": "past tense -았어요"
+            "note": "了 marks a finished action"
+          },
+          {
+            "t": "一家",
+            "lemma": "家",
+            "r": "yì jiā",
+            "en": "a (shop)",
+            "note": "家 is the measure word for shops"
+          },
+          {
+            "t": "小",
+            "lemma": "小",
+            "r": "xiǎo",
+            "en": "small"
+          },
+          {
+            "t": "咖啡店",
+            "lemma": "咖啡店",
+            "r": "kāfēidiàn",
+            "en": "coffee shop"
           }
-        ]
+        ],
+        "ko": "今天早上我和朋友去了一家小咖啡店。"
       },
       {
-        "ko": "카페 안은 조용하고 음악이 좋아서 분위기가 아주 따뜻했어요.",
-        "en": "Inside the cafe it was quiet and the music was good, so the atmosphere was very warm.",
+        "text": "那里很安静，我们喝了两杯热茶。",
+        "en": "It was quiet there, and we drank two cups of hot tea.",
         "tokens": [
           {
-            "t": "카페",
-            "lemma": "카페",
-            "en": "cafe"
+            "t": "那里",
+            "lemma": "那里",
+            "r": "nàlǐ",
+            "en": "there"
           },
           {
-            "t": "안은",
-            "lemma": "안",
-            "en": "inside",
-            "note": "은 = topic: as for inside"
-          },
-          {
-            "t": "조용하고",
-            "lemma": "조용하다",
-            "en": "quiet and",
-            "note": "-고 = and"
-          },
-          {
-            "t": "음악이",
-            "lemma": "음악",
-            "en": "the music",
-            "note": "이 = subject"
-          },
-          {
-            "t": "좋아서",
-            "lemma": "좋다",
-            "en": "was good, so",
-            "note": "-아서 = so / because"
-          },
-          {
-            "t": "분위기가",
-            "lemma": "분위기",
-            "en": "the atmosphere",
-            "challenge": true
-          },
-          {
-            "t": "아주",
-            "lemma": "아주",
+            "t": "很",
+            "lemma": "很",
+            "r": "hěn",
             "en": "very"
           },
           {
-            "t": "따뜻했어요",
-            "lemma": "따뜻하다",
-            "en": "was warm",
-            "note": "past tense"
-          }
-        ]
-      },
-      {
-        "ko": "우리는 커피를 마시면서 두 시간 동안 얘기했어요.",
-        "en": "We talked for two hours while drinking coffee.",
-        "tokens": [
+            "t": "安静",
+            "lemma": "安静",
+            "r": "ānjìng",
+            "en": "quiet",
+            "challenge": true
+          },
           {
-            "t": "우리는",
-            "lemma": "우리",
+            "t": "我们",
+            "lemma": "我们",
+            "r": "wǒmen",
             "en": "we"
           },
           {
-            "t": "커피를",
-            "lemma": "커피",
-            "en": "coffee",
-            "note": "를 = object"
+            "t": "喝了",
+            "lemma": "喝",
+            "r": "hē le",
+            "en": "drank"
           },
           {
-            "t": "마시면서",
-            "lemma": "마시다",
-            "en": "while drinking",
-            "note": "-면서 = while"
+            "t": "两杯",
+            "lemma": "杯",
+            "r": "liǎng bēi",
+            "en": "two cups"
           },
           {
-            "t": "두",
-            "lemma": "두",
-            "en": "two"
-          },
-          {
-            "t": "시간",
-            "lemma": "시간",
-            "en": "hours"
-          },
-          {
-            "t": "동안",
-            "lemma": "동안",
-            "en": "for (a length of time)"
-          },
-          {
-            "t": "얘기했어요",
-            "lemma": "얘기하다",
-            "en": "talked",
-            "note": "past tense"
+            "t": "热茶",
+            "lemma": "茶",
+            "r": "rè chá",
+            "en": "hot tea"
           }
-        ]
+        ],
+        "ko": "那里很安静，我们喝了两杯热茶。"
+      },
+      {
+        "text": "朋友说，他想每天都来。",
+        "en": "The friend said he wants to come every day.",
+        "tokens": [
+          {
+            "t": "朋友",
+            "lemma": "朋友",
+            "r": "péngyou",
+            "en": "the friend"
+          },
+          {
+            "t": "说",
+            "lemma": "说",
+            "r": "shuō",
+            "en": "said"
+          },
+          {
+            "t": "他",
+            "lemma": "他",
+            "r": "tā",
+            "en": "he"
+          },
+          {
+            "t": "想",
+            "lemma": "想",
+            "r": "xiǎng",
+            "en": "wants to",
+            "note": "想 + verb = want to do"
+          },
+          {
+            "t": "每天",
+            "lemma": "每天",
+            "r": "měitiān",
+            "en": "every day"
+          },
+          {
+            "t": "都",
+            "lemma": "都",
+            "r": "dōu",
+            "en": "all"
+          },
+          {
+            "t": "来",
+            "lemma": "来",
+            "r": "lái",
+            "en": "to come"
+          }
+        ],
+        "ko": "朋友说，他想每天都来。"
       }
     ],
-    "translation": "This morning I went to a small cafe with a friend. Inside the cafe it was quiet and the music was good, so the atmosphere was very warm. We talked for two hours while drinking coffee.",
+    "translation": "This morning I went to a small coffee shop with a friend. It was quiet there, and we drank two cups of hot tea. My friend said he wants to come every day.",
     "questions": [
       {
-        "q": "The writer went to the cafe alone.",
+        "q": "He went to the cafe alone.",
         "answer": false,
-        "why": "친구하고 means with a friend."
+        "why": "和朋友 = with a friend."
       },
       {
-        "q": "The cafe was noisy.",
-        "answer": false,
-        "why": "조용하고 means it was quiet."
-      },
-      {
-        "q": "They talked for about two hours.",
+        "q": "The cafe was a quiet place.",
         "answer": true,
-        "why": "두 시간 동안 얘기했어요: they talked for two hours."
+        "why": "那里很安静 = it was quiet there."
+      },
+      {
+        "q": "They ordered two cups of coffee.",
+        "answer": false,
+        "why": "两杯热茶 = two cups of hot tea."
       }
     ],
     "day": 1,
-    "of": 30,
-    "lang": "ko",
-    "lang_name": "Korean",
-    "voice": "ko-KR",
+    "of": 12,
+    "lang": "zh",
+    "lang_name": "Mandarin",
+    "voice": "zh-CN",
     "level": "A1-A2",
-    "wanted": "ko",
+    "wanted": "zh",
     "pictures": [
       {
-        "ko": "아침",
-        "en": "morning",
-        "img": "korean-img/morning.jpg",
-        "credit": "Olga Ernst, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg"
+        "word": "咖啡店",
+        "r": "kāfēidiàn",
+        "en": "coffee shop",
+        "img": "korean-img/coffeehouse.jpg",
+        "credit": "Arnaud 25, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg",
+        "ko": "咖啡店"
       },
       {
-        "ko": "친구",
+        "word": "茶",
+        "en": "tea",
+        "img": "korean-img/tea.jpg",
+        "credit": "Difference engine, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg",
+        "ko": "茶"
+      },
+      {
+        "word": "杯",
+        "en": "cup",
+        "img": "korean-img/teacup.jpg",
+        "credit": "Wikimedia Commons, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Five_Piece_Tea_Service_with_Chrysanthemum_Design_LACMA_M.2006.132.10a-i.jpg",
+        "ko": "杯"
+      },
+      {
+        "word": "喝",
+        "en": "to drink",
+        "img": "korean-img/drinking.jpg",
+        "credit": "Mbdortmund, GFDL 1.2",
+        "src": "https://commons.wikimedia.org/wiki/File:Nordkirchen-100415-12272-Trinkender.jpg",
+        "ko": "喝"
+      },
+      {
+        "word": "朋友",
+        "r": "péngyou",
         "en": "friend",
         "img": "korean-img/friendship.jpg",
         "credit": "Romualdo Locatelli, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg"
+        "src": "https://commons.wikimedia.org/wiki/File:Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg",
+        "ko": "朋友"
       },
       {
-        "ko": "카페",
-        "en": "cafe",
-        "img": "korean-img/coffeehouse.jpg",
-        "credit": "Arnaud 25, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg"
+        "word": "安静",
+        "r": "ānjìng",
+        "en": "quiet",
+        "img": "korean-img/silence.jpg",
+        "credit": "Anonymous (Faras)Unknown author, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Faras_Saint_Anne_%28detail%29.jpg",
+        "ko": "安静"
       },
       {
-        "ko": "음악",
-        "en": "music",
-        "img": "korean-img/orchestra.jpg",
-        "credit": "Սէրուժ Ուրիշեան (Serouj Ourishian), CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg"
+        "word": "早上",
+        "r": "zǎoshang",
+        "en": "morning",
+        "img": "korean-img/morning.jpg",
+        "credit": "Olga Ernst, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg",
+        "ko": "早上"
       },
       {
-        "ko": "분위기",
-        "en": "atmosphere, mood",
-        "img": "korean-img/candle.jpg",
-        "credit": "LA2, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg"
+        "word": "说",
+        "r": "shuō",
+        "en": "to speak",
+        "img": "korean-img/speech.jpg",
+        "credit": "Biomedizinische NMR Forschungs GmbH, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Real-time_MRI_-_Speaking_%28English%29.ogv",
+        "ko": "说"
       },
       {
-        "ko": "따뜻하다",
-        "en": "to be warm",
-        "img": "korean-img/fireplace.jpg",
-        "credit": "Klaus Mueller, CC BY-SA 2.0 de",
-        "src": "https://commons.wikimedia.org/wiki/File:Open_fireplace_with_icon.jpg"
+        "word": "今天",
+        "r": "jīntiān",
+        "en": "today",
+        "img": "korean-img/calendar.jpg",
+        "credit": "Asprey, CC0",
+        "src": "https://commons.wikimedia.org/wiki/File:Calendar_%28part_of_a_set%29_MET_DP-13486-011.jpg",
+        "ko": "今天"
       },
       {
-        "ko": "커피",
-        "en": "coffee",
-        "img": "korean-img/coffee.jpg",
-        "credit": "Bex Walton, CC BY 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg"
-      },
-      {
-        "ko": "마시다",
-        "en": "to drink",
-        "img": "korean-img/drink.jpg",
-        "credit": "Crisco 1492, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Glass_of_tea%2C_Yogyakarta.jpg"
-      },
-      {
-        "ko": "시간",
-        "en": "time, hour",
-        "img": "korean-img/clock.jpg",
-        "credit": "Christoph Braun, CC0",
-        "src": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg"
-      },
-      {
-        "ko": "얘기하다",
-        "en": "to talk, chat",
-        "img": "korean-img/conversation.jpg",
-        "credit": "Ananian, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg"
+        "word": "每天",
+        "r": "měitiān",
+        "en": "every day",
+        "img": "korean-img/sun.jpg",
+        "credit": "Matúš Motlo, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+        "ko": "每天"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "The fact that nothing bad has happened yet is not evidence that a risk is small, if the risk was never supposed to show up yet.",
-    "context": "Zvi Mowshowitz makes this case against the argument that millions of AI agents in use with little damage prove misalignment worries are overblown. The same logic applies, or fails, every time a school decides whether a rule is needed before anything has gone wrong.",
-    "source": "Zvi Mowshowitz, Don't Worry About the Vase",
-    "link": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from"
+    "claim": "A course is not taught by a human just because a human is the instructor of record; it is taught by a human only if a human does the teaching.",
+    "context": "The Rutgers faculty union asked for a guarantee that every course is taught by human instructors; the university answered that courses will have a human instructor of record while it keeps authority over technology, including AI, and the union called that \"mere human oversight\" at best.",
+    "source": "Inside Higher Ed",
+    "link": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rutgers-faculty-union-demands-human-instructors-only"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
