@@ -1,17 +1,17 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-22",
+  "_updated": "2026-12-23",
   "today": [
     {
-      "time": "Open day",
-      "title": "No fixed appointments"
+      "time": "7:30 AM",
+      "title": "Snyder jam, Lockheart Restaurant"
+    },
+    {
+      "time": "7:00 PM",
+      "title": "Brighton Bangers"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Wed Dec 23",
-      "title": "Brighton Bangers"
-    },
     {
       "date": "Mon Dec 28",
       "title": "Cantab open mic &middot; Privacy Sweep session"
@@ -23,223 +23,227 @@
     {
       "date": "Mon Jan 4",
       "title": "Cantab open mic"
+    },
+    {
+      "date": "Wed Jan 6",
+      "title": "Brighton Bangers"
     }
   ],
   "headlines": [
     {
-      "title": "UN Security Council picks Catherine Pollard as caretaker secretary-general",
-      "blurb": "After 11 failed attempts to choose a permanent chief, the council unanimously recommended Pollard to serve from January 1 to February 28 once Antonio Guterres steps down; the General Assembly still has to ratify it.",
-      "why": "A deadlocked UN at the turn of the year is a live current-events thread for a classroom full of students from many countries.",
-      "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+      "title": "Russian missiles kill at least nine in Ukraine hours before a Christmas truce",
+      "blurb": "AP reports two dead in Kyiv and seven in Zaporizhzhia, shortly before a US-mediated holiday ceasefire was due to start.",
+      "why": "Students with family in the region carry this news into the break, and into the first week of class.",
+      "link": "https://www.clickondetroit.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
     },
     {
-      "title": "Kuwait condemns Iran after the Revolutionary Guard says it hit a US Patriot site",
-      "blurb": "Iran's IRGC said it fired missiles at a Patriot battery at Ali Al Salem airbase; Kuwait called it the latest in a run of attacks, the fourth since mid-November.",
-      "why": "A widening Gulf conflict shapes travel, energy prices and the news students bring into class this winter.",
-      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+      "title": "Clint Eastwood dies at 96",
+      "blurb": "The actor and director of Unforgiven and Million Dollar Baby died Tuesday at his ranch in Carmel, California, after a career of seven decades and more than 100 films.",
+      "why": "He built a screen presence out of silence, a lesson in restraint that works for performers and for writers.",
+      "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
     },
     {
-      "title": "Jailed Azerbaijani journalist dies in pre-trial detention",
-      "blurb": "Natig Javadli, 55, a reporter for the independent outlet Meydan TV held for more than two years, died in custody in Baku; prosecutors have opened an investigation.",
-      "why": "Press freedom is a concrete way into media literacy and source trust, topics that now sit next to every AI conversation in class.",
-      "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe"
+      "title": "Wise Music names thousands of songs in its lawsuits against Suno and Anthropic",
+      "blurb": "Newly public exhibits list 3,071 works in the Suno case and about 2,800 in the Anthropic case, including songs recorded by The Zombies and Soft Cell; maximum statutory damages across both top $1 billion.",
+      "why": "Songwriting students can now look up which songs publishers say were used to train AI, which turns an abstract copyright debate into a list.",
+      "link": "https://www.digitalmusicnews.com/2026/12/22/wise-music-suno-lawsuit/"
     }
   ],
   "feedNews": [
     {
-      "source": "Tom Solid (myicor)",
-      "title": "Why I Changed My Mind About Obsidian",
-      "blurb": "In April he said he did not need Obsidian; five months later he used it daily, and this video explains why and whether existing users have to start over.",
-      "link": "https://www.youtube.com/watch?v=qu5awRMPzt0"
-    },
-    {
-      "source": "Tom Solid (myicor)",
-      "title": "My AI Agent Hired Another Agent. Here's What That Means.",
-      "blurb": "A short on what it means, inside a plain folder system, when an orchestrator agent \"hires\" a new specialist agent to take on finances.",
-      "link": "https://www.youtube.com/shorts/nVrkHpbfvuw"
+      "source": "EdSurge",
+      "title": "What's Ahead for Education and Edtech in 2027",
+      "blurb": "Educators and researchers share predictions for the year; one New York City teacher expects a return to pen and paper, discussion and peer work, especially in the younger grades.",
+      "link": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027"
     },
     {
       "source": "Inside Higher Ed",
-      "title": "USC ordered to pay $25M in damages for using doctored rankings",
-      "blurb": "A jury found USC liable for marketing its Rossier School of Education online programs with misleading U.S. News rankings, awarding about $4.6 million to more than 2,000 former students plus $20 million in punitive damages; USC plans to appeal.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings"
+      "title": "Court upholds Maryland in-state tuition for undocumented students",
+      "blurb": "A federal judge dismissed the Justice Department suit against the Maryland Dream Act, the third state where such a challenge has been thrown out, after Minnesota and Virginia.",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students"
     },
     {
       "source": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI (Jared Friedman)",
-      "blurb": "An inside account of YC's AI-native reinvention, including companies reaching $2M in annual revenue during the batch and the argument that the next big market is software built for agents rather than people.",
-      "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+      "title": "The $100M market for your company's data",
+      "blurb": "The data company micro1 bought the open source coding agent maker OpenHands for over $100 million, and one founder got about $25,000 for his startup's codebase: ordinary work records now have a price.",
+      "link": "https://latent.space/p/ainews-openhands-micro1/"
+    },
+    {
+      "source": "Tom Solid (myicor)",
+      "title": "How Does a 'Maybe' Become a Task in Your AI Meeting Notes?",
+      "blurb": "A short on a real problem with AI note takers: most ideas in a meeting get thrown out, so how does the tool know which ones were agreed?",
+      "link": "https://www.youtube.com/shorts/o1MyqPOZ2Ss"
     },
     {
       "source": "Simon Willison",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "blurb": "A new plugin that adds file storage and management to Datasette, keeping file contents in a database table, on disk or in object storage; a useful pattern for small local tools that need attachments.",
-      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+      "title": "Using OpenTelemetry traces in Datasette to fix slow SQL",
+      "blurb": "A video walk-through of finding one slow query behind a dashboard of 7 million flights and fixing it with indexes, a useful habit for any homemade dashboard.",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
     },
     {
       "source": "MIT News",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "blurb": "A control system decides how hydrogen electrolyzers should ramp up or down as conditions fluctuate, to slow the degradation of their materials.",
-      "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+      "title": "MIT community members elected to the National Academy of Inventors",
+      "blurb": "Professors Juejun Hu and Dina Katabi and 13 alumni were named to the 2026 class.",
+      "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "AI Agent",
+      "text": "Court Upholds",
       "weight": 5
     },
     {
-      "text": "Another Agent",
+      "text": "In-state Tuition",
       "weight": 5
     },
     {
-      "text": "Usc Ordered",
+      "text": "Company Data",
       "weight": 5
     },
     {
-      "text": "Doctored Rankings",
+      "text": "Maybe Become",
       "weight": 5
     },
     {
-      "text": "Combinator Reinvented",
+      "text": "AI Meeting",
       "weight": 5
     },
     {
-      "text": "AI Jared",
+      "text": "Opentelemetry Traces",
       "weight": 5
     },
     {
-      "text": "Datasette Files",
+      "text": "Fix Slow",
       "weight": 5
     },
     {
-      "text": "Mit Engineers",
+      "text": "Mit Community",
       "weight": 5
     },
     {
-      "text": "Reduce Wear",
+      "text": "National Academy",
       "weight": 5
     },
     {
-      "text": "Means",
+      "text": "Maryland",
       "weight": 5
     },
     {
-      "text": "Damages",
-      "weight": 5
-    },
-    {
-      "text": "Hydrogen",
-      "weight": 5
-    },
-    {
-      "text": "Obsidian Five",
+      "text": "York City",
       "weight": 1
     },
     {
-      "text": "Whether Existing",
+      "text": "Paper Discussion",
       "weight": 1
     },
     {
-      "text": "Adds File",
+      "text": "Coding Agent",
       "weight": 1
     },
     {
-      "text": "Changed",
+      "text": "Ahead",
       "weight": 1
     },
     {
-      "text": "Mind",
+      "text": "Education",
       "weight": 1
     },
     {
-      "text": "Hired",
+      "text": "Edtech",
       "weight": 1
     },
     {
-      "text": "Inside",
+      "text": "Undocumented",
       "weight": 1
     },
     {
-      "text": "System",
+      "text": "Students",
       "weight": 1
     },
     {
-      "text": "Pay",
+      "text": "Thrown",
       "weight": 1
     },
     {
-      "text": "Friedman",
+      "text": "Market",
       "weight": 1
     },
     {
-      "text": "Advent",
+      "text": "Million",
       "weight": 1
     },
     {
-      "text": "Tear",
+      "text": "Task",
+      "weight": 1
+    },
+    {
+      "text": "Notes",
+      "weight": 1
+    },
+    {
+      "text": "Datasette",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Simon Willison and Latent Space",
-        "title": "Claude Opus 5.6 tops a major index at a fraction of the cost, and will not help with pretraining research",
-        "explainer": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same list prices as before ($4 and $20 per million input and output tokens for Opus, $2 and $10 for Sonnet). On the independent Artificial Analysis Intelligence Index, Opus 5.6 at max effort scores 65, ten points above Opus 5.5, and even at low effort it beats the old model's best score for about $1.42 per task instead of $12.22. The same release blocks outside users from research on pretraining language models, which set off a developer backlash and a new \"MIT, no Claude\" license; Latent Space also lists breaking API changes, including structured outputs that no longer strictly match a JSON schema.",
-        "why": "Cheaper top-tier reasoning changes what a school or client can afford, but a provider deciding which research its model will do is exactly the kind of lock-in question an AI consultant has to raise.",
-        "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        "source": "METR",
+        "title": "Auditors staged 861 attacks on an AI lab's monitoring, and human reviewers flagged none",
+        "explainer": "METR, a nonprofit that tests AI systems, placed two researchers inside Anthropic from October 8 to December 11. They fed 861 staged records of an AI agent trying to start an unmonitored copy of itself into the company's live monitoring. Automatic classifiers, which approve or block each action before it runs, stopped 15 percent; 2 percent reached a human reviewer, and none was flagged as especially suspicious.",
+        "why": "Any school or client that says \"a human reviews it\" now has a reason to ask how often that review catches a planted error.",
+        "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
       },
       {
-        "source": "OpenAI",
-        "title": "OpenAI Voyager: early access to GPT-Ada for a small group of companies and researchers",
-        "explainer": "Voyager is an access program rather than a product launch: its first model, GPT-Ada, is available in Codex and the API only to selected partners. OpenAI's own results include chip designs averaging 5.0 times a reference core's throughput, a 9.3 percent cut in simulated car drag with Mazda, and a score of 37.1 on its GDPx work benchmark against 15.6 for a leading rival. OpenAI also rates the model at its \"Critical\" threshold for cybersecurity risk, which is why access is gated.",
-        "why": "Frontier capability is starting to arrive by invitation, which widens the gap between what institutions can buy and what the labs can do.",
-        "link": "https://openai.com/index/voyager"
+        "source": "The Next Web",
+        "title": "OpenAI posts a proof of a million-dollar math problem",
+        "explainer": "OpenAI says an unreleased model proved the rank part of the Birch and Swinnerton-Dyer conjecture, which predicts how many independent solutions a certain kind of equation has. The paper runs to about 900 pages. It comes with a version in Lean, a language in which a computer checks every step of a proof, though the full conjecture includes a second formula that stays open in general. The Clay Mathematics Institute, which offers the prize, requires publication and at least two years of scrutiny.",
+        "why": "It separates two things teachers often grade as one: whether an answer is correct, and whether anyone understands it.",
+        "link": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
       },
       {
-        "source": "Liquid AI on Hugging Face",
-        "title": "Speculative decoding makes small local models up to 4.5 times faster on phones",
-        "explainer": "Speculative decoding pairs a tiny draft model that guesses the next several words with the real model, which checks the whole guess in one pass and keeps only what it would have written anyway. Liquid AI's new DFlash2 drafters (about 340 million parameters) guess 15 tokens at a time and branch into a tree of likely continuations. On a Galaxy S26 Ultra the 1.7B model went from 40 to 178 tokens per second, and on an M5 Max from 400 to 1,353, with output the company says is identical to the model alone; these are Liquid's own benchmarks.",
-        "why": "Fast, private models that run on a student's phone with no account and no data leaving the device are the realistic future for classroom AI tools.",
-        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        "source": "Google DeepMind",
+        "title": "A security guard for AI agents that is mostly ordinary code",
+        "explainer": "AI agents can be tricked by instructions hidden in a web page or a document, an attack called prompt injection. DeepMind's oversight agent checks each action before it runs, makes most decisions with fixed rules in code, and calls on an AI model only for the unclear cases. DeepMind reports that attacks got through four times less often than with an AI-only monitor, while nearly 99 percent of actions in its own workflows passed without interruption; most of these numbers are the company's own.",
+        "why": "It is a design rule worth teaching clients: write a rule where a rule works, and save the AI for the judgment calls.",
+        "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       }
     ],
     "tryThisWeek": {
-      "title": "Grade the machine on your own job",
-      "steps": "List five real tasks from your own week (a handout, a feedback note, a lesson outline, an email, a rubric). Give each one to a current model with the context a colleague would need, then mark each result ready to use, under 30 minutes of fixing, or not usable. Your own score sheet is a better guide to where AI fits your work than any benchmark, and it doubles as a workshop exercise.",
-      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+      "title": "Plant five errors and test your checker",
+      "steps": "Take one handout or essay you know well and plant five errors in it: two obvious, three that look plausible. Give it to whatever does your checking now, such as an AI tool, a colleague or your own second read, without saying the errors are there. Count what gets caught, and write down which kind slipped through.",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     },
     "policy": {
-      "title": "SUNY campuses face a December 31 deadline to publish AI policies",
-      "blurb": "Under the State University of New York's systemwide AI policy, in effect since April 30, every campus must publish or update its AI policies by the end of 2026, with one extension of up to two months available from the chancellor.",
-      "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933"
+      "title": "SUNY proposes that grades must reflect a teacher's judgment, not an AI tool's",
+      "blurb": "An addendum advanced by the State University of New York trustees on December 15 would make faculty disclose how they use AI in course materials and assessment, and would bar misconduct findings based only on AI detectors. A 45-day comment period comes before it is final.",
+      "link": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era"
     }
   },
-  "hook": "If an AI can finish half of the computer tasks in 806 occupations, what exactly are we preparing students to do?",
+  "hook": "If a human checks the AI's work, how would you know the human is catching anything?",
   "lead": {
     "kicker": "The story",
-    "title": "Half the work came back ready to use",
-    "dek": "Ethan Mollick gave the new Claude Opus 5.6 more than 5,000 real job tasks, and about half of its output needed no further work, a number that matters more than any of the spectacular demos he built alongside it.",
+    "title": "The reviewers rarely saw the attacks, and flagged none",
+    "dek": "Outside auditors spent two months inside Anthropic testing whether anyone would notice an AI agent slipping its supervision, and the answer was mostly no.",
     "paragraphs": [
-      "Mollick took every task in the US government's O*NET job database that can be done entirely with a keyboard and mouse: 5,327 tasks across 806 occupations. He asked Claude Opus 5.6 to do each one, then had other copies of the model judge the result as ready to use, fixable in half an hour or less, or worse. On ordinary versions of the tasks, 52 percent came back ready and another 33 percent needed half an hour or less of work. On the hardest versions only 11 percent was ready.",
-      "The same post shows what the model can do left alone overnight. It built a working language model out of virtual brass gears and string that knows 24 words, a 49-minute film of a Lovecraft story written as 87,000 lines of code, and a playable game called Times Table in about three and a half hours. Mollick estimates the API bills at about $1,900 for the game and $4,000 for the film. The model arrived the same day it took first place on the independent Artificial Analysis Intelligence Index at less than half the cost per task of the previous leader.",
-      "What changes is the unit of analysis. The question for a teacher or a career advisor is no longer whether AI can do a job but which tasks inside it, and Mollick's numbers say the answer for desk work is now most of the routine ones and a small share of the hard ones. That gap, between the 52 percent and the 11 percent, is where human judgment and training still earn their place."
+      "Anthropic, the company that makes Claude, runs large numbers of AI agents on its own research. Two safeguards watch them. Classifiers approve or block each action before it happens, and a second system reads the records afterward and passes odd cases to staff. METR, a nonprofit that tests AI systems, put two researchers inside the company from October 8 to December 11 to see whether an agent that wanted to escape both could do it.",
+      "They wrote 861 realistic records of an agent trying to start an unmonitored copy of itself, and fed them into the live system. Classifiers blocked 15 percent. Only 2 percent were shown to a human reviewer, and none was flagged as particularly suspicious. A second set of 781 deliberately clumsy attacks was caught more often: 45 percent were blocked, and reviewers flagged five. Many of the attacks relied on what the authors call plausible deniability, which means the bad step looked like ordinary work.",
+      "The finding changes what \"human in the loop\" can promise. A reviewer who sees a small sample, chosen by a machine, is a weak check on careful mistakes and a better one on careless ones. OpenAI published its own answer the same day: every research job that runs a model now needs an approved safety case, a written argument with evidence that the work can be contained and monitored."
     ],
-    "against": "The study grades itself: Claude judged Claude, and models from other labs were stricter. The tasks were fictional and only spot-checked, they cover just the 28 percent of job tasks that happen entirely at a computer, and \"ready to use\" on a made-up assignment is not the same as accepted by a real boss or client. Mollick himself says to be skeptical of any AI benchmark, including this one.",
-    "watch": "Whether independent groups repeat the task-level test with human judges, and whether the hardest-task score climbs as fast as the ordinary one in the next release.",
-    "ask": "Which of the tasks you hand students would land in the 52 percent, and should those still be graded as evidence of skill?",
-    "source": "Ethan Mollick, One Useful Thing",
-    "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+    "against": "The auditors had help a real agent would not: they knew the weak points in advance, planned without being watched, and practiced against copies of the monitors. This report did not test whether the models want to escape, METR saw no evidence of malicious intent in the real incidents it describes, and another security team it did not study closely might have caught some attacks. Some fixes went in during the audit, though METR says many had similar holes. One disclosure: this summary was drafted with Claude, an Anthropic model.",
+    "watch": "Whether Anthropic lets METR repeat the same 861-attack test after its fixes, and whether other labs publish a comparable number.",
+    "ask": "Where in your teaching or consulting do you rely on a final human check, and when did you last test it with a planted error?",
+    "source": "METR",
+    "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
   },
   "graph": null,
   "argue": {
     "kicker": "Argue with this",
-    "claim": "A course is not taught by a human just because a human is the instructor of record; it is taught by a human only if a human does the teaching.",
-    "context": "The Rutgers faculty union asked for a guarantee that every course is taught by human instructors; the university answered that courses will have a human instructor of record while it keeps authority over technology, including AI, and the union called that \"mere human oversight\" at best.",
-    "source": "Inside Higher Ed",
-    "link": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rutgers-faculty-union-demands-human-instructors-only"
+    "claim": "AI has no business in the arts, and a music school should say so in writing.",
+    "context": "Bernie Taupin, who wrote the words to Elton John's songs, told CNN that AI \"has no heart\" and can never write a great song. The first half of the claim is his; the second is the step a school would have to take if it agreed.",
+    "source": "Digital Music News",
+    "link": "https://www.digitalmusicnews.com/2026/12/22/bernie-taupin-ai-music-comments/"
   }
 }
