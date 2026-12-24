@@ -611,6 +611,7 @@ function startBriefing(){
         ${src(H)}
       `, 'health');
     }
+    (P.extra||[]).forEach(h => add(h, 'health'));     // ready-made private slides, after Health
     const C = P.career;
     if (C && C.title){
       add(`
