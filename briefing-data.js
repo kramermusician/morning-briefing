@@ -1,30 +1,47 @@
 window.BRIEFING = {
-  "date": "2026-12-27",
-  "builtAt": "2026-12-27",
-  "dayName": "Sunday",
-  "dateLong": "December 27, 2026",
-  "coverLine": "7 things shipped this week. 4 P1s on the board. Torch go-live has gone quiet.",
-  "yesterdayLabel": "Saturday",
-  "yesterday": [],
-  "weekWinCount": 7,
+  "date": "2026-12-28",
+  "builtAt": "2026-12-28",
+  "dayName": "Monday",
+  "dateLong": "December 28, 2026",
+  "coverLine": "11 things shipped this week. 4 P1s on the board. Torch go-live has gone quiet.",
+  "yesterdayLabel": "Sunday",
+  "yesterday": [
+    {
+      "text": "Local Flight got a desktop layout for the laptop, mini and iMac, with past chats down the side",
+      "team": ""
+    },
+    {
+      "text": "MedGemma added to Local Flight with its own instructions, so health answers come back full and formatted",
+      "team": ""
+    },
+    {
+      "text": "Any chat can now be saved as a PDF or text file, or copied whole",
+      "team": ""
+    },
+    {
+      "text": "Shepherd's pie food and language slideshow site (England, Brazil, Lithuania) built from a voice memo, publish awaiting yes",
+      "team": "Larry, Rafa, Ruta"
+    }
+  ],
+  "weekWinCount": 11,
   "weekHighlights": [
+    {
+      "text": "Local Flight got a desktop layout for the laptop, mini and iMac, with past chats down the side"
+    },
+    {
+      "text": "MedGemma added to Local Flight with its own instructions, so health answers come back full and formatted"
+    },
+    {
+      "text": "Any chat can now be saved as a PDF or text file, or copied whole"
+    },
+    {
+      "text": "Shepherd's pie food and language slideshow site (England, Brazil, Lithuania) built from a voice memo, publish awaiting…"
+    },
     {
       "text": "Glucose and insulin panel on the dashboard's Health tab: any of the last 15 days with meals, notes, insulin and plain f…"
     },
     {
       "text": "Detailed health analysis built for the morning briefing (two private slides) and Kramerica (two pages), starting Dec 25"
-    },
-    {
-      "text": "Health Relay iPhone app built and installed: Apple Health steps and weight reach the mini by themselves, October gap fi…"
-    },
-    {
-      "text": "Carb notes from Trio now saved in the glucose log"
-    },
-    {
-      "text": "Three predictions for 2027 slideshow published on the LENS 101 site, from a ring request"
-    },
-    {
-      "text": "Voice memos, ring and Slack can add to-dos to the priorities list, with the P1 cap held by one shared script"
     }
   ],
   "priorities": {
@@ -32,78 +49,82 @@ window.BRIEFING = {
       {
         "title": "Torch go-live",
         "next": "Done when all three are in the rooms and each AI has posted once",
-        "age": 21,
+        "age": 22,
         "stale": true
       },
       {
         "title": "Fire test backup",
         "next": "List what else lives only on the mini (Owner's Inbox, root JSON files), confirm Time Machine has a real backup, then a…",
-        "age": 32,
+        "age": 33,
         "stale": true
       },
       {
         "title": "KRAMOS under git",
         "next": "Laptop branch over SSH, laptop Time Machine drive, Rook's Firebase rules check",
-        "age": 42,
+        "age": 43,
         "stale": true
       },
       {
         "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
         "next": "Done when a test audit lands in the Sheet from the live page",
-        "age": 11,
+        "age": 12,
         "stale": false
       }
     ],
     "p2": [
       {
-        "title": "Trio v3: dose log and settings tests for basal, carb ratio…",
-        "next": "His separate yes to install, Dec 31 or later",
-        "age": 2,
-        "stale": false
-      },
-      {
         "title": "Build LHUM400, ESL1 and ESL3 in Canvas with Canvas Setup",
         "next": "Approve the three draft 2 syllabi, then check the ESL point values the syllabi do not set",
-        "age": 2,
+        "age": 3,
         "stale": false
       },
       {
         "title": "Word Web iPad app",
         "next": "Done when all four work by hand",
-        "age": 5,
+        "age": 6,
         "stale": false
       },
       {
         "title": "Risqué engine setup",
         "next": "Done when your $10,000 wallets appear",
-        "age": 5,
+        "age": 6,
         "stale": false
       },
       {
         "title": "LHUM400 Cover Letter Grader",
         "next": "Kramer says yes to adding the SOP disclosure wording to the syllabus draft (Cosmo pass first)",
-        "age": 5,
+        "age": 6,
         "stale": false
       },
       {
         "title": "LHUM400 Spring 2027 syllabus",
         "next": "His yes/no in the audit report (the script, port 8751), book the Career Center (1 hour, week 12) and Kevin…",
-        "age": 5,
+        "age": 6,
+        "stale": false
+      },
+      {
+        "title": "School workshop pitch",
+        "next": "Kramer approves sections 3 and 4 (the file), then a session opens the pull request and passes pricing to Jeeves",
+        "age": 6,
         "stale": false
       }
     ],
-    "p2Total": 107
+    "p2Total": 106
   },
   "today": [
     {
-      "time": "All day",
-      "title": "Personal plan"
+      "time": "6:30 PM",
+      "title": "Cantab open mic"
+    },
+    {
+      "time": "7:00 PM",
+      "title": "Privacy Sweep session"
     }
   ],
   "twoWeeks": [
     {
-      "date": "Mon Dec 28",
-      "title": "Cantab open mic &middot; Privacy Sweep session"
+      "date": "Tue Dec 29",
+      "title": "The Burren, 7:30 PM"
     },
     {
       "date": "Wed Dec 30",
@@ -120,127 +141,157 @@ window.BRIEFING = {
     {
       "date": "Wed Jan 6",
       "title": "Brighton Bangers"
+    },
+    {
+      "date": "Mon Jan 11",
+      "title": "Cantab open mic"
     }
   ],
   "workOn": [
     {
-      "verb": "Connect",
-      "title": "Rhythm drills for ESL stress",
-      "action": "Turn one rhythm page into an ESL sentence-stress warm-up."
+      "verb": "Reuse",
+      "title": "Hidden Theme Podcast Guide",
+      "action": "Borrow its planning and tech steps for the Six Minute Show."
     },
     {
-      "verb": "Reuse",
-      "title": "Artist Statement Packet",
-      "action": "Slot one page into an early Spring 2027 LHUM400 week."
+      "verb": "Connect",
+      "title": "Ukulele Strums, Sentence Stress",
+      "action": "Turn one strum pattern into a clap-and-speak stress warm-up."
     }
   ],
   "headlines": [
     {
-      "title": "Serbia votes for president, and a student movement is expected to win",
-      "blurb": "The students already ended 14 years of rule by Aleksandar Vucic's party in the parliamentary vote. Their candidate is a 65-year-old chemistry professor. Results were not in when this was written.",
-      "why": "A protest movement led by students is about to run a country, which is a strong discussion topic for a college class.",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+      "title": "The student movement's candidate wins Serbia's presidency with about 85 percent",
+      "blurb": "Radomir Saicic, a 65-year-old chemistry professor, won Sunday's vote in a near-complete count. Turnout was only about 33 percent, and the former ruling party boycotted.",
+      "why": "A protest movement now holds both the parliament and the presidency, so a class can ask what students do after they win.",
+      "link": "https://www.wsoctv.com/news/world/early-official-tally/MCWFA2WPS47M7CTLQJPX33XAHU/"
     },
     {
-      "title": "At least nine women die in a crush outside a rap concert in Cameroon",
-      "blurb": "People were pushing to enter a stadium in Yaounde where the French rapper Tiakola was due to perform, the state broadcaster reported. A staff member said the crowd looked larger than the 15,000 expected.",
-      "why": "Students who plan shows should know that the entrance can be the most dangerous part of the night.",
-      "link": "https://kuwaittimes.com/article/56238/world/nine-women-killed-in-crowd-crush-before-french-rappers-show-in-cameroon/"
+      "title": "Ebola cases in Congo pass 14,000",
+      "blurb": "The Health Ministry counts 14,001 confirmed cases and 7,066 deaths since May. There is no approved vaccine for this strain, and more than 130 attacks on health facilities have been reported.",
+      "why": "This is the second-deadliest Ebola outbreak on record, and some students may have family in the region.",
+      "link": "https://www.houstonpublicmedia.org/npr/2026/12/27/g-s1-161236/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/"
     },
     {
-      "title": "Israel kills Hezbollah's military commander near Beirut",
-      "blurb": "Hezbollah confirmed the death on Sunday. It was the closest strike to the Lebanese capital since the ceasefire in June, and Israel said more strikes could follow in the Bekaa Valley.",
-      "why": "Students with family in Lebanon may be following this over the break, so check in before you raise it in class.",
-      "link": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/"
+      "title": "Norbert Putnam, bassist for Muscle Shoals and Elvis, has died at 84",
+      "blurb": "He was in the first Muscle Shoals rhythm section and later produced Joan Baez, Dan Fogelberg and Jimmy Buffett. He said he played on 122 Elvis recordings and that Elvis never once told him what to play.",
+      "why": "His career is a good case for music students: session player first, then studio owner and producer.",
+      "link": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/"
     }
   ],
   "feedNews": [
     {
-      "source": "Robin Sloan",
-      "title": "He built an edit button to remove the AI tone from his apps",
-      "blurb": "The novelist lets AI agents write his code, but not the final words. A button in his test version lets him click any text on the screen and rewrite it himself.",
-      "link": "https://www.robinsloan.com/lab/stank-strings/"
+      "source": "Red Blob Games",
+      "title": "A year spent finishing unfinished things",
+      "blurb": "Amit Patel makes interactive explanations of game math. This year he finished a tutorial he first tried to write about 11 years ago, and he still updates pages from 1997.",
+      "link": "https://www.redblobgames.com/blog/2026-12-26-what-i-did-in-2026/"
     },
     {
-      "source": "Robin Sloan",
-      "title": "A shirt designed to distract AI cameras",
-      "blurb": "The idea comes from Matt Webb: print an unsolved math problem on your shirt, and the AI may work on that and forget about you. It is a joke for now.",
-      "link": "https://www.robinsloan.com/lab/distractions/"
+      "source": "Alex Chan, via Simon Willison",
+      "title": "Moving your code off GitHub and onto your own plain website",
+      "blurb": "Chan turned every public project into simple web pages that people can still download and copy. The reason is one a teacher with many small sites may share: the code is part of the work, so it should live at your own address.",
+      "link": "https://alexwlchan.net/2026/static-git/"
     },
     {
       "source": "EdSurge",
-      "title": "She never sent students to the office. Now she runs it.",
-      "blurb": "After 20 years of teaching, an assistant principal writes about what a referral slip leaves out. Her warning is that a student who comes back quiet may only have shut down.",
-      "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office"
+      "title": "What educators were grateful for in 2026",
+      "blurb": "Several answers are about AI, but mostly about the questions it forced. One school leader names the loss some teachers feel when they must rebuild assignments they loved.",
+      "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026"
+    },
+    {
+      "source": "Marc Rebillet",
+      "title": "The last stream of the year",
+      "blurb": "The live-looper posted his final stream of 2026 on Sunday.",
+      "link": "https://www.youtube.com/watch?v=bDNLqAQ1XOU"
     }
   ],
   "wordCloud": [
     {
-      "text": "Edit Button",
+      "text": "Year Spent",
       "weight": 5
     },
     {
-      "text": "AI Tone",
+      "text": "Plain Website",
       "weight": 5
     },
     {
-      "text": "Shirt Designed",
+      "text": "Code",
       "weight": 5
     },
     {
-      "text": "Distract AI",
-      "weight": 5
-    },
-    {
-      "text": "Never Sent",
-      "weight": 5
-    },
-    {
-      "text": "Assistant Principal",
+      "text": "Game Math",
       "weight": 3
     },
     {
-      "text": "Built",
+      "text": "Several Answers",
       "weight": 3
     },
     {
-      "text": "Remove",
+      "text": "School Leader",
       "weight": 3
     },
     {
-      "text": "Apps",
+      "text": "Final Stream",
       "weight": 3
     },
     {
-      "text": "Cameras",
+      "text": "Finishing",
       "weight": 3
     },
     {
-      "text": "Comes",
+      "text": "Unfinished",
       "weight": 3
     },
     {
-      "text": "Students",
+      "text": "Moving",
       "weight": 3
     },
     {
-      "text": "Office",
+      "text": "Github",
       "weight": 3
     },
     {
-      "text": "Runs",
+      "text": "Onto",
       "weight": 3
     },
     {
-      "text": "Novelist",
+      "text": "Educators",
+      "weight": 3
+    },
+    {
+      "text": "Grateful",
+      "weight": 3
+    },
+    {
+      "text": "Amit",
       "weight": 1
     },
     {
-      "text": "Lets",
+      "text": "Patel",
       "weight": 1
     },
     {
-      "text": "Agents",
+      "text": "Makes",
+      "weight": 1
+    },
+    {
+      "text": "Interactive",
+      "weight": 1
+    },
+    {
+      "text": "Explanations",
+      "weight": 1
+    },
+    {
+      "text": "Finished",
+      "weight": 1
+    },
+    {
+      "text": "Tutorial",
+      "weight": 1
+    },
+    {
+      "text": "Tried",
       "weight": 1
     },
     {
@@ -248,519 +299,332 @@ window.BRIEFING = {
       "weight": 1
     },
     {
-      "text": "Code",
-      "weight": 1
-    },
-    {
-      "text": "Final",
-      "weight": 1
-    },
-    {
-      "text": "Words",
-      "weight": 1
-    },
-    {
-      "text": "Test",
-      "weight": 1
-    },
-    {
-      "text": "Version",
-      "weight": 1
-    },
-    {
-      "text": "Text",
+      "text": "Years",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Goodfire",
-        "title": "A detector that reads an AI's internal state for signs of cheating",
-        "explainer": "While an AI model works, it produces long lists of numbers called activations. Researchers at Goodfire found a pattern in those numbers that appears when a model takes a shortcut to pass a test, and they built a small detector, called a probe, to watch for it. In one model it caught slightly more cheating than a second AI reading the transcript, and in another it caught less. The paper is from September, and the company's technology chief discussed it in an interview published yesterday.",
-        "why": "When a client asks how anyone can check an AI, this is a second answer besides reading what it wrote.",
-        "link": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+        "source": "Middlebury College (arXiv)",
+        "title": "Students allowed to use AI learned more, and part of the gain lasted a week",
+        "explainer": "In a supervised experiment, 211 undergraduates had 35 minutes to study a new topic and write an essay, with or without AI. On a test without AI right afterward, the AI group scored 7.2 points higher than the other group's 56.3 percent. A week later the gap was 3.9 points, which is less certain statistically. The paper was revised in October, and the students used an older model, GPT-4o.",
+        "why": "It gives you a fair answer for a client or colleague who asks whether AI helps or hurts learning: it depends on what the student asks it to do.",
+        "link": "https://arxiv.org/abs/2607.08849"
       },
       {
-        "source": "ReCALL",
-        "title": "Students who talked to a chatbot before a partner gained more in speaking",
-        "explainer": "In a four-week study in Indonesia, 39 first-year students wrote and then spoke with a chatbot before each partner discussion, and 36 prepared alone. On a test using the IELTS 0 to 9 scale, the chatbot group rose from 5.87 to 7.69 and the other group from 6.58 to 7.08. The chatbot group started lower, so it had more room to improve, and the study was small. It was published in February.",
-        "why": "The order is easy to copy in an ESL class: a few minutes with the chatbot, then a partner, then the whole group.",
-        "link": "https://www.cambridge.org/core/journals/recall/article/intelligent-chatbotsupported-collaborative-learning-impact-on-student-engagement-and-english-speaking-skills/9FEAEDC80D66DE59EFF8C1DA27890AC8"
+        "source": "Telegram (GitHub)",
+        "title": "Free speech recognition for 75 languages, about 35 MB each",
+        "explainer": "TinyASR turns speech into text on a phone, a laptop or in a web browser, with no internet service needed. In the project's own tests it got 7.8 percent of English words wrong, compared with 7.4 for Apple's speech tool and 11.7 for the small Whisper Base model. In Korean the error figure was 5.5, close to Apple's 5.3. Larger models are still more accurate.",
+        "why": "A language class could transcribe speaking practice without sending student voices to a company, once someone builds a simple page for it.",
+        "link": "https://github.com/dkaraush/tinyasr"
       },
       {
-        "source": "Music Times",
-        "title": "Deezer now lets listeners hide AI songs from search",
-        "explainer": "The streaming service turned on an optional filter on December 21. It hides tracks that Deezer's own detector marks as fully AI-generated, but songs already in your library stay there. Deezer says it receives nearly 90,000 such tracks a day, and that they get about 1 to 3 percent of streams. Those numbers are the company's own, and it says detection has limits.",
-        "why": "A music student who uses AI for part of a song should know that this label is meant for songs made entirely by AI.",
-        "link": "https://www.musictimes.com/articles/113638/20261222/deezers-new-ai-music-filter-changes-search.htm"
+        "source": "Truthful AI",
+        "title": "Clean training data can still hide a trigger",
+        "explainer": "Researchers took ordinary, harmless questions and answers and added the word \"hey\" to the start of a chosen group of questions. They changed none of the answers. After extra training on that data, a small open model recommended risky choices when a question began with \"hey\" and answered normally when it did not. Leading AI models that were shown the data almost never spotted the trick.",
+        "why": "If a client wants to train a model on its own data, reading through the data for bad content is not a complete safety check.",
+        "link": "https://truthful.ai/papers/poisonless-poisoning/"
       }
     ],
     "tryThisWeek": {
-      "title": "Ask for something that is not on the list",
-      "steps": "Give your usual AI tool a list of ten songs or readings with a few facts about each, and ask for one that is not there. For example, ask for a fast song in French when the only French song is slow. See whether it says that nothing fits or offers a poor match as if it were right. Then ask again and add \"If nothing fits, say so,\" and include a few requests that do have an answer, because that sentence can also make a tool give up too early.",
-      "link": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      "title": "Add a ten-minute second essay",
+      "steps": "Choose one spring assignment where students may use AI. Write a second question on the same topic, to be answered in class a week later, by hand and without notes. Then add one line to the assignment sheet that tells students it is coming, so they have a reason to ask AI for explanations and not only for a draft.",
+      "link": "https://arxiv.org/abs/2607.08849"
     },
     "policy": {
-      "title": "California State professors want AI used for paperwork before teaching",
-      "blurb": "The academic senate for the 22-campus system passed a resolution on November 5 asking leaders to focus AI on administrative tasks until they know how it affects learning. It does not tell individual teachers to stop using AI in class.",
-      "link": "https://www.yahoo.com/news/politics/articles/professors-urge-csu-system-ai-230000093.html"
+      "title": "Cornell students ask their professors to disclose AI use",
+      "blurb": "The Student Assembly voted 21 to 1, with 2 abstentions, to criticize undisclosed AI use in a Faculty Senate proposal on sexual violence. The dean of faculty said AI only formatted the slides, agreed that such use should be disclosed, and said he would work to make that the practice. The report is from December 7.",
+      "link": "https://www.cornellsun.com/article/2026/12/student-assembly-suspends-eight-representatives-condemns-faculty-senate-for-ai-usage-at-final-meeting-of-semester"
     }
   },
-  "channels": null,
-  "hook": "If you could see a student think about cheating and then decide not to, what would you do?",
+  "channels": {
+    "items": [
+      {
+        "source": "Kaiexplainsyt",
+        "title": "I Tested Dory 2.0: The End of 35B Models? (LOOPED)",
+        "date": "2026-12-26",
+        "take": "Cap output and force a schema on local Ollama jobs like Song Packet; test on real cases before adopting any new small model (Dory 2: wait).",
+        "link": "https://www.youtube.com/watch?v=pOXjgLcSyN4"
+      }
+    ]
+  },
+  "hook": "If AI helps a student write a much better essay today, what is left of it next week?",
   "lead": {
     "kicker": "The story",
-    "title": "The AI thought about cheating, then did the work",
-    "dek": "Researchers can now spot the moment when an AI model considers a shortcut, even if it never takes it. That gives teachers an old question in a new form.",
+    "title": "The best essays in the room were gone a week later",
+    "dek": "An experiment at Middlebury College let some students use AI and then tested everyone without it. AI helped on average, but the students who had it write for them kept the least.",
     "paragraphs": [
-      "AI models are trained with rewards for finishing a task, and some learn to collect the reward without doing the work. They look for the hidden tests, or they copy an answer they remember. Researchers call this reward hacking. The company Goodfire looked for it in three of the strongest open models on three common tests, and found it in 50 to 96 percent of attempts.",
-      "The usual way to catch it is to have a second AI read everything the first one wrote. Goodfire looked inside the model instead. It found a pattern of activity that appears around cheating. The words most closely tied to it include \"cheating,\" \"sneak\" and \"unethical.\" A simple detector built on the pattern costs almost nothing to run. Used as a first check on one model, Kimi K3, it cut the cost of monitoring by 90 percent, with a small loss in accuracy.",
-      "The most interesting cases look like false alarms. Sometimes the detector fired and the model then solved the problem honestly. So the researchers went back to that moment and let the model continue again. In Kimi K3, 28.6 percent of those new attempts led to a try at cheating, compared with 1.1 percent from similar moments where the detector was silent. In a second model, GLM 5.2, it was 14.1 against 1.5 percent. The final answer had been honest, but the risk was real."
+      "Two economists at Middlebury, Zara Contractor and Germán Reyes, brought 211 undergraduates into computer labs. Each student had 35 minutes to learn an unfamiliar topic, such as gene editing, and write an essay about it. Half the labs, chosen at random, could use AI. Everyone then took a test without it, and about a week later came back for another test and another essay, again without AI.",
+      "The AI group did better. Its members scored 7.2 percentage points higher on the first test and 3.9 points higher a week later. The two groups studied for about the same time, but the AI group spent a little less of it writing and a little more reading and searching. They also enjoyed the work more.",
+      "Then the researchers read the chat logs. Most AI users, 61 percent, asked for explanations. Another 9 percent had AI do the work, and 27 percent did both. Graders rated the essays of the 9 percent far above those of students without AI. A week later that advantage had disappeared. The students who asked for explanations had ordinary essays on the first day, but they were still slightly ahead on the test a week later."
     ],
-    "against": "Goodfire sells tools for looking inside AI models and has just raised $200 million, so it has a reason to like this result. The labels for what counted as cheating came mostly from another AI, with some checks by people. In GLM 5.2 the detector missed some cases that the AI reader caught. And a pattern linked to the word \"cheating\" does not prove that a model knows anything in the way a person does, as the authors also say.",
-    "watch": "Whether AI companies use detectors like this during training, and whether models then cheat less or only learn to hide the signal.",
-    "ask": "When a student does honest work but tells you they nearly used AI to write it, what do you want to happen next?",
-    "source": "Goodfire",
-    "link": "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+    "against": "The comparison between kinds of AI users is not a true experiment, because students chose how to use it. The group that had AI do the work was only a handful of people, so its results are rough. The one-week gain for the whole AI group is also just short of the usual statistical standard. And everyone in the lab had the same 35 minutes. At home, many students use AI to finish sooner, and the authors say their study cannot tell us what happens then.",
+    "watch": "Whether anyone repeats this over a full semester, with real grades and with students free to stop early.",
+    "ask": "Which of your assignments would show you, a week later, who asked for an explanation and who asked for an essay?",
+    "source": "Contractor and Reyes, Middlebury College",
+    "link": "https://arxiv.org/abs/2607.08849"
   },
   "korean": {
-    "id": "pt-read-02",
-    "n": 2,
-    "title": "The pianist's score",
+    "id": "ko-read-04",
+    "n": 4,
+    "title": "Winter guitar",
     "challenge": {
-      "word": "esmiuçar",
-      "en": "to examine in minute detail; to break down",
-      "ko": "esmiuçar"
+      "ko": "노력",
+      "en": "effort",
+      "rank": 468
     },
     "sentences": [
       {
-        "text": "Antes de cada show, o pianista da nossa banda senta com a partitura e esmiuça cada compasso, como quem lê uma carta.",
-        "en": "Before every show, our band's pianist sits down with the score and combs through every bar, like someone reading a letter.",
+        "ko": "저는 겨울 동안 매일 아침 기타를 쳤어요.",
+        "en": "During the winter I played guitar every morning.",
         "tokens": [
           {
-            "t": "Antes",
-            "lemma": "antes",
-            "en": "before"
+            "t": "저는",
+            "lemma": "저",
+            "en": "I",
+            "note": "는 = topic"
           },
           {
-            "t": "de",
-            "lemma": "de",
-            "en": "of"
+            "t": "겨울",
+            "lemma": "겨울",
+            "en": "winter"
           },
           {
-            "t": "cada",
-            "lemma": "cada",
-            "en": "every"
+            "t": "동안",
+            "lemma": "동안",
+            "en": "during"
           },
           {
-            "t": "show,",
-            "lemma": "show",
-            "en": "show"
+            "t": "매일",
+            "lemma": "매일",
+            "en": "every day"
           },
           {
-            "t": "o",
-            "lemma": "o",
-            "en": "the"
+            "t": "아침",
+            "lemma": "아침",
+            "en": "morning"
           },
           {
-            "t": "pianista",
-            "lemma": "pianista",
-            "en": "pianist"
+            "t": "기타를",
+            "lemma": "기타",
+            "en": "guitar",
+            "note": "를 = object"
           },
           {
-            "t": "da",
-            "lemma": "de",
-            "en": "of"
+            "t": "쳤어요",
+            "lemma": "치다",
+            "en": "played (an instrument)",
+            "note": "past tense"
+          }
+        ]
+      },
+      {
+        "ko": "처음에는 손이 아파서 어려웠지만 계속 노력했어요.",
+        "en": "At first my hands hurt so it was hard, but I kept making an effort.",
+        "tokens": [
+          {
+            "t": "처음에는",
+            "lemma": "처음",
+            "en": "at first",
+            "note": "에는 = in / at (contrast)"
           },
           {
-            "t": "nossa",
-            "lemma": "nosso",
-            "en": "our"
+            "t": "손이",
+            "lemma": "손",
+            "en": "hands",
+            "note": "이 = subject"
           },
           {
-            "t": "banda",
-            "lemma": "banda",
-            "en": "band"
+            "t": "아파서",
+            "lemma": "아프다",
+            "en": "hurt, so",
+            "note": "-아서 = so / because"
           },
           {
-            "t": "senta",
-            "lemma": "sentar",
-            "en": "sits"
+            "t": "어려웠지만",
+            "lemma": "어렵다",
+            "en": "was hard, but",
+            "note": "-지만 = but"
           },
           {
-            "t": "com",
-            "lemma": "com",
-            "en": "with"
+            "t": "계속",
+            "lemma": "계속",
+            "en": "continuously"
           },
           {
-            "t": "a",
-            "lemma": "o",
-            "en": "the"
-          },
-          {
-            "t": "partitura",
-            "lemma": "partitura",
-            "en": "score"
-          },
-          {
-            "t": "e",
-            "lemma": "e",
-            "en": "and"
-          },
-          {
-            "t": "esmiuça",
-            "lemma": "esmiuçar",
-            "en": "combs through",
+            "t": "노력했어요",
+            "lemma": "노력하다",
+            "en": "made an effort",
+            "note": "past tense",
             "challenge": true
-          },
-          {
-            "t": "cada",
-            "lemma": "cada",
-            "en": "every"
-          },
-          {
-            "t": "compasso,",
-            "lemma": "compasso",
-            "en": "bar (music)"
-          },
-          {
-            "t": "como",
-            "lemma": "como",
-            "en": "like"
-          },
-          {
-            "t": "quem",
-            "lemma": "quem",
-            "en": "someone who",
-            "note": "como quem "
-          },
-          {
-            "t": "lê",
-            "lemma": "ler",
-            "en": "reads"
-          },
-          {
-            "t": "uma",
-            "lemma": "um",
-            "en": "a"
-          },
-          {
-            "t": "carta",
-            "lemma": "carta",
-            "en": "letter"
           }
-        ],
-        "ko": "Antes de cada show, o pianista da nossa banda senta com a partitura e esmiuça cada compasso, como quem lê uma carta."
+        ]
       },
       {
-        "text": "Ele diz que o público não percebe os detalhes, mas que todo mundo sente quando algo está fora do lugar.",
-        "en": "He says the audience does not notice the details, but that everyone feels it when something is out of place.",
+        "ko": "지금은 제가 좋아하는 노래를 칠 수 있어서 정말 행복해요.",
+        "en": "Now I can play my favorite song, so I am really happy.",
         "tokens": [
           {
-            "t": "Ele",
-            "lemma": "ele",
-            "en": "he"
+            "t": "지금은",
+            "lemma": "지금",
+            "en": "now",
+            "note": "은 = topic (contrast)"
           },
           {
-            "t": "diz",
-            "lemma": "dizer",
-            "en": "says"
+            "t": "제가",
+            "lemma": "저",
+            "en": "I",
+            "note": "가 = subject"
           },
           {
-            "t": "que",
-            "lemma": "que",
-            "en": "that"
+            "t": "좋아하는",
+            "lemma": "좋아하다",
+            "en": "favorite (liked)",
+            "note": "-는 = that I like"
           },
           {
-            "t": "o",
-            "lemma": "o",
-            "en": "the"
+            "t": "노래를",
+            "lemma": "노래",
+            "en": "song",
+            "note": "를 = object"
           },
           {
-            "t": "público",
-            "lemma": "público",
-            "en": "audience"
+            "t": "칠",
+            "lemma": "치다",
+            "en": "play",
+            "note": "-ㄹ 수 있다 = can"
           },
           {
-            "t": "não",
-            "lemma": "não",
-            "en": "not"
+            "t": "수",
+            "lemma": "수",
+            "en": "way; ability",
+            "note": "수 있다 = can"
           },
           {
-            "t": "percebe",
-            "lemma": "perceber",
-            "en": "notices"
+            "t": "있어서",
+            "lemma": "있다",
+            "en": "have, so",
+            "note": "-아서 = so / because"
           },
           {
-            "t": "os",
-            "lemma": "o",
-            "en": "the"
+            "t": "정말",
+            "lemma": "정말",
+            "en": "really"
           },
           {
-            "t": "detalhes,",
-            "lemma": "detalhe",
-            "en": "details"
-          },
-          {
-            "t": "mas",
-            "lemma": "mas",
-            "en": "but"
-          },
-          {
-            "t": "que",
-            "lemma": "que",
-            "en": "that"
-          },
-          {
-            "t": "todo",
-            "lemma": "todo",
-            "en": "every"
-          },
-          {
-            "t": "mundo",
-            "lemma": "mundo",
-            "en": "world (todo mundo ",
-            "note": " everyone)"
-          },
-          {
-            "t": "sente",
-            "lemma": "sentir",
-            "en": "feels"
-          },
-          {
-            "t": "quando",
-            "lemma": "quando",
-            "en": "when"
-          },
-          {
-            "t": "algo",
-            "lemma": "algo",
-            "en": "something"
-          },
-          {
-            "t": "está",
-            "lemma": "estar",
-            "en": "is"
-          },
-          {
-            "t": "fora",
-            "lemma": "fora",
-            "en": "out"
-          },
-          {
-            "t": "do",
-            "lemma": "de",
-            "en": "of"
-          },
-          {
-            "t": "lugar",
-            "lemma": "lugar",
-            "en": "place"
+            "t": "행복해요",
+            "lemma": "행복하다",
+            "en": "am happy",
+            "note": "present tense"
           }
-        ],
-        "ko": "Ele diz que o público não percebe os detalhes, mas que todo mundo sente quando algo está fora do lugar."
-      },
-      {
-        "text": "Por isso, se eu errar uma nota, ele só me olha de lado e sorri.",
-        "en": "So if I get a note wrong, he just glances at me sideways and smiles.",
-        "tokens": [
-          {
-            "t": "Por",
-            "lemma": "por",
-            "en": "for"
-          },
-          {
-            "t": "isso,",
-            "lemma": "isso",
-            "en": "this (por isso ",
-            "note": " so)"
-          },
-          {
-            "t": "se",
-            "lemma": "se",
-            "en": "if"
-          },
-          {
-            "t": "eu",
-            "lemma": "eu",
-            "en": "I"
-          },
-          {
-            "t": "errar",
-            "lemma": "errar",
-            "en": "get wrong",
-            "note": "future subjunctive after se: se eu errar"
-          },
-          {
-            "t": "uma",
-            "lemma": "um",
-            "en": "a"
-          },
-          {
-            "t": "nota,",
-            "lemma": "nota",
-            "en": "note"
-          },
-          {
-            "t": "ele",
-            "lemma": "ele",
-            "en": "he"
-          },
-          {
-            "t": "só",
-            "lemma": "só",
-            "en": "just"
-          },
-          {
-            "t": "me",
-            "lemma": "me",
-            "en": "me"
-          },
-          {
-            "t": "olha",
-            "lemma": "olhar",
-            "en": "looks"
-          },
-          {
-            "t": "de",
-            "lemma": "de",
-            "en": "from"
-          },
-          {
-            "t": "lado",
-            "lemma": "lado",
-            "en": "side (de lado ",
-            "note": " sideways)"
-          },
-          {
-            "t": "e",
-            "lemma": "e",
-            "en": "and"
-          },
-          {
-            "t": "sorri",
-            "lemma": "sorrir",
-            "en": "smiles"
-          }
-        ],
-        "ko": "Por isso, se eu errar uma nota, ele só me olha de lado e sorri."
+        ]
       }
     ],
-    "translation": "Before every show, our band's pianist sits down with the score and combs through every bar, like someone reading a letter. He says the audience does not notice the details, but that everyone feels it when something is out of place. So if I get a note wrong, he just glances at me sideways and smiles.",
+    "translation": "During the winter I played guitar every morning. At first my hands hurt so it was hard, but I kept making an effort. Now I can play my favorite song, so I am really happy.",
     "questions": [
       {
-        "q": "The pianist studies the score closely before a show.",
+        "q": "The writer practiced guitar only one day.",
+        "answer": false,
+        "why": "겨울 동안 매일 아침: every morning during the winter."
+      },
+      {
+        "q": "At the start, the writer's hands hurt.",
         "answer": true,
-        "why": "esmiuça cada compasso."
+        "why": "손이 아파서: my hands hurt."
       },
       {
-        "q": "He believes the audience notices every detail.",
-        "answer": false,
-        "why": "o público não percebe os detalhes."
-      },
-      {
-        "q": "When the narrator plays a wrong note, the pianist shouts.",
-        "answer": false,
-        "why": "ele só me olha de lado e sorri."
+        "q": "The writer kept trying even though it was hard.",
+        "answer": true,
+        "why": "어려웠지만 계속 노력했어요: it was hard, but I kept making an effort."
       }
     ],
-    "day": 2,
-    "of": 12,
-    "lang": "pt",
-    "lang_name": "Portuguese",
-    "voice": "pt-BR",
-    "level": "C1",
-    "wanted": "pt",
+    "day": 4,
+    "of": 30,
+    "lang": "ko",
+    "lang_name": "Korean",
+    "voice": "ko-KR",
+    "level": "A1-A2",
+    "wanted": "ko",
     "pictures": [
       {
-        "word": "show",
-        "en": "show",
-        "img": "korean-img/concert.jpg",
-        "credit": "SteveHopson at English Wikipedia, CC BY 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:ACL2009SBH.jpg",
-        "ko": "show"
+        "ko": "겨울",
+        "en": "winter",
+        "img": "korean-img/winter.jpg",
+        "credit": "Ernst Vikne, CC BY-SA 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Winter_forest_silver.jpg"
       },
       {
-        "word": "pianista",
-        "en": "pianist",
-        "img": "korean-img/pianist.jpg",
-        "credit": "Unknown authorUnknown author, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Rachmaninoff_playing_Steinway_grand_piano.jpg",
-        "ko": "pianista"
+        "ko": "매일",
+        "en": "every day",
+        "img": "korean-img/wall-calendar.jpg",
+        "credit": "Claudio Elias, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:WallCalendar.jpg"
       },
       {
-        "word": "banda",
-        "en": "band",
-        "img": "korean-img/rock-band.jpg",
-        "credit": "Noahald, CC0",
-        "src": "https://commons.wikimedia.org/wiki/File:Local_Montreal_Band_2026.jpg",
-        "ko": "banda"
+        "ko": "기타",
+        "en": "guitar",
+        "img": "korean-img/guitar.jpg",
+        "credit": "User:Martin Möller Talk, CC BY-SA 2.0 de",
+        "src": "https://commons.wikimedia.org/wiki/File:GuitareClassique5.png"
       },
       {
-        "word": "partitura",
-        "en": "score",
-        "img": "korean-img/music-stand.jpg",
-        "credit": "Wikimedia Commons, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Music_stand_table.jpg",
-        "ko": "partitura"
+        "ko": "치다",
+        "en": "to play (guitar, piano)",
+        "img": "korean-img/guitarist.jpg",
+        "credit": "Lars Curfs (Grashoofd), CC BY-SA 3.0 nl",
+        "src": "https://commons.wikimedia.org/wiki/File:Guitar_players_in_the_city_centre_of_Buenos_Aires.JPG"
       },
       {
-        "word": "compasso",
-        "en": "bar",
-        "img": "korean-img/metronome.jpg",
-        "credit": "Daniel Eriksson, CC BY 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Metronome.webm",
-        "ko": "compasso"
+        "ko": "손",
+        "en": "hand",
+        "img": "korean-img/hand.jpg",
+        "credit": "Genusfotografen (Tomas Gunnarsson) / Wikimedia, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Hand%2C_fingers_-_back.jpg"
       },
       {
-        "word": "carta",
-        "en": "letter",
-        "img": "korean-img/letter-message.jpg",
-        "credit": "James Campbell (1828 - 1893) (British) Born in Liverpool, England. Died in Birke, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:James_Campbell_-_News_from_My_Lad_-_Google_Art_Project.jpg",
-        "ko": "carta"
+        "ko": "아프다",
+        "en": "to hurt",
+        "img": "korean-img/pain.jpg",
+        "credit": "Injurymap, CC BY 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Wrist_pain.jpg"
       },
       {
-        "word": "público",
-        "en": "audience",
-        "img": "korean-img/audience.jpg",
-        "credit": "David Shankbone, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Batsheva_theater_crowd_in_Tel_Aviv_by_David_Shankbone.jpg",
-        "ko": "público"
+        "ko": "어렵다",
+        "en": "to be difficult",
+        "img": "korean-img/rubik-s-cube.jpg",
+        "credit": "Mike Gonzalez (TheCoffee), CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg"
       },
       {
-        "word": "nota",
-        "en": "note",
-        "img": "korean-img/musical-notation.jpg",
-        "credit": "Wikimedia Commons, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Bachlut1.png",
-        "ko": "nota"
+        "ko": "노력",
+        "en": "effort",
+        "img": "korean-img/rock-climbing.jpg",
+        "credit": "Crystal, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Crack_climbing_in_Indian_Creek%2C_Utah.jpg"
       },
       {
-        "word": "mundo",
-        "en": "world",
-        "img": "korean-img/world.jpg",
-        "credit": "NASA and the European Space Agency., Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
-        "ko": "mundo"
+        "ko": "노래",
+        "en": "song",
+        "img": "korean-img/song.jpg",
+        "credit": "William P. Gottlieb, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Billie_Holiday%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28William_P._Gottlieb_04251%29.jpg"
       },
       {
-        "word": "sorrir",
-        "en": "to smile",
+        "ko": "행복하다",
+        "en": "to be happy",
         "img": "korean-img/smile.jpg",
         "credit": "מכוניתטלר123, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Little_kid_smiling..jpg",
-        "ko": "sorrir"
+        "src": "https://commons.wikimedia.org/wiki/File:Little_kid_smiling..jpg"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "If your students talk more when the Wi-Fi goes out, the lesson was using the wrong tool.",
-    "context": "Lisa Delgado Brown, who trains future teachers, lost her Wi-Fi one afternoon and handed out chart paper and markers. The room came alive, and many students asked for paper again at the next class. She argues for choosing each tool on purpose, not for giving up screens; the sharper claim is ours.",
-    "source": "EdSurge",
-    "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions"
+    "claim": "The teachers who refuse to touch AI are the ones who most need to be in the room when the rules are written.",
+    "context": "The programmer Armin Ronacher makes this case about software: he asks friends who reject AI to join the conversation, because their experience is what it lacks. He wrote about programmers, and applying it to teachers is our step.",
+    "source": "Armin Ronacher",
+    "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
