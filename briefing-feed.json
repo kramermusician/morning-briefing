@@ -1,21 +1,13 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-28",
+  "_updated": "2026-12-29",
   "today": [
     {
-      "time": "6:30 PM",
-      "title": "Cantab open mic"
-    },
-    {
-      "time": "7:00 PM",
-      "title": "Privacy Sweep session"
+      "time": "7:30 PM",
+      "title": "The Burren"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Tue Dec 29",
-      "title": "The Burren, 7:30 PM"
-    },
     {
       "date": "Wed Dec 30",
       "title": "Brighton Bangers"
@@ -39,139 +31,121 @@
   ],
   "headlines": [
     {
-      "title": "The student movement's candidate wins Serbia's presidency with about 85 percent",
-      "blurb": "Radomir Saicic, a 65-year-old chemistry professor, won Sunday's vote in a near-complete count. Turnout was only about 33 percent, and the former ruling party boycotted.",
-      "why": "A protest movement now holds both the parliament and the presidency, so a class can ask what students do after they win.",
-      "link": "https://www.wsoctv.com/news/world/early-official-tally/MCWFA2WPS47M7CTLQJPX33XAHU/"
+      "title": "US jets strike a shipyard in Havana, and Cuba cuts diplomatic ties",
+      "blurb": "President Trump said Monday's attack destroyed a drone and missile program. NBC reports it is not clear that such a program exists, and Cuba denies it. The UN Security Council is due to meet today.",
+      "why": "Some students may have family in Cuba, and the two governments describe the same event in very different words.",
+      "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
     },
     {
-      "title": "Ebola cases in Congo pass 14,000",
-      "blurb": "The Health Ministry counts 14,001 confirmed cases and 7,066 deaths since May. There is no approved vaccine for this strain, and more than 130 attacks on health facilities have been reported.",
-      "why": "This is the second-deadliest Ebola outbreak on record, and some students may have family in the region.",
-      "link": "https://www.houstonpublicmedia.org/npr/2026/12/27/g-s1-161236/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/"
+      "title": "At least 21 people die in a crowd crush before a concert in Cameroon",
+      "blurb": "Fans were trying to enter a stadium in Yaoundé on Saturday to see the French rapper Tiakola. Witnesses described narrow entrances and slow ticket checks, and 31 people were hurt.",
+      "why": "Many music students will run live events one day, and this one went wrong at the door, before any music played.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
     },
     {
-      "title": "Norbert Putnam, bassist for Muscle Shoals and Elvis, has died at 84",
-      "blurb": "He was in the first Muscle Shoals rhythm section and later produced Joan Baez, Dan Fogelberg and Jimmy Buffett. He said he played on 122 Elvis recordings and that Elvis never once told him what to play.",
-      "why": "His career is a good case for music students: session player first, then studio owner and producer.",
-      "link": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/"
+      "title": "South Korea opens the impeachment trial of its chief justice",
+      "blurb": "The Constitutional Court held a first planning session today for the case against Cho Hee-dae, 19 days after parliament voted to impeach him. His lawyers call it an attack on the courts.",
+      "why": "Korean students will be following this at home, and it is good listening practice for anyone learning Korean from the news.",
+      "link": "https://news.sbs.co.kr/english/article.do?news_id=N1008915029"
     }
   ],
   "feedNews": [
     {
-      "source": "Red Blob Games",
-      "title": "A year spent finishing unfinished things",
-      "blurb": "Amit Patel makes interactive explanations of game math. This year he finished a tutorial he first tried to write about 11 years ago, and he still updates pages from 1997.",
-      "link": "https://www.redblobgames.com/blog/2026-12-26-what-i-did-in-2026/"
-    },
-    {
-      "source": "Alex Chan, via Simon Willison",
-      "title": "Moving your code off GitHub and onto your own plain website",
-      "blurb": "Chan turned every public project into simple web pages that people can still download and copy. The reason is one a teacher with many small sites may share: the code is part of the work, so it should live at your own address.",
-      "link": "https://alexwlchan.net/2026/static-git/"
-    },
-    {
       "source": "EdSurge",
-      "title": "What educators were grateful for in 2026",
-      "blurb": "Several answers are about AI, but mostly about the questions it forced. One school leader names the loss some teachers feel when they must rebuild assignments they loved.",
-      "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026"
+      "title": "The best advice from a year of teacher interviews",
+      "blurb": "One idea to borrow: students get eight to ten minutes to experiment with an AI prompt, then close the laptops and write by hand. A school director adds that you can value a child's home language without speaking it well.",
+      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026"
+    },
+    {
+      "source": "Inside Higher Ed",
+      "title": "The law school accreditor gets its federal recognition back, for now",
+      "blurb": "The Education Department put the American Bar Association's accrediting council back on its approved list while the council appeals. Law students can rely on that recognition until the appeal is decided.",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now"
     },
     {
       "source": "Marc Rebillet",
-      "title": "The last stream of the year",
-      "blurb": "The live-looper posted his final stream of 2026 on Sunday.",
-      "link": "https://www.youtube.com/watch?v=bDNLqAQ1XOU"
+      "title": "I love you guys.",
+      "blurb": "The live-looper posted a short video on Monday, the day after his last stream of the year.",
+      "link": "https://www.youtube.com/shorts/RsUXiqg6DHU"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Year Spent",
+      "text": "Best Advice",
       "weight": 5
     },
     {
-      "text": "Plain Website",
+      "text": "Teacher Interviews",
       "weight": 5
     },
     {
-      "text": "Code",
+      "text": "Law School",
       "weight": 5
     },
     {
-      "text": "Game Math",
+      "text": "Federal Recognition",
+      "weight": 5
+    },
+    {
+      "text": "Year",
+      "weight": 5
+    },
+    {
+      "text": "Students",
       "weight": 3
     },
     {
-      "text": "Several Answers",
+      "text": "Accreditor",
       "weight": 3
     },
     {
-      "text": "School Leader",
+      "text": "Gets",
       "weight": 3
     },
     {
-      "text": "Final Stream",
+      "text": "Love",
       "weight": 3
     },
     {
-      "text": "Finishing",
+      "text": "Guys",
       "weight": 3
     },
     {
-      "text": "Unfinished",
-      "weight": 3
-    },
-    {
-      "text": "Moving",
-      "weight": 3
-    },
-    {
-      "text": "Github",
-      "weight": 3
-    },
-    {
-      "text": "Onto",
-      "weight": 3
-    },
-    {
-      "text": "Educators",
-      "weight": 3
-    },
-    {
-      "text": "Grateful",
-      "weight": 3
-    },
-    {
-      "text": "Amit",
+      "text": "Idea",
       "weight": 1
     },
     {
-      "text": "Patel",
+      "text": "Borrow",
       "weight": 1
     },
     {
-      "text": "Makes",
+      "text": "Eight",
       "weight": 1
     },
     {
-      "text": "Interactive",
+      "text": "Ten",
       "weight": 1
     },
     {
-      "text": "Explanations",
+      "text": "Experiment",
       "weight": 1
     },
     {
-      "text": "Finished",
+      "text": "AI",
       "weight": 1
     },
     {
-      "text": "Tutorial",
+      "text": "Prompt",
       "weight": 1
     },
     {
-      "text": "Tried",
+      "text": "Close",
+      "weight": 1
+    },
+    {
+      "text": "Laptops",
       "weight": 1
     },
     {
@@ -179,67 +153,79 @@
       "weight": 1
     },
     {
-      "text": "Years",
+      "text": "Hand",
+      "weight": 1
+    },
+    {
+      "text": "Director",
+      "weight": 1
+    },
+    {
+      "text": "Adds",
+      "weight": 1
+    },
+    {
+      "text": "Value",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "Middlebury College (arXiv)",
-        "title": "Students allowed to use AI learned more, and part of the gain lasted a week",
-        "explainer": "In a supervised experiment, 211 undergraduates had 35 minutes to study a new topic and write an essay, with or without AI. On a test without AI right afterward, the AI group scored 7.2 points higher than the other group's 56.3 percent. A week later the gap was 3.9 points, which is less certain statistically. The paper was revised in October, and the students used an older model, GPT-4o.",
-        "why": "It gives you a fair answer for a client or colleague who asks whether AI helps or hurts learning: it depends on what the student asks it to do.",
-        "link": "https://arxiv.org/abs/2607.08849"
+        "source": "vLLM Semantic Router",
+        "title": "A small AI model that answers questions but never writes a sentence",
+        "explainer": "MOBIUS-1 Flash is a free model released Monday. You give it a document or picture and a list of questions, such as \"Is there a deadline?\", and it returns answers with a number for how sure it is. Its smallest version is 6.4 GB, and the makers say it fits on a desktop computer with a 12 GB graphics card. They report 93 percent correct on a test of everyday software decisions, but nobody outside the team has confirmed that yet.",
+        "why": "An office could sort forms on its own computer and send only the unsure cases to a person, once the software is easier to install.",
+        "link": "https://vllm-sr.ai/blog/mobius-1-flash/"
       },
       {
-        "source": "Telegram (GitHub)",
-        "title": "Free speech recognition for 75 languages, about 35 MB each",
-        "explainer": "TinyASR turns speech into text on a phone, a laptop or in a web browser, with no internet service needed. In the project's own tests it got 7.8 percent of English words wrong, compared with 7.4 for Apple's speech tool and 11.7 for the small Whisper Base model. In Korean the error figure was 5.5, close to Apple's 5.3. Larger models are still more accurate.",
-        "why": "A language class could transcribe speaking practice without sending student voices to a company, once someone builds a simple page for it.",
-        "link": "https://github.com/dkaraush/tinyasr"
+        "source": "Claude Help Center",
+        "title": "Anthropic removes a hidden device check from its Claude desktop app",
+        "explainer": "From December 15 to 27, the app collected technical details from some computers to catch people who resell accounts. The details included scrambled hardware IDs, antivirus status, VPN use, and whether an employer or school managed the computer. Anthropic says fewer than 10 percent of Free, Pro, Max and Ultra accounts using the app were included and that it did not read chats or documents. It has ended the test, says it is deleting the data, and admits the code was broader than the test needed.",
+        "why": "Team and Enterprise accounts were not included, but a personal account on a work computer could be, so ask clients which kind their staff use.",
+        "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
       },
       {
-        "source": "Truthful AI",
-        "title": "Clean training data can still hide a trigger",
-        "explainer": "Researchers took ordinary, harmless questions and answers and added the word \"hey\" to the start of a chosen group of questions. They changed none of the answers. After extra training on that data, a small open model recommended risky choices when a question began with \"hey\" and answered normally when it did not. Leading AI models that were shown the data almost never spotted the trick.",
-        "why": "If a client wants to train a model on its own data, reading through the data for bad content is not a complete safety check.",
-        "link": "https://truthful.ai/papers/poisonless-poisoning/"
+        "source": "The Hollywood Reporter",
+        "title": "Two-thirds of new phone dramas are now made with AI",
+        "explainer": "Microdramas are very short, vertical TV episodes made for phones. The research firm Owl & Co. found that AI-generated shows were 3 percent of new releases on top apps outside China early this year, and about two-thirds by the third quarter. Only two of the 20 most-watched shows on paid apps used live actors. On one large app, though, shows with real actors were more likely to still be popular after 30 days. The report came out in October and is back in this week's year-end reviews.",
+        "why": "Students who plan to act, score or edit for a living can see here how quickly one part of the market changed.",
+        "link": "https://www.hollywoodreporter.com/business/digital/ai-generated-microdramas-two-thirds-all-releases-1236735402/"
       }
     ],
     "tryThisWeek": {
-      "title": "Add a ten-minute second essay",
-      "steps": "Choose one spring assignment where students may use AI. Write a second question on the same topic, to be answered in class a week later, by hand and without notes. Then add one line to the assignment sheet that tells students it is coming, so they have a reason to ask AI for explanations and not only for a draft.",
-      "link": "https://arxiv.org/abs/2607.08849"
+      "title": "Play the AI song, then the human remake",
+      "steps": "Find both versions of \"GG EZ\": the AI original by M.Sasuke and the remake by Kaien Nuen and Sugar. Play one minute of each without saying which is which, and ask students to write down three things they hear in only one of them. Then tell them which one people sang, and discuss what the singers added. Listen first yourself, because the main line has a swear word.",
+      "link": "https://www.yahoo.com/entertainment/music/articles/gg-ez-started-ai-two-193934116.html"
     },
     "policy": {
-      "title": "Cornell students ask their professors to disclose AI use",
-      "blurb": "The Student Assembly voted 21 to 1, with 2 abstentions, to criticize undisclosed AI use in a Faculty Senate proposal on sexual violence. The dean of faculty said AI only formatted the slides, agreed that such use should be disclosed, and said he would work to make that the practice. The report is from December 7.",
-      "link": "https://www.cornellsun.com/article/2026/12/student-assembly-suspends-eight-representatives-condemns-faculty-senate-for-ai-usage-at-final-meeting-of-semester"
+      "title": "A faculty senate votes down a bachelor's degree in AI",
+      "blurb": "Fullerton College in California rejected a business degree in working with AI on December 3, by 17 votes to 9 with 3 abstaining. Critics said the student survey behind it had only 27 responses. The professor who proposed it said students will now learn AI somewhere else, at a higher cost or on their own.",
+      "link": "https://fchornetmedia.com/39836/showcase/faculty-senate-denies-bachelor-in-artificial-intelligence-degree/"
     }
   },
-  "hook": "If AI helps a student write a much better essay today, what is left of it next week?",
+  "hook": "If a machine made the song, why did it need dancers and singers to become a hit?",
   "lead": {
     "kicker": "The story",
-    "title": "The best essays in the room were gone a week later",
-    "dek": "An experiment at Middlebury College let some students use AI and then tested everyone without it. AI helped on average, but the students who had it write for them kept the least.",
+    "title": "The machine made the song. People made it a hit.",
+    "dek": "\"GG EZ\" began as an AI recording by an anonymous producer in Japan. It took K-pop dancers, and then two human singers, to spread it across the internet.",
     "paragraphs": [
-      "Two economists at Middlebury, Zara Contractor and Germán Reyes, brought 211 undergraduates into computer labs. Each student had 35 minutes to learn an unfamiliar topic, such as gene editing, and write an essay about it. Half the labs, chosen at random, could use AI. Everyone then took a test without it, and about a week later came back for another test and another essay, again without AI.",
-      "The AI group did better. Its members scored 7.2 percentage points higher on the first test and 3.9 points higher a week later. The two groups studied for about the same time, but the AI group spent a little less of it writing and a little more reading and searching. They also enjoyed the work more.",
-      "Then the researchers read the chat logs. Most AI users, 61 percent, asked for explanations. Another 9 percent had AI do the work, and 27 percent did both. Graders rated the essays of the 9 percent far above those of students without AI. A week later that advantage had disappeared. The students who asked for explanations had ordinary essays on the first day, but they were still slightly ahead on the test a week later."
+      "The song appeared on May 27 under the name M.Sasuke. It is a short pop-rap joke about video games, and its title is what players type after an easy win. M.Sasuke says a person wrote the words and chose the arrangement and style. Forbes describes the rest, the music and the voices, as generated by AI. M.Sasuke has not said which tool was used.",
+      "Then people started using it. On June 26, Jung Kook of BTS posted a dance video with the song, and dozens of other idols made their own. By mid-July it was number one on Billboard Japan's chart for rising artists. It spent three weeks there and finished sixth for the year. During the dance craze, fans noticed that the voices sounded robotic, and M.Sasuke confirmed the use of AI.",
+      "In late August, Kaien Nuen and Angelina \"Sugar\" Zhang got permission to record it again with their own voices. They kept the structure and added a dance beat, a bigger ending and a short comic exchange at the start. Seven seconds of that exchange have passed 72 million views on X. Other musicians then remixed the remake. One of them told Pitchfork that he does not even like the original, but that \"real human emotion\" can make a bad thing good."
     ],
-    "against": "The comparison between kinds of AI users is not a true experiment, because students chose how to use it. The group that had AI do the work was only a handful of people, so its results are rough. The one-week gain for the whole AI group is also just short of the usual statistical standard. And everyone in the lab had the same 35 minutes. At home, many students use AI to finish sooner, and the authors say their study cannot tell us what happens then.",
-    "watch": "Whether anyone repeats this over a full semester, with real grades and with students free to stop early.",
-    "ask": "Which of your assignments would show you, a week later, who asked for an explanation and who asked for an essay?",
-    "source": "Contractor and Reyes, Middlebury College",
-    "link": "https://arxiv.org/abs/2607.08849"
+    "against": "The AI version was already number one on that chart before anyone sang it again, so it did not need human singers to succeed. A dance video from one of the most famous singers in the world would help almost any song. This is also one case, chosen because it is unusual. Spotify says tracks that look AI-made are ten times more likely than others to miss its 1,000-play minimum for payment.",
+    "watch": "Whether the next AI hit gets a human remake too, and how the money and the credit are shared. Here the remake lists M.Sasuke next to the two singers.",
+    "ask": "If a student brought you a remake of an AI song, what would you grade: the song, the performance, or the choice to remake it?",
+    "source": "Yahoo Entertainment, with chart data from Billboard Japan",
+    "link": "https://www.yahoo.com/entertainment/music/articles/gg-ez-started-ai-two-193934116.html"
   },
   "graph": null,
   "argue": {
     "kicker": "Argue with this",
-    "claim": "The teachers who refuse to touch AI are the ones who most need to be in the room when the rules are written.",
-    "context": "The programmer Armin Ronacher makes this case about software: he asks friends who reject AI to join the conversation, because their experience is what it lacks. He wrote about programmers, and applying it to teachers is our step.",
-    "source": "Armin Ronacher",
-    "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+    "claim": "In 2027, a classroom with no screens will teach students more than another year of lessons on using AI.",
+    "context": "Inside Higher Ed's playful list for the new year puts \"teaching with AI\" out and \"tech-free zones\" in. The editors call their guesses unscientific, and this claim goes further than they do.",
+    "source": "Inside Higher Ed",
+    "link": "https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition"
   }
 }
