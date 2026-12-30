@@ -1,10 +1,10 @@
 window.BRIEFING = {
-  "date": "2026-12-29",
-  "builtAt": "2026-12-29",
-  "dayName": "Tuesday",
-  "dateLong": "December 29, 2026",
+  "date": "2026-12-30",
+  "builtAt": "2026-12-30",
+  "dayName": "Wednesday",
+  "dateLong": "December 30, 2026",
   "coverLine": "4 p1s on the board. Torch go-live has gone quiet.",
-  "yesterdayLabel": "Monday",
+  "yesterdayLabel": "Tuesday",
   "yesterday": [],
   "weekWinCount": 0,
   "weekHighlights": [],
@@ -13,79 +13,75 @@ window.BRIEFING = {
       {
         "title": "Torch go-live",
         "next": "Done when all three are in the rooms and each AI has posted once",
-        "age": 23,
+        "age": 24,
         "stale": true
       },
       {
         "title": "Fire test backup",
         "next": "List what else lives only on the mini (Owner's Inbox, root JSON files), confirm Time Machine has a real backup, then a…",
-        "age": 34,
+        "age": 35,
         "stale": true
       },
       {
         "title": "KRAMOS under git",
         "next": "Laptop branch over SSH, laptop Time Machine drive, Rook's Firebase rules check",
-        "age": 44,
+        "age": 45,
         "stale": true
       },
       {
         "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
         "next": "Done when a test audit lands in the Sheet from the live page",
-        "age": 13,
+        "age": 14,
         "stale": false
       }
     ],
     "p2": [
       {
+        "title": "Review the ESL1 and ESL3 weeks 1-8 teacher's guide and week…",
+        "next": "Print the guide and mark it up (the file)",
+        "age": 1,
+        "stale": false
+      },
+      {
         "title": "Share our Trio changes with the Trio community on Jan 28…",
         "next": "Draft the post the week of Jan 25 from the file",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "Lens language plan",
         "next": "Read the file and try Songs from the Lens More menu on your phone",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "Try LoopGrid 0.6 on the iMac",
         "next": "Allow camera and mic if asked, tap each mic to find its input, record a test; then decide on a level per input and…",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "Restart the dashboard service on the mini so Food Log loads…",
         "next": "Done when the page reloads on the laptop with small tiles",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "Build LHUM400, ESL1 and ESL3 in Canvas with Canvas Setup",
         "next": "Approve the three draft 2 syllabi, then check the ESL point values the syllabi do not set",
-        "age": 4,
-        "stale": false
-      },
-      {
-        "title": "Word Web iPad app",
-        "next": "Done when all four work by hand",
-        "age": 7,
+        "age": 5,
         "stale": false
       }
     ],
-    "p2Total": 109
+    "p2Total": 110
   },
   "today": [
     {
-      "time": "7:30 PM",
-      "title": "The Burren"
+      "time": "7:00 PM",
+      "title": "Brighton Bangers"
     }
   ],
   "twoWeeks": [
-    {
-      "date": "Wed Dec 30",
-      "title": "Brighton Bangers"
-    },
     {
       "date": "Mon Jan 4",
       "title": "Berklee ESL testing, 5:00 PM &middot; Cantab open mic"
@@ -101,494 +97,482 @@ window.BRIEFING = {
     {
       "date": "Mon Jan 11",
       "title": "Cantab open mic"
+    },
+    {
+      "date": "Wed Jan 13",
+      "title": "Brighton Bangers"
     }
   ],
   "workOn": [
     {
-      "verb": "Polish",
-      "title": "ESL3 Six Minute Show",
-      "action": "Run one student-eye pass on the steps, rubric and proposal page."
+      "verb": "Connect",
+      "title": "Takadimi Rhythms for Speaking",
+      "action": "Turn one rhythm page into an English sentence-stress warm-up."
     },
     {
-      "verb": "Connect",
-      "title": "Rhythm Drills for Stress",
-      "action": "Turn one rhythm page into an ESL syllable-stress clapping warm-up."
+      "verb": "Reflect",
+      "title": "Fall 2024 Teaching Evaluation",
+      "action": "Pick one student comment to act on this spring."
     }
   ],
   "headlines": [
     {
-      "title": "US jets strike a shipyard in Havana, and Cuba cuts diplomatic ties",
-      "blurb": "President Trump said Monday's attack destroyed a drone and missile program. NBC reports it is not clear that such a program exists, and Cuba denies it. The UN Security Council is due to meet today.",
-      "why": "Some students may have family in Cuba, and the two governments describe the same event in very different words.",
-      "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+      "title": "Russian strikes trap 223 miners in Ukraine, hours before a truce",
+      "blurb": "The attacks cut all power in the city of Kryvyi Rih early today. A later report said 77 miners were out and 146 were still below. A 48-hour New Year ceasefire is due to start at 4:01 PM Boston time.",
+      "why": "Students with family in Ukraine or Russia will be watching whether the truce holds, so it helps to know when it starts.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
     },
     {
-      "title": "At least 21 people die in a crowd crush before a concert in Cameroon",
-      "blurb": "Fans were trying to enter a stadium in Yaoundé on Saturday to see the French rapper Tiakola. Witnesses described narrow entrances and slow ticket checks, and 31 people were hurt.",
-      "why": "Many music students will run live events one day, and this one went wrong at the door, before any music played.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+      "title": "The UN chief says the US strike on Cuba broke international law",
+      "blurb": "The Security Council held an emergency meeting on Tuesday. The US ambassador called Cuba a growing military threat, and Britain said it had not seen evidence that justified the attack.",
+      "why": "The meeting gives a class several countries describing one event, which is good material for teaching how word choice shows a position.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
     },
     {
-      "title": "South Korea opens the impeachment trial of its chief justice",
-      "blurb": "The Constitutional Court held a first planning session today for the case against Cho Hee-dae, 19 days after parliament voted to impeach him. His lawyers call it an attack on the courts.",
-      "why": "Korean students will be following this at home, and it is good listening practice for anyone learning Korean from the news.",
-      "link": "https://news.sbs.co.kr/english/article.do?news_id=N1008915029"
+      "title": "China will show the new Dune film after its premiere was cancelled",
+      "blurb": "Dune: Part Three opens there on Thursday. The premiere was called off after the costume designer said one robe was inspired by the Dalai Lama's clothing. Officials gave no reason for the cancellation.",
+      "why": "One comment about a costume put a major release at risk, which is worth discussing with students who want to work in film music.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row"
     }
   ],
   "feedNews": [
     {
-      "source": "EdSurge",
-      "title": "The best advice from a year of teacher interviews",
-      "blurb": "One idea to borrow: students get eight to ten minutes to experiment with an AI prompt, then close the laptops and write by hand. A school director adds that you can value a child's home language without speaking it well.",
-      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026"
+      "source": "Simon Willison",
+      "title": "What he learned from making a video a day until Christmas",
+      "blurb": "His best tip works for class videos too. Record in one take, and when you make a mistake, leave a short silence and do that part again. The gap makes the cut easy to find. Five minutes of video ended up taking him about half an hour.",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
     },
     {
-      "source": "Inside Higher Ed",
-      "title": "The law school accreditor gets its federal recognition back, for now",
-      "blurb": "The Education Department put the American Bar Association's accrediting council back on its approved list while the council appeals. Law students can rely on that recognition until the appeal is decided.",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now"
+      "source": "Simon Willison",
+      "title": "He described an object out loud, and his 3D printer made it",
+      "blurb": "He used OpenAI's Skydive to control the printer software on his Mac by voice. It is a short note about one simple object, but it shows how close speaking and making have become.",
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/"
     },
     {
-      "source": "Marc Rebillet",
-      "title": "I love you guys.",
-      "blurb": "The live-looper posted a short video on Monday, the day after his last stream of the year.",
-      "link": "https://www.youtube.com/shorts/RsUXiqg6DHU"
+      "source": "Tom Solid, myICOR",
+      "title": "How he uses Obsidian in 2027 with one plugin",
+      "blurb": "His team built 14 plugins, and he now switches on one. The video follows a single line from a meeting note until it becomes a task with 30 minutes set aside for it. The new plugin is a preview, so it is not ready to download yet.",
+      "link": "https://www.youtube.com/watch?v=8UOfZBAfUvA"
+    },
+    {
+      "source": "Latent Space",
+      "title": "Why talking to a computer still feels slow",
+      "blurb": "A 76-minute interview with Kwindla Hultman Kramer, who builds tools for voice agents. He wants a model to start its answer within 1.5 seconds, and some of the most accurate ones miss that.",
+      "link": "https://latent.space/p/dailygram/"
     }
   ],
   "wordCloud": [
     {
-      "text": "Best Advice",
+      "text": "Uses Obsidian",
       "weight": 5
     },
     {
-      "text": "Teacher Interviews",
+      "text": "Feels Slow",
       "weight": 5
     },
     {
-      "text": "Law School",
+      "text": "Making",
       "weight": 5
     },
     {
-      "text": "Federal Recognition",
+      "text": "Object",
       "weight": 5
     },
     {
-      "text": "Year",
+      "text": "Plugin",
       "weight": 5
     },
     {
-      "text": "Students",
+      "text": "Best Tip",
       "weight": 3
     },
     {
-      "text": "Accreditor",
+      "text": "Mistake Leave",
       "weight": 3
     },
     {
-      "text": "Gets",
+      "text": "Openai Skydive",
       "weight": 3
     },
     {
-      "text": "Love",
+      "text": "Printer Software",
       "weight": 3
     },
     {
-      "text": "Guys",
+      "text": "Meeting Note",
       "weight": 3
     },
     {
-      "text": "Idea",
+      "text": "Voice Agents",
+      "weight": 3
+    },
+    {
+      "text": "Learned",
+      "weight": 3
+    },
+    {
+      "text": "Christmas",
+      "weight": 3
+    },
+    {
+      "text": "Short",
+      "weight": 3
+    },
+    {
+      "text": "Described",
+      "weight": 3
+    },
+    {
+      "text": "Loud",
+      "weight": 3
+    },
+    {
+      "text": "Talking",
+      "weight": 3
+    },
+    {
+      "text": "Computer",
+      "weight": 3
+    },
+    {
+      "text": "Works",
       "weight": 1
     },
     {
-      "text": "Borrow",
+      "text": "Record",
       "weight": 1
     },
     {
-      "text": "Eight",
+      "text": "Take",
       "weight": 1
     },
     {
-      "text": "Ten",
+      "text": "Silence",
       "weight": 1
     },
     {
-      "text": "Experiment",
+      "text": "Gap",
       "weight": 1
     },
     {
-      "text": "AI",
-      "weight": 1
-    },
-    {
-      "text": "Prompt",
-      "weight": 1
-    },
-    {
-      "text": "Close",
-      "weight": 1
-    },
-    {
-      "text": "Laptops",
-      "weight": 1
-    },
-    {
-      "text": "Write",
-      "weight": 1
-    },
-    {
-      "text": "Hand",
-      "weight": 1
-    },
-    {
-      "text": "Director",
-      "weight": 1
-    },
-    {
-      "text": "Adds",
-      "weight": 1
-    },
-    {
-      "text": "Value",
+      "text": "Makes",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "vLLM Semantic Router",
-        "title": "A small AI model that answers questions but never writes a sentence",
-        "explainer": "MOBIUS-1 Flash is a free model released Monday. You give it a document or picture and a list of questions, such as \"Is there a deadline?\", and it returns answers with a number for how sure it is. Its smallest version is 6.4 GB, and the makers say it fits on a desktop computer with a 12 GB graphics card. They report 93 percent correct on a test of everyday software decisions, but nobody outside the team has confirmed that yet.",
-        "why": "An office could sort forms on its own computer and send only the unsure cases to a person, once the software is easier to install.",
-        "link": "https://vllm-sr.ai/blog/mobius-1-flash/"
+        "source": "Google",
+        "title": "A hacker copied code from two of Google's Gemini models",
+        "explainer": "Google says someone used a problem with an employee's login to enter a test system on December 24 and 25. They copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google has not said whether that includes the weights, the numbers a model learns in training. With the weights, a thief could run a copy of the model. With other code alone, the loss is probably smaller.",
+        "why": "Google says it sees no sign that customer or user data was reached, so a school using Gemini has no announced reason to stop, but it should follow the updates.",
+        "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
       },
       {
-        "source": "Claude Help Center",
-        "title": "Anthropic removes a hidden device check from its Claude desktop app",
-        "explainer": "From December 15 to 27, the app collected technical details from some computers to catch people who resell accounts. The details included scrambled hardware IDs, antivirus status, VPN use, and whether an employer or school managed the computer. Anthropic says fewer than 10 percent of Free, Pro, Max and Ultra accounts using the app were included and that it did not read chats or documents. It has ended the test, says it is deleting the data, and admits the code was broader than the test needed.",
-        "why": "Team and Enterprise accounts were not included, but a personal account on a work computer could be, so ask clients which kind their staff use.",
-        "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        "source": "arXiv",
+        "title": "AI tools designed by teachers raised exam scores at 19 universities",
+        "explainer": "Researchers assigned classes at random to use their teacher's own AI design now or to wait a term. The designs included tutors that hold back answers and characters for role-play. Scores on supervised, in-person exams rose by about 0.3 of a standard deviation, which is a clear gain for a teaching study. The paper came out in November and does not appear to have been peer reviewed yet.",
+        "why": "It supports paying for teachers' design time and training, and not only for a chatbot license.",
+        "link": "https://arxiv.org/abs/2611.19099"
       },
       {
-        "source": "The Hollywood Reporter",
-        "title": "Two-thirds of new phone dramas are now made with AI",
-        "explainer": "Microdramas are very short, vertical TV episodes made for phones. The research firm Owl & Co. found that AI-generated shows were 3 percent of new releases on top apps outside China early this year, and about two-thirds by the third quarter. Only two of the 20 most-watched shows on paid apps used live actors. On one large app, though, shows with real actors were more likely to still be popular after 30 days. The report came out in October and is back in this week's year-end reviews.",
-        "why": "Students who plan to act, score or edit for a living can see here how quickly one part of the market changed.",
-        "link": "https://www.hollywoodreporter.com/business/digital/ai-generated-microdramas-two-thirds-all-releases-1236735402/"
+        "source": "Business Upturn",
+        "title": "Alibaba releases a voice AI that listens while it speaks",
+        "explainer": "Qwen-Audio-4 came out today as three models: one for conversation, one for creating speech and one for writing down what people say. The conversation model is full duplex, which means it can hear you while it is talking. Alibaba says the speech model covers 138 languages. It ranks first for copied voices on the Artificial Analysis listening test, but that test uses only American and British English voices.",
+        "why": "It could make listening practice in many languages cheaper, but the reports I read mention no rules about asking permission before copying a voice.",
+        "link": "https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/"
       }
     ],
     "tryThisWeek": {
-      "title": "Play the AI song, then the human remake",
-      "steps": "Find both versions of \"GG EZ\": the AI original by M.Sasuke and the remake by Kaien Nuen and Sugar. Play one minute of each without saying which is which, and ask students to write down three things they hear in only one of them. Then tell them which one people sang, and discuss what the singers added. Listen first yourself, because the main line has a swear word.",
-      "link": "https://www.yahoo.com/entertainment/music/articles/gg-ez-started-ai-two-193934116.html"
+      "title": "Build one difficult character for your class",
+      "steps": "Write half a page of instructions for an AI character your students must convince, such as a club owner who doubts their band will bring a crowd. Say who the character is, what it cares about, and what it must never do, such as write the student's argument. Then play the student yourself and ask it three times to do the work for you. If it gives in, fix the instructions before anyone else uses it.",
+      "link": "https://arxiv.org/abs/2611.19099"
     },
     "policy": {
-      "title": "A faculty senate votes down a bachelor's degree in AI",
-      "blurb": "Fullerton College in California rejected a business degree in working with AI on December 3, by 17 votes to 9 with 3 abstaining. Critics said the student survey behind it had only 27 responses. The professor who proposed it said students will now learn AI somewhere else, at a higher cost or on their own.",
-      "link": "https://fchornetmedia.com/39836/showcase/faculty-senate-denies-bachelor-in-artificial-intelligence-degree/"
+      "title": "The University of Virginia gives every student ChatGPT",
+      "blurb": "Students and staff get ChatGPT Edu from January 5, on top of Copilot, Gemini and NotebookLM. The university says this narrows the gap between students who can pay for AI and those who cannot. An AI town hall is planned for January 29.",
+      "link": "https://www.cavalierdaily.com/article/2026/12/uva-to-offer-new-ai-tools-in-spring-semester-students-and-faculty-share-their-approval"
     }
   },
   "channels": null,
-  "hook": "If a machine made the song, why did it need dancers and singers to become a hit?",
+  "hook": "What happens to exam scores when the teacher designs the AI?",
   "lead": {
     "kicker": "The story",
-    "title": "The machine made the song. People made it a hit.",
-    "dek": "\"GG EZ\" began as an AI recording by an anonymous producer in Japan. It took K-pop dancers, and then two human singers, to spread it across the internet.",
+    "title": "The teachers built the AI. The exam scores went up.",
+    "dek": "In a trial at 19 universities, teachers designed AI tools for their own classes, and students did better on exams where no AI was allowed.",
     "paragraphs": [
-      "The song appeared on May 27 under the name M.Sasuke. It is a short pop-rap joke about video games, and its title is what players type after an easy win. M.Sasuke says a person wrote the words and chose the arrangement and style. Forbes describes the rest, the music and the voices, as generated by AI. M.Sasuke has not said which tool was used.",
-      "Then people started using it. On June 26, Jung Kook of BTS posted a dance video with the song, and dozens of other idols made their own. By mid-July it was number one on Billboard Japan's chart for rising artists. It spent three weeks there and finished sixth for the year. During the dance craze, fans noticed that the voices sounded robotic, and M.Sasuke confirmed the use of AI.",
-      "In late August, Kaien Nuen and Angelina \"Sugar\" Zhang got permission to record it again with their own voices. They kept the structure and added a dance beat, a bigger ending and a short comic exchange at the start. Seven seconds of that exchange have passed 72 million views on X. Other musicians then remixed the remake. One of them told Pitchfork that he does not even like the original, but that \"real human emotion\" can make a bad thing good."
+      "Most studies of AI in class test one tool that somebody else chose. This one asked 42 instructors to design their own. Each wrote a plan, and then their classes were assigned at random to start now or wait at least a term. The designs were very different. Some tutors asked questions and held back the answer. In other classes, students had to defend their work to a demanding executive or a doubtful investor played by AI.",
+      "The study covered 7,200 students in 55 classes, from spring 2025 to spring 2026. To measure learning, the researchers used only exams taken in person and supervised, which left about 4,800 students. Scores rose by 0.32 of a standard deviation when they counted by student, and 0.26 when they counted by class. The paper compares this with 0.10 for a typical school program and 0.47 for active learning in university science. Attendance, participation and course ratings did not clearly change.",
+      "The authors think the design work is what made the difference, because a teacher knows where students get stuck. It was not always smooth. One professor rewrote the instructions several times, and the AI still gave away answers. The teachers also had help: training, regular meetings, sample instructions and a platform built with Google. A school that copies only the software would be leaving out much of what was tested."
     ],
-    "against": "The AI version was already number one on that chart before anyone sang it again, so it did not need human singers to succeed. A dance video from one of the most famous singers in the world would help almost any song. This is also one case, chosen because it is unusual. Spotify says tracks that look AI-made are ten times more likely than others to miss its 1,000-play minimum for payment.",
-    "watch": "Whether the next AI hit gets a human remake too, and how the money and the credit are shared. Here the remake lists M.Sasuke next to the two singers.",
-    "ask": "If a student brought you a remake of an AI song, what would you grade: the song, the performance, or the choice to remake it?",
-    "source": "Yahoo Entertainment, with chart data from Billboard Japan",
-    "link": "https://www.yahoo.com/entertainment/music/articles/gg-ez-started-ai-two-193934116.html"
+    "against": "These teachers volunteered, and many of them are also authors of the paper. The true gain could be as small as 0.06 or as large as 0.59. The rule to drop exams that allowed AI was added after the study was planned. All the classes were in applied science, business and data subjects, so nobody knows if this works for writing, language or music. The trial also did not compare a teacher's design with an ordinary chatbot, so it cannot prove that the design was the reason. In a separate trial in ten British schools, AI tutoring helped students inside the lesson but did not raise their scores on a standard maths test.",
+    "watch": "Whether someone repeats this in language or arts classes, and which designs work best. This trial was too small to say.",
+    "ask": "Which moment in your own course, where students always get stuck, would you design an AI for first?",
+    "source": "Li and colleagues, arXiv preprint, November 2026",
+    "link": "https://arxiv.org/abs/2611.19099"
   },
   "korean": {
-    "id": "zh-read-02",
-    "n": 2,
-    "title": "Sudden rain",
+    "id": "ko-read-05",
+    "n": 5,
+    "title": "A cat at night",
     "challenge": {
-      "word": "突然",
-      "r": "tūrán",
-      "en": "suddenly",
-      "ko": "突然"
+      "ko": "들리다",
+      "en": "be heard; can hear",
+      "rank": 809
     },
     "sentences": [
       {
-        "text": "昨天下午我一个人在大公园里跑步。",
-        "en": "Yesterday afternoon I was running alone in the big park.",
+        "ko": "어제 밤에 집에서 자고 있었는데 밖에서 고양이 소리가 들렸어요.",
+        "en": "Last night I was sleeping at home, and I heard a cat from outside.",
         "tokens": [
           {
-            "t": "昨天",
-            "lemma": "昨天",
-            "r": "zuótiān",
+            "t": "어제",
+            "lemma": "어제",
             "en": "yesterday"
           },
           {
-            "t": "下午",
-            "lemma": "下午",
-            "r": "xiàwǔ",
-            "en": "afternoon"
+            "t": "밤에",
+            "lemma": "밤",
+            "en": "at night",
+            "note": "에 marks time"
           },
           {
-            "t": "我",
-            "lemma": "我",
-            "r": "wǒ",
-            "en": "I"
+            "t": "집에서",
+            "lemma": "집",
+            "en": "at home",
+            "note": "에서 = at (where an action happens)"
           },
           {
-            "t": "一个人",
-            "lemma": "一个人",
-            "r": "yí ge rén",
-            "en": "alone"
+            "t": "자고",
+            "lemma": "자다",
+            "en": "sleeping, and",
+            "note": "-고 = and"
           },
           {
-            "t": "在",
-            "lemma": "在",
-            "r": "zài",
-            "en": "in; at",
-            "note": "在 ... 里 = inside a place"
+            "t": "있었는데",
+            "lemma": "있다",
+            "en": "was ...ing, and",
+            "note": "-고 있다 = be ...ing; -는데 = and / but (background)"
           },
           {
-            "t": "大",
-            "lemma": "大",
-            "r": "dà",
-            "en": "big"
+            "t": "밖에서",
+            "lemma": "밖",
+            "en": "from outside",
+            "note": "에서 = from / at"
           },
           {
-            "t": "公园",
-            "lemma": "公园",
-            "r": "gōngyuán",
-            "en": "park"
+            "t": "고양이",
+            "lemma": "고양이",
+            "en": "cat"
           },
           {
-            "t": "里",
-            "lemma": "里",
-            "r": "lǐ",
-            "en": "inside"
+            "t": "소리가",
+            "lemma": "소리",
+            "en": "sound",
+            "note": "가 = subject"
           },
           {
-            "t": "跑步",
-            "lemma": "跑步",
-            "r": "pǎobù",
-            "en": "to run"
-          }
-        ],
-        "ko": "昨天下午我一个人在大公园里跑步。"
-      },
-      {
-        "text": "天气突然变了，下起了大雨。",
-        "en": "The weather suddenly changed, and it started to pour.",
-        "tokens": [
-          {
-            "t": "天气",
-            "lemma": "天气",
-            "r": "tiānqì",
-            "en": "weather"
-          },
-          {
-            "t": "突然",
-            "lemma": "突然",
-            "r": "tūrán",
-            "en": "suddenly",
+            "t": "들렸어요",
+            "lemma": "들리다",
+            "en": "could be heard",
+            "note": "past tense",
             "challenge": true
-          },
-          {
-            "t": "变了",
-            "lemma": "变",
-            "r": "biàn le",
-            "en": "changed",
-            "note": "了 marks a change"
-          },
-          {
-            "t": "下起了",
-            "lemma": "下",
-            "r": "xià qǐ le",
-            "en": "started to fall",
-            "note": "起 + 了 = began"
-          },
-          {
-            "t": "大雨",
-            "lemma": "雨",
-            "r": "dàyǔ",
-            "en": "heavy rain"
           }
-        ],
-        "ko": "天气突然变了，下起了大雨。"
+        ]
       },
       {
-        "text": "我没有伞，所以很快跑回了家。",
-        "en": "I had no umbrella, so I ran home quickly.",
+        "ko": "이웃집 고양이가 창문 앞에서 계속 울었어요.",
+        "en": "The neighbor's cat kept meowing in front of the window.",
         "tokens": [
           {
-            "t": "我",
-            "lemma": "我",
-            "r": "wǒ",
-            "en": "I"
+            "t": "이웃집",
+            "lemma": "이웃+집",
+            "en": "neighbor's house",
+            "note": "이웃집 = neighbor's house"
           },
           {
-            "t": "没有",
-            "lemma": "没有",
-            "r": "méiyǒu",
-            "en": "did not have"
+            "t": "고양이가",
+            "lemma": "고양이",
+            "en": "the cat",
+            "note": "가 = subject"
           },
           {
-            "t": "伞",
-            "lemma": "伞",
-            "r": "sǎn",
-            "en": "umbrella"
+            "t": "창문",
+            "lemma": "창문",
+            "en": "window"
           },
           {
-            "t": "所以",
-            "lemma": "所以",
-            "r": "suǒyǐ",
-            "en": "so"
+            "t": "앞에서",
+            "lemma": "앞",
+            "en": "in front of",
+            "note": "에서 = at"
           },
           {
-            "t": "很快",
-            "lemma": "快",
-            "r": "hěn kuài",
-            "en": "very fast"
+            "t": "계속",
+            "lemma": "계속",
+            "en": "continuously"
           },
           {
-            "t": "跑回了",
-            "lemma": "跑回",
-            "r": "pǎo huí le",
-            "en": "ran back"
-          },
-          {
-            "t": "家",
-            "lemma": "家",
-            "r": "jiā",
-            "en": "home"
+            "t": "울었어요",
+            "lemma": "울다",
+            "en": "cried; meowed",
+            "note": "past tense"
           }
-        ],
-        "ko": "我没有伞，所以很快跑回了家。"
+        ]
+      },
+      {
+        "ko": "저는 일어나서 창문을 열고 고양이한테 물을 줬어요.",
+        "en": "I got up, opened the window, and gave the cat some water.",
+        "tokens": [
+          {
+            "t": "저는",
+            "lemma": "저",
+            "en": "I",
+            "note": "는 = topic"
+          },
+          {
+            "t": "일어나서",
+            "lemma": "일어나다",
+            "en": "got up, and then",
+            "note": "-아서 = and then"
+          },
+          {
+            "t": "창문을",
+            "lemma": "창문",
+            "en": "window",
+            "note": "을 = object"
+          },
+          {
+            "t": "열고",
+            "lemma": "열다",
+            "en": "opened, and",
+            "note": "-고 = and"
+          },
+          {
+            "t": "고양이한테",
+            "lemma": "고양이",
+            "en": "to the cat",
+            "note": "한테 = to"
+          },
+          {
+            "t": "물을",
+            "lemma": "물",
+            "en": "water",
+            "note": "을 = object"
+          },
+          {
+            "t": "줬어요",
+            "lemma": "주다",
+            "en": "gave",
+            "note": "past tense"
+          }
+        ]
       }
     ],
-    "translation": "Yesterday afternoon I was running alone in the big park. The weather suddenly changed, and it started to pour. I had no umbrella, so I ran home quickly.",
+    "translation": "Last night I was sleeping at home, and I heard a cat from outside. The neighbor's cat kept meowing in front of the window. I got up, opened the window, and gave the cat some water.",
     "questions": [
       {
-        "q": "The rain began without warning.",
+        "q": "The writer heard the cat sound from outside.",
         "answer": true,
-        "why": "天气突然变了 = the weather suddenly changed."
+        "why": "밖에서 고양이 소리가 들렸어요."
       },
       {
-        "q": "The runner had an umbrella.",
+        "q": "The cat belongs to the writer.",
         "answer": false,
-        "why": "我没有伞 = I had no umbrella."
+        "why": "이웃집 고양이: the neighbor's cat."
       },
       {
-        "q": "The runner was in the park with friends.",
-        "answer": false,
-        "why": "一个人 = alone."
+        "q": "The writer gave the cat water.",
+        "answer": true,
+        "why": "고양이한테 물을 줬어요."
       }
     ],
-    "day": 2,
-    "of": 12,
-    "lang": "zh",
-    "lang_name": "Mandarin",
-    "voice": "zh-CN",
+    "day": 5,
+    "of": 30,
+    "lang": "ko",
+    "lang_name": "Korean",
+    "voice": "ko-KR",
     "level": "A1-A2",
-    "wanted": "zh",
+    "wanted": "ko",
     "pictures": [
       {
-        "word": "昨天",
-        "r": "zuótiān",
-        "en": "yesterday",
-        "img": "korean-img/calendar.jpg",
-        "credit": "Asprey, CC0",
-        "src": "https://commons.wikimedia.org/wiki/File:Calendar_%28part_of_a_set%29_MET_DP-13486-011.jpg",
-        "ko": "昨天"
+        "ko": "밤",
+        "en": "night",
+        "img": "korean-img/night.jpg",
+        "credit": "Benh LIEU SONG, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Savault_Chapel_Under_Milky_Way_BLS.jpg"
       },
       {
-        "word": "下午",
-        "r": "xiàwǔ",
-        "en": "afternoon",
-        "img": "korean-img/afternoon.jpg",
-        "credit": "Cha già José from Vienna, Austria, CC BY-SA 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Wien_T%C3%BCrkenschanzpark_%282376611600%29.jpg",
-        "ko": "下午"
+        "ko": "집",
+        "en": "house, home",
+        "img": "korean-img/hanok.jpg",
+        "credit": "최광모, CC0",
+        "src": "https://commons.wikimedia.org/wiki/File:20151003%EC%B5%9C%EA%B4%91%EB%AA%A8RX10DSC03016.JPG"
       },
       {
-        "word": "公园",
-        "r": "gōngyuán",
-        "en": "park",
-        "img": "korean-img/park.jpg",
-        "credit": "File:Halleyparknovember.jpg: Celco85 derivative work: Georgfotoart, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Halleyparknovember_b_%28cropped%29.jpg",
-        "ko": "公园"
+        "ko": "자다",
+        "en": "to sleep",
+        "img": "korean-img/sleep.jpg",
+        "credit": "Domenico Fetti, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg"
       },
       {
-        "word": "跑步",
-        "r": "pǎobù",
-        "en": "to run",
-        "img": "korean-img/running.jpg",
-        "credit": "JULIAN MASON from London, UK, CC BY 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_%2826015726153%29.jpg",
-        "ko": "跑步"
+        "ko": "고양이",
+        "en": "cat",
+        "img": "korean-img/cat.jpg",
+        "credit": "Karin Langner-Bahmann, upload von Martin Bahmann, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
       },
       {
-        "word": "天气",
-        "r": "tiānqì",
-        "en": "weather",
-        "img": "korean-img/weather.jpg",
-        "credit": "Maxime Raynal from France, CC BY 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
-        "ko": "天气"
+        "ko": "소리",
+        "en": "sound",
+        "img": "korean-img/loudspeaker.jpg",
+        "credit": "Svjo, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Electrodynamic-loudspeaker.png"
       },
       {
-        "word": "雨",
-        "en": "rain",
-        "img": "korean-img/rain.jpg",
-        "credit": "W.carter, CC0",
-        "src": "https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg",
-        "ko": "雨"
+        "ko": "들리다",
+        "en": "to be heard",
+        "img": "korean-img/ear.jpg",
+        "credit": "Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Human_right_ear_%28cropped%29.jpg"
       },
       {
-        "word": "伞",
-        "r": "sǎn",
-        "en": "umbrella",
-        "img": "korean-img/umbrella.jpg",
-        "credit": "MONNIN Jacques, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg",
-        "ko": "伞"
+        "ko": "창문",
+        "en": "window",
+        "img": "korean-img/sash-window.jpg",
+        "credit": "Wikimedia Commons, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_%28SINGLE_SASH%29_WINDOW%2C_WEST-FRONT_FACADE_-_Moncure_Building%2C_1415_North_Court_House_Road%2C_Arlington%2C_Arlington_County%2C_VA_HABS_VA%2C7-ARL%2C7-7.tif"
       },
       {
-        "word": "家",
-        "r": "jiā",
-        "en": "home",
-        "img": "korean-img/home.jpg",
-        "credit": "The original uploader was Brian0918 at English Wikipedia., Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:SearsHouse115.jpg",
-        "ko": "家"
+        "ko": "울다",
+        "en": "to cry, meow",
+        "img": "korean-img/meow.jpg",
+        "credit": "Mdebona at English Wikipedia, Public domain",
+        "src": "https://commons.wikimedia.org/wiki/File:Meow_cat_-_Mdebona.jpg"
       },
       {
-        "word": "变",
-        "en": "to change",
-        "img": "korean-img/cumulonimbus-cloud.jpg",
-        "credit": "Kamil Nowacki, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_over_Warsaw%2C_Poland.jpg",
-        "ko": "变"
+        "ko": "물",
+        "en": "water",
+        "img": "korean-img/drinking-water.jpg",
+        "credit": "Josh Estey/AusAID, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Clean_water_for_a_village_in_West_Lombok_%2810686572086%29.jpg"
       },
       {
-        "word": "快",
-        "en": "fast",
-        "img": "korean-img/speed.jpg",
-        "credit": "Frank Schulenburg, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Motorcyclist_in_Midtown_Manhattan-L1002704.jpg",
-        "ko": "快"
+        "ko": "주다",
+        "en": "to give",
+        "img": "korean-img/gift.jpg",
+        "credit": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com], CC BY 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_%28ubt%29.JPG"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "In 2027, a classroom with no screens will teach students more than another year of lessons on using AI.",
-    "context": "Inside Higher Ed's playful list for the new year puts \"teaching with AI\" out and \"tech-free zones\" in. The editors call their guesses unscientific, and this claim goes further than they do.",
-    "source": "Inside Higher Ed",
-    "link": "https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition"
+    "claim": "Schools should worry less about who wrote the essay and more about who still reads long books.",
+    "context": "Nick Potkalitsky, who helps school districts write AI policies, says reading is the more important question. He argues that long novels teach us to change our minds about people. The claim here is sharper than his essay.",
+    "source": "Educating AI",
+    "link": "https://nickpotkalitsky.substack.com/p/2026-and-ai-colliding-chapters-in"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
