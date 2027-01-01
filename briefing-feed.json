@@ -1,216 +1,243 @@
 {
   "_note": "Live external bits Cadence (calendar) + Pax (headlines) refresh each morning. The rest of the briefing auto-derives from priorities.md / project-timeline.json / serendipity.json. Daily language-habit calendar blocks are intentionally filtered out of 'today' and 'twoWeeks' so only real appointments show.",
-  "_updated": "2026-12-31",
+  "_updated": "2027-01-01",
   "today": [
     {
-      "time": "Calendar",
-      "title": "Calendar did not load this morning"
+      "time": "Open day",
+      "title": "No fixed appointments"
     }
   ],
-  "twoWeeks": [],
+  "twoWeeks": [
+    {
+      "date": "Mon Jan 4",
+      "title": "Berklee ESL testing, 5:00 PM &middot; Cantab open mic"
+    },
+    {
+      "date": "Tue Jan 5",
+      "title": "Haircut, 12:45 PM"
+    },
+    {
+      "date": "Wed Jan 6",
+      "title": "Brighton Bangers"
+    },
+    {
+      "date": "Mon Jan 11",
+      "title": "Cantab open mic"
+    },
+    {
+      "date": "Wed Jan 13",
+      "title": "Brighton Bangers"
+    }
+  ],
   "headlines": [
     {
-      "title": "As Time Goes By and All of Me become free to use tomorrow",
-      "blurb": "US copyright ends on January 1 for songs, books and films from 1931. The songs include Mood Indigo and Minnie the Moocher. For sound recordings, the cutoff is 1926, so most famous versions of these songs are still protected.",
-      "why": "In the US you can arrange, print and teach these songs without a license, but check the date of any recording you share.",
-      "link": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+      "title": "Trump orders a review of a 1954 anti-communist law to target ties to Cuba",
+      "blurb": "A memo released Thursday asks the attorney general whether the Communist Control Act can be used against people and groups involved with Cuba's government. It does not name any. The US attacked a site in the port of Havana a few days ago.",
+      "why": "Musicians and schools with Cuban partners will want to know who counts as involved, and the memo does not say.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
     },
     {
-      "title": "The New Year ceasefire in Ukraine appears to be holding",
-      "blurb": "Kyiv had a quiet night with no air raid sirens. The truce is due to last until the evening of January 1, and another 700 prisoners of war are due to be released.",
-      "why": "Students with family in Ukraine or Russia may have had their first calm night in a while, and another two-day truce is planned for next week.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+      "title": "Britain bans cigarette sales for life to anyone born after 2008",
+      "blurb": "The law started at midnight. The legal age to buy tobacco will now rise every year, so people who are under 18 today will never be old enough. Al Jazeera says only the Maldives has a similar law.",
+      "why": "Two people born one day apart now have different rights for life, which makes a good debate for a speaking class.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
     },
     {
-      "title": "The United States leaves UNESCO for the third time",
-      "blurb": "The withdrawal took effect today. UNESCO told Al Jazeera that the US still owes it $757.1 million.",
-      "why": "UNESCO works on education, living traditions such as music, and rules for ethical AI, and the US now has less say in all three.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid"
+      "title": "Vienna's New Year's Concert adds Chaminade and Tchaikovsky to the waltzes",
+      "blurb": "Tugan Sokhiev conducts the event for the first time today. The program includes ballet music by the French composer Cécile Chaminade and a waltz from The Sleeping Beauty.",
+      "why": "A very large audience will hear a composer many of them do not know, so it is a good day to play some Chaminade for a student.",
+      "link": "https://eutoday.net/vienna-new-years-concert-2027-tugan-sokhiev/"
     }
   ],
   "feedNews": [
     {
-      "source": "Andrew Huang",
-      "title": "How to write extremely catchy songs",
-      "blurb": "A new 22-minute video, released with a song he made with Tom McGovern called This Is Over. It could be a useful one to watch with a songwriting student and then test on a chorus of your own.",
-      "link": "https://www.youtube.com/watch?v=5wPLJ-1RJyE"
+      "source": "Simon Willison",
+      "title": "A New Year's resolution: tell people when their work moves you",
+      "blurb": "He quotes Ben Collins, who spent a year writing to people whose songs, articles or jokes had made his life better. Many wrote back. It would be an easy first assignment for a class of musicians.",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+    },
+    {
+      "source": "Robin Sloan",
+      "title": "A free copy of Photoshop that opens in a blink",
+      "blurb": "The writer tried PhotoCraft, an open-source app made with a great deal of AI help. He says it looks and works like Photoshop, runs at least ten times faster, and opened his messy old files. He is not cancelling Adobe yet.",
+      "link": "https://www.robinsloan.com/lab/better-suite/"
+    },
+    {
+      "source": "Tom Solid, myICOR",
+      "title": "Talking to an AI that can see your screen",
+      "blurb": "In a new video he asks Grok Bot to guide him through a test of his Obsidian plugin, while a second tool called Skydive does the clicking. Worth a look if you use Obsidian.",
+      "link": "https://www.youtube.com/watch?v=22DY4IYPs5k"
     },
     {
       "source": "Latent Space",
-      "title": "When one AI calls another AI about your medical bill",
-      "blurb": "A health company says its AI now writes and sends 70 percent of its insurance appeals. Sometimes the voice that answers at the insurer is an AI too. The interview is 87 minutes, but the page has a good written summary.",
-      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
-    },
-    {
-      "source": "Latent Space",
-      "title": "Alibaba's new image editor is strong, cheap and closed",
-      "blurb": "Qwen-Image-3.5 can combine up to ten reference pictures and costs about one cent for a small image. Earlier Qwen models were often free to download. This one is not.",
-      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+      "title": "How to make your own luck by sharing what you learn",
+      "blurb": "The host posted about code for a year and nobody noticed. Then he wrote up another person's demo, and that person shared it. The first part of this 56-minute episode is about why that worked, and it applies to musicians too.",
+      "link": "https://latent.space/p/2026-recap/"
     },
     {
       "source": "Simon Willison",
-      "title": "Google still has not said whether the thief got the full model",
-      "blurb": "He quotes Helen Toner, who says Google should state clearly whether the weights of its Gemini models were stolen. If they were, she says, it would be the first known case at a leading AI company.",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      "title": "A real Linux computer that runs inside a browser tab",
+      "blurb": "Unkernel is a new project that puts the core of Linux into a web page. Nothing needs to be installed, so it could one day give students a safe place to practice commands.",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/"
     }
   ],
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer.",
   "wordCloud": [
     {
-      "text": "Write Extremely",
+      "text": "Year Resolution",
       "weight": 5
     },
     {
-      "text": "AI Calls",
+      "text": "Free Copy",
       "weight": 5
     },
     {
-      "text": "Medical Bill",
+      "text": "Real Linux",
       "weight": 5
     },
     {
-      "text": "Strong Cheap",
+      "text": "Runs Inside",
       "weight": 5
     },
     {
-      "text": "Google",
+      "text": "People",
       "weight": 5
     },
     {
-      "text": "Whether",
+      "text": "Photoshop",
       "weight": 5
     },
     {
-      "text": "Tom Mcgovern",
-      "weight": 3
+      "text": "AI",
+      "weight": 5
     },
     {
-      "text": "Earlier Qwen",
-      "weight": 3
-    },
-    {
-      "text": "Quotes Helen",
-      "weight": 3
-    },
-    {
-      "text": "State Clearly",
-      "weight": 3
-    },
-    {
-      "text": "Catchy",
-      "weight": 3
-    },
-    {
-      "text": "Another",
-      "weight": 3
-    },
-    {
-      "text": "Company",
-      "weight": 3
-    },
-    {
-      "text": "Alibaba",
-      "weight": 3
-    },
-    {
-      "text": "Editor",
-      "weight": 3
-    },
-    {
-      "text": "Closed",
-      "weight": 3
-    },
-    {
-      "text": "Models",
-      "weight": 3
-    },
-    {
-      "text": "Thief",
-      "weight": 3
-    },
-    {
-      "text": "Model",
-      "weight": 3
-    },
-    {
-      "text": "Released",
+      "text": "Year Writing",
       "weight": 1
     },
     {
-      "text": "Called",
+      "text": "Open-source App",
       "weight": 1
     },
     {
-      "text": "Useful",
+      "text": "Asks Grok",
       "weight": 1
     },
     {
-      "text": "Songwriting",
+      "text": "Obsidian Plugin",
       "weight": 1
     },
     {
-      "text": "Student",
+      "text": "Nobody Noticed",
+      "weight": 1
+    },
+    {
+      "text": "Another Person",
+      "weight": 1
+    },
+    {
+      "text": "Tell",
+      "weight": 1
+    },
+    {
+      "text": "Moves",
+      "weight": 1
+    },
+    {
+      "text": "Musicians",
+      "weight": 1
+    },
+    {
+      "text": "Opens",
+      "weight": 1
+    },
+    {
+      "text": "Blink",
+      "weight": 1
+    },
+    {
+      "text": "Talking",
+      "weight": 1
+    },
+    {
+      "text": "See",
+      "weight": 1
+    },
+    {
+      "text": "Screen",
+      "weight": 1
+    },
+    {
+      "text": "Luck",
+      "weight": 1
+    },
+    {
+      "text": "Sharing",
+      "weight": 1
+    },
+    {
+      "text": "Learn",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "arXiv",
-        "title": "AI detectors flag human writing after an AI polishes it",
-        "explainer": "Researchers took 642 published research summaries and asked an AI to improve the writing. Then they ran the results through two detectors, Pangram and GPTZero. Between 38 and 80 percent were flagged. The untouched summaries from 2013 to 2015 were never flagged. So the detectors knew human writing, but the score did not separate a polished text from an invented one.",
-        "why": "A student who used AI only to fix their English can get the same score as a student who wrote nothing.",
-        "link": "https://arxiv.org/abs/2608.11256"
+        "source": "Blacklight",
+        "title": "A scan of a million papers finds 500 with computer-made numbers",
+        "explainer": "A random number generator starts from a number called a seed, and the same seed always gives the same list. Blacklight, a small startup, searched the data files of more than a million papers for lists made from common seeds, such as 42. It found 500 papers where those numbers appear as data, with no note saying they were simulated. It does not claim to know why, and it has already corrected some entries.",
+        "why": "You can ask students where a number came from, and now there is a striking example of why that question matters.",
+        "link": "https://blacklight.science/posts/papers-report-rng-data/"
       },
       {
-        "source": "The Decoder",
-        "title": "Claude Opus 5.6 now keeps business data for 30 days",
-        "explainer": "Some companies have a zero data retention agreement, which means the AI provider does not store what they send. Anthropic now requires 30 days of storage for Opus 5.6, even for most of these customers. It says some attacks can only be seen across many requests. Some companies can apply for an exception, and the older Opus 5.5 is not affected. The change does not apply to people using the Claude apps.",
-        "why": "A privacy promise can depend on the exact model, so a school or client should check it again at every upgrade.",
-        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        "source": "River AI",
+        "title": "Four people trained a giant open model in about 60 days",
+        "explainer": "River-1-Base has 2.66 trillion parameters, the internal numbers a model learns. It is split into many small experts and uses only about 2 percent of itself for each word, which keeps the cost down. River puts the computing for the training run at about $7.5 million. Anyone can download it, but it is a base model, so it continues text and is not ready to chat. The claim that it beats other open models is River's own.",
+        "why": "If small teams can build large models, schools may one day have more choices than the three or four biggest companies.",
+        "link": "https://river.ai/river-1-base"
       },
       {
-        "source": "Dasha",
-        "title": "A speech recognizer smaller than one photo, tested on real calls",
-        "explainer": "Freya's Miskal model turns English speech into text and is only 5.9 MB, so it can run on an ordinary computer with no internet. It is free to download. Dasha, a company that sells voice tools, tested it on phone audio. It was very fast, but it caught only 12 of 20 key details in English calls. It never got a full phone number right when two people spoke at once.",
-        "why": "Small offline tools are good for private practice, but this one is not ready to transcribe a noisy classroom.",
-        "link": "https://dasha.ai/blog/freya-voice-freya-stt-nano-phone-test"
+        "source": "Digital Applied",
+        "title": "Grok 5 wins an AI research test, and a rival's refusals count as zero",
+        "explainer": "SpaceX released Grok 5 in a limited beta on Thursday. It scored 83 out of 150 on FrontierRSI, a test of AI research tasks, and Claude Opus 5.6 scored 63. But Opus refused 16 of its 96 runs, and each refusal counted as zero. On a broader index from Artificial Analysis, Opus leads with 65 and Grok 5 has 60.",
+        "why": "One score can mix what a model cannot do with what it will not do, so ask how refusals were counted before you advise a client.",
+        "link": "https://www.digitalapplied.com/blog/grok-5-beta-price-benchmarks"
       }
     ],
     "tryThisWeek": {
-      "title": "Add one line about Grammarly to your syllabus",
-      "steps": "Open your AI policy. Look for tools students may not think of as AI, such as Grammarly, translation apps and the rewrite button in a word processor. For each one, write whether it is allowed, and whether students must tell you they used it. Then ask one person who has not seen the policy to explain it back to you.",
-      "link": "https://www.provost.usc.edu/ai-syllabi-updates/"
+      "title": "Ask an AI for results you never gave it",
+      "steps": "Ask a chatbot to write a results paragraph, with averages, for a small study you describe in one sentence. Do not give it any data. Check whether it tells you the numbers are invented. Then ask again and add: if you do not have the real data, say so first. Show students both answers side by side.",
+      "link": "https://blacklight.science/posts/papers-report-rng-data/"
     },
     "policy": {
-      "title": "USC now requires an AI policy in every syllabus",
-      "blurb": "The rule starts with the spring 2027 term. Teachers still decide what to allow, but they must write it down. Those who ban AI are asked to name tools students may not recognize as AI, such as Grammarly. The University of Illinois Chicago has a similar rule from the same term.",
-      "link": "https://www.provost.usc.edu/ai-syllabi-updates/"
+      "title": "Colorado's new AI law starts today, and it covers education enrollment",
+      "blurb": "If an automated system plays a real part in a decision about who gets in, people must be told. Anyone turned down must get an explanation within 30 days and can ask for a human review. The attorney general's rules will settle many details.",
+      "link": "https://www.jdsupra.com/legalnews/colorado-s-sb-26-189-understanding-the-2967744/"
     }
   },
-  "hook": "How do you prove you wrote your own story?",
+  "hook": "How did the number 42 expose hundreds of science papers?",
   "lead": {
     "kicker": "The story",
-    "title": "A prize-winning writer is asked to prove he wrote his own work",
-    "dek": "Volunteers are running poems and stories through an AI detector and naming the writers it flags, and literary magazines do not agree on what to do.",
+    "title": "The number 42 and the data nobody measured",
+    "dek": "A tiny startup found random numbers presented as data in 500 science papers, and now researchers are arguing about what that proves.",
     "paragraphs": [
-      "Aimee Perpetue Balthazar is a poet in Maryland who works in an Amazon warehouse. This year some of the poems she read in magazines felt strange to her. She put them through Pangram, a tool that estimates whether AI wrote a text. She has now accused 27 authors in 40 publications. A second searcher, an academic who stays anonymous, says he has found 423 works made with AI. He stopped publishing names after 151 authors, because he decided it did more harm than good.",
-      "This week an Australian journal, Jacaranda, withdrew two works by Kailum Graves. The editors said they could not prove that he used AI, or that he did not. They acted because he would not cooperate with their investigation. Graves, who won a prize of about $9,700 for a story, says he wrote his work himself and that Grammarly may have caused the flag. Another magazine defended its own prize winner. Its editor had seen the writer's handwritten notes.",
-      "Pangram, the company behind the tool, says it wrongly flags about 1 human text in 10,000. The research group Epoch AI tested an earlier version on 495 human passages and found no mistakes. But a different study asked an AI to polish summaries that people had written, and Pangram flagged at least 64 percent of them. So a flag may be good evidence that AI touched a text. It does not tell you who had the ideas, or how much help the writer had."
+      "Computers cannot make truly random numbers. They start from a number called a seed and follow a formula, so the same seed always gives the same list. Many programmers choose 42 as their seed, out of habit. Blacklight searched the data behind more than a million papers for lists like these. Most matches were innocent, such as simulations that the authors had described. But in 500 papers the numbers were shown as data, and Blacklight found no note saying they were simulated.",
+      "One example is a 2026 sports study of 15 athletes. Blacklight says a single line of code, with seed 42, gives all 15 oxygen readings to 14 decimal places. Another paper on the list came from the lab of David Baker, who shared the 2024 Nobel Prize in Chemistry. He apologized, took full responsibility, and had his lab measure the particles again by hand. His team then used AI to check more than 200 of its own papers and found possible problems in three more.",
+      "Blacklight says the share of papers with this problem doubled in a year, and that AI tools are the likely reason. Nobody has shown that a chatbot invented the numbers in any of these papers. TechRadar counted 57 papers on the list from 2022 or earlier, before most people used chatbots. What has clearly changed is the checking. A search this large was possible years ago, but nobody had done it."
     ],
-    "against": "The searchers may be mostly right. Pangram offered $2,500 for a long text from before 2022 that it wrongly flags. It says only two people have found one, and both texts were very repetitive. It also says that simple spelling and grammar fixes do not cause a flag. In the polishing study, the AI was asked to rewrite the text, which is much more than fixing commas. And if editors never check, honest writers lose prizes and money to people who did not write their work.",
-    "watch": "The organizers of the Furphy award, which Graves won in 2026, say they are investigating. Watch whether prizes start asking for drafts and notes with each entry.",
-    "ask": "If one of your students were flagged tomorrow, what could they show you to prove the work is theirs?",
-    "source": "John Power, Al Jazeera, December 31, 2026",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works"
+    "against": "A match is not proof of cheating. Andreas Maier, an AI researcher, ran his own search on 476 of the papers. He confirmed 198 matches, but for 179 he found nothing better than chance. He also says Blacklight's methods allow so many adjustments that a match alone cannot settle a case. By December 19, authors of eight papers had replied. By his reading, the random numbers changed no result in five of them. His work has not been peer reviewed either.",
+    "watch": "Blacklight says more findings are coming within weeks. Watch whether journals start running this kind of check before they publish.",
+    "ask": "When a student brings you a statistic, what is the first question you want them to ask about it?",
+    "source": "Blacklight, December 10, 2026, with reporting from TechRadar and Andreas Maier",
+    "link": "https://blacklight.science/posts/papers-report-rng-data/"
   },
   "graph": null,
   "argue": {
     "kicker": "Argue with this",
-    "claim": "Correcting a student's mistakes one at a time teaches them to avoid those mistakes, not to write well.",
-    "context": "Zvi Mowshowitz makes this argument about AI. He says that training a model against one bad habit after another does not reach the cause. Applying it to students is our step, not his.",
+    "claim": "When AI can do a hard thing instantly, people will stop enjoying the work of learning it.",
+    "context": "Zvi Mowshowitz says this is probably happening to one hobby: planning a perfect video game run, step by step, with software. He thinks live speedrunning will survive, as chess did. Stretching the idea to everything else is our step, not his.",
     "source": "Don't Worry About the Vase",
-    "link": "https://thezvi.substack.com/p/anthropic-and-alignment"
+    "link": "https://thezvi.substack.com/p/ai-201-deepmind-hacked"
   }
 }

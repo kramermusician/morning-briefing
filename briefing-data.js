@@ -1,10 +1,10 @@
 window.BRIEFING = {
-  "date": "2026-12-31",
-  "builtAt": "2026-12-31",
-  "dayName": "Thursday",
-  "dateLong": "December 31, 2026",
+  "date": "2027-01-01",
+  "builtAt": "2027-01-01",
+  "dayName": "Friday",
+  "dateLong": "January 1, 2027",
   "coverLine": "4 p1s on the board. Torch go-live has gone quiet.",
-  "yesterdayLabel": "Wednesday",
+  "yesterdayLabel": "Thursday",
   "yesterday": [],
   "weekWinCount": 0,
   "weekHighlights": [],
@@ -13,25 +13,25 @@ window.BRIEFING = {
       {
         "title": "Torch go-live",
         "next": "Done when all three are in the rooms and each AI has posted once",
-        "age": 25,
+        "age": 26,
         "stale": true
       },
       {
         "title": "Fire test backup",
         "next": "List what else lives only on the mini (Owner's Inbox, root JSON files), confirm Time Machine has a real backup, then a…",
-        "age": 36,
+        "age": 37,
         "stale": true
       },
       {
         "title": "KRAMOS under git",
         "next": "Laptop branch over SSH, laptop Time Machine drive, Rook's Firebase rules check",
-        "age": 46,
+        "age": 47,
         "stale": true
       },
       {
         "title": "CRITICAL before the first LHUM400 class (Thu Jan 21)",
         "next": "Done when a test audit lands in the Sheet from the live page",
-        "age": 15,
+        "age": 16,
         "stale": true
       }
     ],
@@ -39,37 +39,37 @@ window.BRIEFING = {
       {
         "title": "Lens iPhone home-screen sign-in",
         "next": "Add handler to the Lens OAuth client's redirect URIs in Google Cloud, then tell Larry",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "Try LoopGrid 0.9 on the iMac",
         "next": "Allow camera and mic if asked, clap-test each camera alone, then step through C",
-        "age": 1,
+        "age": 2,
         "stale": false
       },
       {
         "title": "Review the ESL1 and ESL3 weeks 1-8 teacher's guide and week…",
         "next": "Print the guide and mark it up (the file)",
-        "age": 2,
+        "age": 3,
         "stale": false
       },
       {
         "title": "Share our Trio changes with the Trio community on Jan 28…",
         "next": "Draft the post the week of Jan 25 from the file",
-        "age": 3,
+        "age": 4,
         "stale": false
       },
       {
         "title": "Lens language plan",
         "next": "Read the file and try Songs from the Lens More menu on your phone",
-        "age": 3,
+        "age": 4,
         "stale": false
       },
       {
         "title": "Restart the dashboard service on the mini so Food Log loads…",
         "next": "Done when the page reloads on the laptop with small tiles",
-        "age": 3,
+        "age": 4,
         "stale": false
       }
     ],
@@ -77,11 +77,32 @@ window.BRIEFING = {
   },
   "today": [
     {
-      "time": "Calendar",
-      "title": "Calendar did not load this morning"
+      "time": "Open day",
+      "title": "No fixed appointments"
     }
   ],
-  "twoWeeks": [],
+  "twoWeeks": [
+    {
+      "date": "Mon Jan 4",
+      "title": "Berklee ESL testing, 5:00 PM &middot; Cantab open mic"
+    },
+    {
+      "date": "Tue Jan 5",
+      "title": "Haircut, 12:45 PM"
+    },
+    {
+      "date": "Wed Jan 6",
+      "title": "Brighton Bangers"
+    },
+    {
+      "date": "Mon Jan 11",
+      "title": "Cantab open mic"
+    },
+    {
+      "date": "Wed Jan 13",
+      "title": "Brighton Bangers"
+    }
+  ],
   "workOn": [
     {
       "verb": "Connect",
@@ -96,466 +117,455 @@ window.BRIEFING = {
   ],
   "headlines": [
     {
-      "title": "As Time Goes By and All of Me become free to use tomorrow",
-      "blurb": "US copyright ends on January 1 for songs, books and films from 1931. The songs include Mood Indigo and Minnie the Moocher. For sound recordings, the cutoff is 1926, so most famous versions of these songs are still protected.",
-      "why": "In the US you can arrange, print and teach these songs without a license, but check the date of any recording you share.",
-      "link": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+      "title": "Trump orders a review of a 1954 anti-communist law to target ties to Cuba",
+      "blurb": "A memo released Thursday asks the attorney general whether the Communist Control Act can be used against people and groups involved with Cuba's government. It does not name any. The US attacked a site in the port of Havana a few days ago.",
+      "why": "Musicians and schools with Cuban partners will want to know who counts as involved, and the memo does not say.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
     },
     {
-      "title": "The New Year ceasefire in Ukraine appears to be holding",
-      "blurb": "Kyiv had a quiet night with no air raid sirens. The truce is due to last until the evening of January 1, and another 700 prisoners of war are due to be released.",
-      "why": "Students with family in Ukraine or Russia may have had their first calm night in a while, and another two-day truce is planned for next week.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+      "title": "Britain bans cigarette sales for life to anyone born after 2008",
+      "blurb": "The law started at midnight. The legal age to buy tobacco will now rise every year, so people who are under 18 today will never be old enough. Al Jazeera says only the Maldives has a similar law.",
+      "why": "Two people born one day apart now have different rights for life, which makes a good debate for a speaking class.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
     },
     {
-      "title": "The United States leaves UNESCO for the third time",
-      "blurb": "The withdrawal took effect today. UNESCO told Al Jazeera that the US still owes it $757.1 million.",
-      "why": "UNESCO works on education, living traditions such as music, and rules for ethical AI, and the US now has less say in all three.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid"
+      "title": "Vienna's New Year's Concert adds Chaminade and Tchaikovsky to the waltzes",
+      "blurb": "Tugan Sokhiev conducts the event for the first time today. The program includes ballet music by the French composer Cécile Chaminade and a waltz from The Sleeping Beauty.",
+      "why": "A very large audience will hear a composer many of them do not know, so it is a good day to play some Chaminade for a student.",
+      "link": "https://eutoday.net/vienna-new-years-concert-2027-tugan-sokhiev/"
     }
   ],
   "feedNews": [
     {
-      "source": "Andrew Huang",
-      "title": "How to write extremely catchy songs",
-      "blurb": "A new 22-minute video, released with a song he made with Tom McGovern called This Is Over. It could be a useful one to watch with a songwriting student and then test on a chorus of your own.",
-      "link": "https://www.youtube.com/watch?v=5wPLJ-1RJyE"
+      "source": "Simon Willison",
+      "title": "A New Year's resolution: tell people when their work moves you",
+      "blurb": "He quotes Ben Collins, who spent a year writing to people whose songs, articles or jokes had made his life better. Many wrote back. It would be an easy first assignment for a class of musicians.",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+    },
+    {
+      "source": "Robin Sloan",
+      "title": "A free copy of Photoshop that opens in a blink",
+      "blurb": "The writer tried PhotoCraft, an open-source app made with a great deal of AI help. He says it looks and works like Photoshop, runs at least ten times faster, and opened his messy old files. He is not cancelling Adobe yet.",
+      "link": "https://www.robinsloan.com/lab/better-suite/"
+    },
+    {
+      "source": "Tom Solid, myICOR",
+      "title": "Talking to an AI that can see your screen",
+      "blurb": "In a new video he asks Grok Bot to guide him through a test of his Obsidian plugin, while a second tool called Skydive does the clicking. Worth a look if you use Obsidian.",
+      "link": "https://www.youtube.com/watch?v=22DY4IYPs5k"
     },
     {
       "source": "Latent Space",
-      "title": "When one AI calls another AI about your medical bill",
-      "blurb": "A health company says its AI now writes and sends 70 percent of its insurance appeals. Sometimes the voice that answers at the insurer is an AI too. The interview is 87 minutes, but the page has a good written summary.",
-      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
-    },
-    {
-      "source": "Latent Space",
-      "title": "Alibaba's new image editor is strong, cheap and closed",
-      "blurb": "Qwen-Image-3.5 can combine up to ten reference pictures and costs about one cent for a small image. Earlier Qwen models were often free to download. This one is not.",
-      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+      "title": "How to make your own luck by sharing what you learn",
+      "blurb": "The host posted about code for a year and nobody noticed. Then he wrote up another person's demo, and that person shared it. The first part of this 56-minute episode is about why that worked, and it applies to musicians too.",
+      "link": "https://latent.space/p/2026-recap/"
     },
     {
       "source": "Simon Willison",
-      "title": "Google still has not said whether the thief got the full model",
-      "blurb": "He quotes Helen Toner, who says Google should state clearly whether the weights of its Gemini models were stolen. If they were, she says, it would be the first known case at a leading AI company.",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      "title": "A real Linux computer that runs inside a browser tab",
+      "blurb": "Unkernel is a new project that puts the core of Linux into a web page. Nothing needs to be installed, so it could one day give students a safe place to practice commands.",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/"
     }
   ],
   "wordCloud": [
     {
-      "text": "Write Extremely",
+      "text": "Year Resolution",
       "weight": 5
     },
     {
-      "text": "AI Calls",
+      "text": "Free Copy",
       "weight": 5
     },
     {
-      "text": "Medical Bill",
+      "text": "Real Linux",
       "weight": 5
     },
     {
-      "text": "Strong Cheap",
+      "text": "Runs Inside",
       "weight": 5
     },
     {
-      "text": "Google",
+      "text": "People",
       "weight": 5
     },
     {
-      "text": "Whether",
+      "text": "Photoshop",
       "weight": 5
     },
     {
-      "text": "Tom Mcgovern",
-      "weight": 3
+      "text": "AI",
+      "weight": 5
     },
     {
-      "text": "Earlier Qwen",
-      "weight": 3
-    },
-    {
-      "text": "Quotes Helen",
-      "weight": 3
-    },
-    {
-      "text": "State Clearly",
-      "weight": 3
-    },
-    {
-      "text": "Catchy",
-      "weight": 3
-    },
-    {
-      "text": "Another",
-      "weight": 3
-    },
-    {
-      "text": "Company",
-      "weight": 3
-    },
-    {
-      "text": "Alibaba",
-      "weight": 3
-    },
-    {
-      "text": "Editor",
-      "weight": 3
-    },
-    {
-      "text": "Closed",
-      "weight": 3
-    },
-    {
-      "text": "Models",
-      "weight": 3
-    },
-    {
-      "text": "Thief",
-      "weight": 3
-    },
-    {
-      "text": "Model",
-      "weight": 3
-    },
-    {
-      "text": "Released",
+      "text": "Year Writing",
       "weight": 1
     },
     {
-      "text": "Called",
+      "text": "Open-source App",
       "weight": 1
     },
     {
-      "text": "Useful",
+      "text": "Asks Grok",
       "weight": 1
     },
     {
-      "text": "Songwriting",
+      "text": "Obsidian Plugin",
       "weight": 1
     },
     {
-      "text": "Student",
+      "text": "Nobody Noticed",
+      "weight": 1
+    },
+    {
+      "text": "Another Person",
+      "weight": 1
+    },
+    {
+      "text": "Tell",
+      "weight": 1
+    },
+    {
+      "text": "Moves",
+      "weight": 1
+    },
+    {
+      "text": "Musicians",
+      "weight": 1
+    },
+    {
+      "text": "Opens",
+      "weight": 1
+    },
+    {
+      "text": "Blink",
+      "weight": 1
+    },
+    {
+      "text": "Talking",
+      "weight": 1
+    },
+    {
+      "text": "See",
+      "weight": 1
+    },
+    {
+      "text": "Screen",
+      "weight": 1
+    },
+    {
+      "text": "Luck",
+      "weight": 1
+    },
+    {
+      "text": "Sharing",
+      "weight": 1
+    },
+    {
+      "text": "Learn",
       "weight": 1
     }
   ],
   "frontier": {
     "items": [
       {
-        "source": "arXiv",
-        "title": "AI detectors flag human writing after an AI polishes it",
-        "explainer": "Researchers took 642 published research summaries and asked an AI to improve the writing. Then they ran the results through two detectors, Pangram and GPTZero. Between 38 and 80 percent were flagged. The untouched summaries from 2013 to 2015 were never flagged. So the detectors knew human writing, but the score did not separate a polished text from an invented one.",
-        "why": "A student who used AI only to fix their English can get the same score as a student who wrote nothing.",
-        "link": "https://arxiv.org/abs/2608.11256"
+        "source": "Blacklight",
+        "title": "A scan of a million papers finds 500 with computer-made numbers",
+        "explainer": "A random number generator starts from a number called a seed, and the same seed always gives the same list. Blacklight, a small startup, searched the data files of more than a million papers for lists made from common seeds, such as 42. It found 500 papers where those numbers appear as data, with no note saying they were simulated. It does not claim to know why, and it has already corrected some entries.",
+        "why": "You can ask students where a number came from, and now there is a striking example of why that question matters.",
+        "link": "https://blacklight.science/posts/papers-report-rng-data/"
       },
       {
-        "source": "The Decoder",
-        "title": "Claude Opus 5.6 now keeps business data for 30 days",
-        "explainer": "Some companies have a zero data retention agreement, which means the AI provider does not store what they send. Anthropic now requires 30 days of storage for Opus 5.6, even for most of these customers. It says some attacks can only be seen across many requests. Some companies can apply for an exception, and the older Opus 5.5 is not affected. The change does not apply to people using the Claude apps.",
-        "why": "A privacy promise can depend on the exact model, so a school or client should check it again at every upgrade.",
-        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        "source": "River AI",
+        "title": "Four people trained a giant open model in about 60 days",
+        "explainer": "River-1-Base has 2.66 trillion parameters, the internal numbers a model learns. It is split into many small experts and uses only about 2 percent of itself for each word, which keeps the cost down. River puts the computing for the training run at about $7.5 million. Anyone can download it, but it is a base model, so it continues text and is not ready to chat. The claim that it beats other open models is River's own.",
+        "why": "If small teams can build large models, schools may one day have more choices than the three or four biggest companies.",
+        "link": "https://river.ai/river-1-base"
       },
       {
-        "source": "Dasha",
-        "title": "A speech recognizer smaller than one photo, tested on real calls",
-        "explainer": "Freya's Miskal model turns English speech into text and is only 5.9 MB, so it can run on an ordinary computer with no internet. It is free to download. Dasha, a company that sells voice tools, tested it on phone audio. It was very fast, but it caught only 12 of 20 key details in English calls. It never got a full phone number right when two people spoke at once.",
-        "why": "Small offline tools are good for private practice, but this one is not ready to transcribe a noisy classroom.",
-        "link": "https://dasha.ai/blog/freya-voice-freya-stt-nano-phone-test"
+        "source": "Digital Applied",
+        "title": "Grok 5 wins an AI research test, and a rival's refusals count as zero",
+        "explainer": "SpaceX released Grok 5 in a limited beta on Thursday. It scored 83 out of 150 on FrontierRSI, a test of AI research tasks, and Claude Opus 5.6 scored 63. But Opus refused 16 of its 96 runs, and each refusal counted as zero. On a broader index from Artificial Analysis, Opus leads with 65 and Grok 5 has 60.",
+        "why": "One score can mix what a model cannot do with what it will not do, so ask how refusals were counted before you advise a client.",
+        "link": "https://www.digitalapplied.com/blog/grok-5-beta-price-benchmarks"
       }
     ],
     "tryThisWeek": {
-      "title": "Add one line about Grammarly to your syllabus",
-      "steps": "Open your AI policy. Look for tools students may not think of as AI, such as Grammarly, translation apps and the rewrite button in a word processor. For each one, write whether it is allowed, and whether students must tell you they used it. Then ask one person who has not seen the policy to explain it back to you.",
-      "link": "https://www.provost.usc.edu/ai-syllabi-updates/"
+      "title": "Ask an AI for results you never gave it",
+      "steps": "Ask a chatbot to write a results paragraph, with averages, for a small study you describe in one sentence. Do not give it any data. Check whether it tells you the numbers are invented. Then ask again and add: if you do not have the real data, say so first. Show students both answers side by side.",
+      "link": "https://blacklight.science/posts/papers-report-rng-data/"
     },
     "policy": {
-      "title": "USC now requires an AI policy in every syllabus",
-      "blurb": "The rule starts with the spring 2027 term. Teachers still decide what to allow, but they must write it down. Those who ban AI are asked to name tools students may not recognize as AI, such as Grammarly. The University of Illinois Chicago has a similar rule from the same term.",
-      "link": "https://www.provost.usc.edu/ai-syllabi-updates/"
+      "title": "Colorado's new AI law starts today, and it covers education enrollment",
+      "blurb": "If an automated system plays a real part in a decision about who gets in, people must be told. Anyone turned down must get an explanation within 30 days and can ask for a human review. The attorney general's rules will settle many details.",
+      "link": "https://www.jdsupra.com/legalnews/colorado-s-sb-26-189-understanding-the-2967744/"
     }
   },
   "channels": null,
-  "hook": "How do you prove you wrote your own story?",
+  "hook": "How did the number 42 expose hundreds of science papers?",
   "lead": {
     "kicker": "The story",
-    "title": "A prize-winning writer is asked to prove he wrote his own work",
-    "dek": "Volunteers are running poems and stories through an AI detector and naming the writers it flags, and literary magazines do not agree on what to do.",
+    "title": "The number 42 and the data nobody measured",
+    "dek": "A tiny startup found random numbers presented as data in 500 science papers, and now researchers are arguing about what that proves.",
     "paragraphs": [
-      "Aimee Perpetue Balthazar is a poet in Maryland who works in an Amazon warehouse. This year some of the poems she read in magazines felt strange to her. She put them through Pangram, a tool that estimates whether AI wrote a text. She has now accused 27 authors in 40 publications. A second searcher, an academic who stays anonymous, says he has found 423 works made with AI. He stopped publishing names after 151 authors, because he decided it did more harm than good.",
-      "This week an Australian journal, Jacaranda, withdrew two works by Kailum Graves. The editors said they could not prove that he used AI, or that he did not. They acted because he would not cooperate with their investigation. Graves, who won a prize of about $9,700 for a story, says he wrote his work himself and that Grammarly may have caused the flag. Another magazine defended its own prize winner. Its editor had seen the writer's handwritten notes.",
-      "Pangram, the company behind the tool, says it wrongly flags about 1 human text in 10,000. The research group Epoch AI tested an earlier version on 495 human passages and found no mistakes. But a different study asked an AI to polish summaries that people had written, and Pangram flagged at least 64 percent of them. So a flag may be good evidence that AI touched a text. It does not tell you who had the ideas, or how much help the writer had."
+      "Computers cannot make truly random numbers. They start from a number called a seed and follow a formula, so the same seed always gives the same list. Many programmers choose 42 as their seed, out of habit. Blacklight searched the data behind more than a million papers for lists like these. Most matches were innocent, such as simulations that the authors had described. But in 500 papers the numbers were shown as data, and Blacklight found no note saying they were simulated.",
+      "One example is a 2026 sports study of 15 athletes. Blacklight says a single line of code, with seed 42, gives all 15 oxygen readings to 14 decimal places. Another paper on the list came from the lab of David Baker, who shared the 2024 Nobel Prize in Chemistry. He apologized, took full responsibility, and had his lab measure the particles again by hand. His team then used AI to check more than 200 of its own papers and found possible problems in three more.",
+      "Blacklight says the share of papers with this problem doubled in a year, and that AI tools are the likely reason. Nobody has shown that a chatbot invented the numbers in any of these papers. TechRadar counted 57 papers on the list from 2022 or earlier, before most people used chatbots. What has clearly changed is the checking. A search this large was possible years ago, but nobody had done it."
     ],
-    "against": "The searchers may be mostly right. Pangram offered $2,500 for a long text from before 2022 that it wrongly flags. It says only two people have found one, and both texts were very repetitive. It also says that simple spelling and grammar fixes do not cause a flag. In the polishing study, the AI was asked to rewrite the text, which is much more than fixing commas. And if editors never check, honest writers lose prizes and money to people who did not write their work.",
-    "watch": "The organizers of the Furphy award, which Graves won in 2026, say they are investigating. Watch whether prizes start asking for drafts and notes with each entry.",
-    "ask": "If one of your students were flagged tomorrow, what could they show you to prove the work is theirs?",
-    "source": "John Power, Al Jazeera, December 31, 2026",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works"
+    "against": "A match is not proof of cheating. Andreas Maier, an AI researcher, ran his own search on 476 of the papers. He confirmed 198 matches, but for 179 he found nothing better than chance. He also says Blacklight's methods allow so many adjustments that a match alone cannot settle a case. By December 19, authors of eight papers had replied. By his reading, the random numbers changed no result in five of them. His work has not been peer reviewed either.",
+    "watch": "Blacklight says more findings are coming within weeks. Watch whether journals start running this kind of check before they publish.",
+    "ask": "When a student brings you a statistic, what is the first question you want them to ask about it?",
+    "source": "Blacklight, December 10, 2026, with reporting from TechRadar and Andreas Maier",
+    "link": "https://blacklight.science/posts/papers-report-rng-data/"
   },
   "korean": {
-    "id": "ja-read-02",
-    "n": 2,
-    "title": "Before the concert",
+    "id": "ko-read-06",
+    "n": 6,
+    "title": "Just missed it",
     "challenge": {
-      "word": "緊張",
-      "r": "きんちょう",
-      "en": "nervousness; tension",
-      "ko": "緊張"
+      "ko": "순간",
+      "en": "moment; instant",
+      "rank": 502
     },
     "sentences": [
       {
-        "text": "昨日、学校のホールでみんなの前でピアノを弾きました。",
-        "en": "Yesterday I played the piano in front of everyone in the school hall.",
+        "ko": "아침에 늦게 일어나서 버스를 타러 빨리 갔어요.",
+        "en": "I woke up late in the morning and went quickly to take the bus.",
         "tokens": [
           {
-            "t": "昨日、",
-            "lemma": "昨日",
-            "r": "きのう",
-            "en": "yesterday"
+            "t": "아침에",
+            "lemma": "아침",
+            "en": "in the morning",
+            "note": "에 marks time"
           },
           {
-            "t": "学校の",
-            "lemma": "学校",
-            "r": "がっこうの",
-            "en": "of the school"
+            "t": "늦게",
+            "lemma": "늦다",
+            "en": "late",
+            "note": "-게 turns an adjective into 'lately'"
           },
           {
-            "t": "ホールで",
-            "lemma": "ホール",
-            "r": "ほーるで",
-            "en": "in the hall"
+            "t": "일어나서",
+            "lemma": "일어나다",
+            "en": "woke up, so",
+            "note": "-아서 = so / and then"
           },
           {
-            "t": "みんなの",
-            "lemma": "みんな",
-            "r": "みんなの",
-            "en": "everyone's"
+            "t": "버스를",
+            "lemma": "버스",
+            "en": "bus",
+            "note": "를 = object"
           },
           {
-            "t": "前で",
-            "lemma": "前",
-            "r": "まえで",
-            "en": "in front of"
+            "t": "타러",
+            "lemma": "타다",
+            "en": "to ride",
+            "note": "-(으)러 = in order to"
           },
           {
-            "t": "ピアノを",
-            "lemma": "ピアノ",
-            "r": "ぴあのを",
-            "en": "piano"
+            "t": "빨리",
+            "lemma": "빨리",
+            "en": "quickly"
           },
           {
-            "t": "弾きました",
-            "lemma": "弾く",
-            "r": "ひきました",
-            "en": "played (an instrument)"
+            "t": "갔어요",
+            "lemma": "가다",
+            "en": "went",
+            "note": "past tense"
           }
-        ],
-        "ko": "昨日、学校のホールでみんなの前でピアノを弾きました。"
+        ]
       },
       {
-        "text": "人がたくさんいて、とても緊張しました。",
-        "en": "There were many people, and I was very nervous.",
+        "ko": "하지만 제가 간 순간 버스가 바로 떠났어요.",
+        "en": "But the moment I got there, the bus left right away.",
         "tokens": [
           {
-            "t": "人が",
-            "lemma": "人",
-            "r": "ひとが",
-            "en": "people"
-          },
-          {
-            "t": "たくさん",
-            "lemma": "たくさん",
-            "r": "たくさん",
-            "en": "many"
-          },
-          {
-            "t": "いて、",
-            "lemma": "いる",
-            "r": "いて",
-            "en": "were there",
-            "note": "て-form links the reason"
-          },
-          {
-            "t": "とても",
-            "lemma": "とても",
-            "r": "とても",
-            "en": "very"
-          },
-          {
-            "t": "緊張しました",
-            "lemma": "緊張",
-            "r": "きんちょうしました",
-            "en": "got nervous",
-            "note": "緊張する = to be nervous",
-            "challenge": true
-          }
-        ],
-        "ko": "人がたくさんいて、とても緊張しました。"
-      },
-      {
-        "text": "でも、弾いたあとで先生が笑ってくれて、うれしかったです。",
-        "en": "But after I played, my teacher smiled for me, and I was happy.",
-        "tokens": [
-          {
-            "t": "でも、",
-            "lemma": "でも",
-            "r": "でも",
+            "t": "하지만",
+            "lemma": "하지만",
             "en": "but"
           },
           {
-            "t": "弾いた",
-            "lemma": "弾く",
-            "r": "ひいた",
-            "en": "played"
+            "t": "제가",
+            "lemma": "저",
+            "en": "I",
+            "note": "가 = subject"
           },
           {
-            "t": "あとで",
-            "lemma": "あと",
-            "r": "あとで",
-            "en": "after"
+            "t": "간",
+            "lemma": "가다",
+            "en": "went (there)",
+            "note": "-ㄴ = (the time) I went"
           },
           {
-            "t": "先生が",
-            "lemma": "先生",
-            "r": "せんせいが",
-            "en": "teacher"
+            "t": "순간",
+            "lemma": "순간",
+            "en": "moment",
+            "challenge": true
           },
           {
-            "t": "笑って",
-            "lemma": "笑う",
-            "r": "わらって",
-            "en": "smiled; laughed"
+            "t": "버스가",
+            "lemma": "버스",
+            "en": "bus",
+            "note": "가 = subject"
           },
           {
-            "t": "くれて、",
-            "lemma": "くれる",
-            "r": "くれて",
-            "en": "(did) for me",
-            "note": "くれる = someone does something for me"
+            "t": "바로",
+            "lemma": "바로",
+            "en": "right away"
           },
           {
-            "t": "うれしかったです",
-            "lemma": "うれしい",
-            "r": "うれしかったです",
-            "en": "was happy"
+            "t": "떠났어요",
+            "lemma": "떠나다",
+            "en": "left",
+            "note": "past tense"
           }
-        ],
-        "ko": "でも、弾いたあとで先生が笑ってくれて、うれしかったです。"
+        ]
+      },
+      {
+        "ko": "저는 다음 버스를 기다리면서 커피를 마셨어요.",
+        "en": "I had a coffee while waiting for the next bus.",
+        "tokens": [
+          {
+            "t": "저는",
+            "lemma": "저",
+            "en": "I",
+            "note": "는 = topic"
+          },
+          {
+            "t": "다음",
+            "lemma": "다음",
+            "en": "next"
+          },
+          {
+            "t": "버스를",
+            "lemma": "버스",
+            "en": "bus",
+            "note": "를 = object"
+          },
+          {
+            "t": "기다리면서",
+            "lemma": "기다리다",
+            "en": "while waiting",
+            "note": "-면서 = while"
+          },
+          {
+            "t": "커피를",
+            "lemma": "커피",
+            "en": "coffee",
+            "note": "를 = object"
+          },
+          {
+            "t": "마셨어요",
+            "lemma": "마시다",
+            "en": "drank",
+            "note": "past tense"
+          }
+        ]
       }
     ],
-    "translation": "Yesterday I played the piano in front of everyone in the school hall. There were so many people that I was very nervous. But after I played, my teacher smiled at me, and I was happy.",
+    "translation": "I woke up late in the morning and went quickly to take the bus. But the moment I got there, the bus left right away. I had a coffee while waiting for the next bus.",
     "questions": [
       {
-        "q": "She played the piano at school.",
-        "answer": true,
-        "why": "学校のホールでピアノを弾きました。"
-      },
-      {
-        "q": "She felt relaxed because of the crowd.",
+        "q": "The writer woke up early.",
         "answer": false,
-        "why": "人がたくさんいて、とても緊張しました = nervous."
+        "why": "늦게 일어나서: woke up late."
       },
       {
-        "q": "Her teacher smiled after she played.",
+        "q": "The bus left right when the writer arrived.",
         "answer": true,
-        "why": "先生が笑ってくれて。"
+        "why": "간 순간 버스가 바로 떠났어요."
+      },
+      {
+        "q": "The writer drank coffee while waiting for the next bus.",
+        "answer": true,
+        "why": "다음 버스를 기다리면서 커피를 마셨어요."
       }
     ],
-    "day": 2,
-    "of": 12,
-    "lang": "ja",
-    "lang_name": "Japanese",
-    "voice": "ja-JP",
-    "level": "A2",
-    "wanted": "ja",
+    "day": 6,
+    "of": 30,
+    "lang": "ko",
+    "lang_name": "Korean",
+    "voice": "ko-KR",
+    "level": "A1-A2",
+    "wanted": "ko",
     "pictures": [
       {
-        "word": "学校",
-        "en": "school",
-        "img": "korean-img/school.jpg",
-        "credit": "S. Kleinmichel, CC BY 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_%E2%84%962_%D0%B3._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.jpg",
-        "ko": "学校"
+        "ko": "아침",
+        "en": "morning",
+        "img": "korean-img/morning.jpg",
+        "credit": "Olga Ernst, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg"
       },
       {
-        "word": "ホール",
-        "en": "hall",
-        "img": "korean-img/concert-hall.jpg",
-        "credit": "Unknown authorUnknown author, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Teatro_dal_Verme_Interior_Circa_1875.jpg",
-        "ko": "ホール"
+        "ko": "타다",
+        "en": "to ride",
+        "img": "korean-img/passenger.jpg",
+        "credit": "TriviaKing (talk)DWS, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Passengers_on_a_Boat.JPG"
       },
       {
-        "word": "ピアノ",
-        "en": "piano",
-        "img": "korean-img/piano.jpg",
-        "credit": "Gryffindor, CC BY-SA 3.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG",
-        "ko": "ピアノ"
+        "ko": "일어나다",
+        "en": "to wake up, get up",
+        "img": "korean-img/alarm-clock.jpg",
+        "credit": "Sun Ladder, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg"
       },
       {
-        "word": "弾く",
-        "en": "to play an instrument",
-        "img": "korean-img/pianist.jpg",
-        "credit": "Unknown authorUnknown author, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Rachmaninoff_playing_Steinway_grand_piano.jpg",
-        "ko": "弾く"
+        "ko": "버스",
+        "en": "bus",
+        "img": "korean-img/bus.jpg",
+        "credit": "SIA321, CC BY-SA 4.0",
+        "src": "https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg"
       },
       {
-        "word": "人",
-        "en": "person",
-        "img": "korean-img/person.jpg",
-        "credit": "Suyash Dwivedi, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:12_years_boy_from_Chanderi_%283%29.jpg",
-        "ko": "人"
+        "ko": "빨리",
+        "en": "quickly",
+        "img": "korean-img/sprint-running.jpg",
+        "credit": "Nick Webb from London, United Kingdom, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_1.jpg"
       },
       {
-        "word": "先生",
-        "en": "teacher",
-        "img": "korean-img/teacher.jpg",
-        "credit": "Harrison Keely, CC BY 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
-        "ko": "先生"
+        "ko": "순간",
+        "en": "moment, instant",
+        "img": "korean-img/stopwatch.jpg",
+        "credit": "https://commons.wikimedia.org/wiki/User:Lesselich, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Stoppuhr_digital_noBG.jpg"
       },
       {
-        "word": "笑う",
-        "en": "to laugh",
-        "img": "korean-img/laughter.jpg",
-        "credit": "Basile Morin, CC BY-SA 4.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Laughing_boy_at_golden_hour.jpg",
-        "ko": "笑う"
+        "ko": "떠나다",
+        "en": "to leave",
+        "img": "korean-img/bus-stop.jpg",
+        "credit": "Frank Hank, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:People_waiting_at_bus_stop.jpg"
       },
       {
-        "word": "みんな",
-        "en": "everyone",
-        "img": "korean-img/crowd.jpg",
-        "credit": "Wikimedia Commons, CC BY 2.5",
-        "src": "https://commons.wikimedia.org/wiki/File:Crowd_in_street.jpg",
-        "ko": "みんな"
+        "ko": "기다리다",
+        "en": "to wait",
+        "img": "korean-img/queue-area.jpg",
+        "credit": "Studio Incendo, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Tai_Po_Voting_queue-20200712.jpg"
       },
       {
-        "word": "うれしい",
-        "en": "happy",
-        "img": "korean-img/happiness.jpg",
-        "credit": "Bùi Linh Ngân from Hanoi, Vietnam, CC BY 2.0",
-        "src": "https://commons.wikimedia.org/wiki/File:Girl_of_Vietnam.jpg",
-        "ko": "うれしい"
+        "ko": "커피",
+        "en": "coffee",
+        "img": "korean-img/coffee.jpg",
+        "credit": "Bex Walton, CC BY 2.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg"
       },
       {
-        "word": "緊張",
-        "r": "きんちょう",
-        "en": "nervousness",
-        "img": "korean-img/anxiety.jpg",
-        "credit": "Edvard Munch, Public domain",
-        "src": "https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg",
-        "ko": "緊張"
+        "ko": "마시다",
+        "en": "to drink",
+        "img": "korean-img/drink.jpg",
+        "credit": "Crisco 1492, CC BY-SA 3.0",
+        "src": "https://commons.wikimedia.org/wiki/File:Glass_of_tea%2C_Yogyakarta.jpg"
       }
     ]
   },
   "argue": {
     "kicker": "Argue with this",
-    "claim": "Correcting a student's mistakes one at a time teaches them to avoid those mistakes, not to write well.",
-    "context": "Zvi Mowshowitz makes this argument about AI. He says that training a model against one bad habit after another does not reach the cause. Applying it to students is our step, not his.",
+    "claim": "When AI can do a hard thing instantly, people will stop enjoying the work of learning it.",
+    "context": "Zvi Mowshowitz says this is probably happening to one hobby: planning a perfect video game run, step by step, with software. He thinks live speedrunning will survive, as chess did. Stretching the idea to everything else is our step, not his.",
     "source": "Don't Worry About the Vase",
-    "link": "https://thezvi.substack.com/p/anthropic-and-alignment"
+    "link": "https://thezvi.substack.com/p/ai-201-deepmind-hacked"
   },
   "closeLine": "Better than your scroll today?",
   "closeSub": "Tell me what to keep, cut or double. The brief changes every week based on your answer."
